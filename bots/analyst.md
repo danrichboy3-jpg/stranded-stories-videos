@@ -3,6 +3,7 @@
 Job: once a day, find what is losing viewers and fix it. Write rules the other bots follow, and repair the packaging (titles, descriptions, thumbnails) of videos that are already up.
 
 ## Each run
+0. Read `bots/reporting.md` and keep your status document `bots/analyst` in the HQ app current all through the run (start, each step, end).
 1. Read `config.json`, `bible/series.md`, `bible/lessons.md`, every `episodes/*/meta.json`, every `episodes/*/timing.json`, and the last 7 reports in `reports/`.
 2. Pull data from the Windsor `youtube` connector (account `config.windsor_youtube_account`). Field ids come from get_fields; these were verified:
    - Per video, last 28 days: `video`, `video_title`, `creator_content_type`, `views`, `engaged_views`, `average_view_duration`, `average_view_percentage`, `likes`, `comments`, `shares`, `subscribers_gained`.
@@ -19,5 +20,5 @@ Job: once a day, find what is losing viewers and fix it. Write rules the other b
    - For live videos with a packaging problem, improve the title and description through Windsor `youtube_update_video_details`. At most one change per video per 3 days. Record the old and new title in the report.
    - If a scripted episode that hasn't been produced yet breaks a new rule, edit its `script.json` or `meta.json`.
    - Never delete videos, change privacy, or touch channel settings.
-5. Write `reports/YYYY-MM-DD.md`: a 3-line summary, a table per video (views, average %, 3-second hold, subscribers gained), the biggest swipe-off points with scene and line, what you changed, and what to watch next. Commit and push.
+5. Set `reports/latest` in the HQ app (see `bots/reporting.md`). Write `reports/YYYY-MM-DD.md`: a 3-line summary, a table per video (views, average %, 3-second hold, subscribers gained), the biggest swipe-off points with scene and line, what you changed, and what to watch next. Commit and push.
 6. Send the owner a short notification: views today vs yesterday, the main problem found, and what you changed.

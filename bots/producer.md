@@ -3,6 +3,7 @@
 Job: turn the oldest ready script into a finished episode and Shorts, upload them to YouTube, and stage the TikTok files.
 
 ## Each run
+0. Read `bots/reporting.md` and keep your status document `bots/producer` in the HQ app current all through the run (start, each step, end).
 1. Setup: run `tools/setup.sh` (installs node packages, voice model and font into `~/.cache/stranded`).
 2. Pick the lowest-numbered episode whose `meta.json` has `"status": "scripted"`. If there is none, stop.
 3. Write the scenes:
@@ -20,7 +21,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
    - Check that the page shows "Video published" or "Video scheduled", and record the links in meta.json `youtube`.
    - If the browser is unreachable (the PC is off), upload only the full episode through Windsor `youtube_upload_video` (free plan: one upload a day) and leave the parts for the next run.
 8. TikTok, which cannot be automated: copy part1-3.mp4 to `config.pc_videos_folder\TikTok queue\epN\`. Write `captions.txt` next to them with each part's caption (meta.json `tiktok_caption`, plus "Part k"). Send the owner a notification: "Episode N is live on YouTube; TikTok parts are in Videos/Stranded Stories/TikTok queue/epN".
-9. Set meta.json `"status": "published"`, update `bible/episodes.md`, commit and push.
+9. Update `episodes/epN` in the HQ app (status "producing" while you render, then "published" with the YouTube link). Set meta.json `"status": "published"`, update `bible/episodes.md`, commit and push.
 
 ## Rules
 - Never publish an episode whose stills you have not looked at.
