@@ -5,4 +5,4 @@ One line per episode: number, title, setting, narrator, status. The Story Writer
 | # | Title | Setting | Narrator | Status |
 |---|---|---|---|---|
 | 1 | I Was Stranded on an Island That Was Sinking | Sinking Pacific island, raft escape | Leo | published |
-| 2 | I Was Stranded on Ice That Was Breaking Apart | Arctic sea ice, drifting floe | Leo | scripted |
+| 2 | I Was Stranded on Ice That Was Breaking Apart | Arctic sea ice, drifting floe | Leo | published |
