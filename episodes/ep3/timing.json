@@ -1,0 +1,327 @@
+[
+ {
+  "id": 1,
+  "duration": 10.67,
+  "captions": [
+   {
+    "text": "Forty miles of desert, one bottle of water, and the sun was coming up.",
+    "start": 0.4,
+    "end": 4.475
+   },
+   {
+    "text": "It was the morning of day four.",
+    "start": 4.825,
+    "end": 6.425
+   },
+   {
+    "text": "If I was still walking at noon, I would not make it.",
+    "start": 6.775,
+    "end": 9.42
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 24.55,
+  "captions": [
+   {
+    "text": "You might remember me. It's Leo again.",
+    "start": 0.4,
+    "end": 2.597
+   },
+   {
+    "text": "After the ice, I swore I would stay far away from the sea.",
+    "start": 2.947,
+    "end": 6.19
+   },
+   {
+    "text": "So I took a job driving a supply truck to a desert mining camp.",
+    "start": 6.54,
+    "end": 10.145
+   },
+   {
+    "text": "Halfway there, a wall of orange sand rose up behind me.",
+    "start": 10.495,
+    "end": 13.717
+   },
+   {
+    "text": "The sandstorm swallowed the road, the sky and the sun.",
+    "start": 14.067,
+    "end": 17.053
+   },
+   {
+    "text": "When it passed, my truck was stuck to the axles in a dry riverbed.",
+    "start": 17.403,
+    "end": 20.838
+   },
+   {
+    "text": "The radio gave me nothing but static.",
+    "start": 21.188,
+    "end": 23.3
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 23.859,
+  "captions": [
+   {
+    "text": "The cargo was drills and shovels, and not one drop of water.",
+    "start": 0.4,
+    "end": 3.92
+   },
+   {
+    "text": "In the cab I had four bottles of water and a bag of dates.",
+    "start": 4.27,
+    "end": 7.577
+   },
+   {
+    "text": "A tarp, a flashlight, a map, and the mirror off the truck door.",
+    "start": 7.927,
+    "end": 11.319
+   },
+   {
+    "text": "Rule number three: in the desert, rest in the shade at midday.",
+    "start": 11.669,
+    "end": 15.018
+   },
+   {
+    "text": "Move only in the cool of morning and evening, and keep your skin covered.",
+    "start": 15.368,
+    "end": 19.101
+   },
+   {
+    "text": "So I hung the tarp off the truck and lay still in its shadow.",
+    "start": 19.451,
+    "end": 22.609
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 13.251,
+  "captions": [
+   {
+    "text": "That night the heat vanished, and the desert turned freezing cold.",
+    "start": 0.4,
+    "end": 3.813
+   },
+   {
+    "text": "I wrapped myself in the tarp and heard sand sliding down a dune.",
+    "start": 4.163,
+    "end": 7.854
+   },
+   {
+    "text": "In the morning, there were footprints in the sand, all the way around my truck.",
+    "start": 8.204,
+    "end": 12.001
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 22.643,
+  "captions": [
+   {
+    "text": "They were small and bare, like a child's feet.",
+    "start": 0.4,
+    "end": 2.853
+   },
+   {
+    "text": "They circled the truck three times, then headed straight up the tallest dune.",
+    "start": 3.203,
+    "end": 7.043
+   },
+   {
+    "text": "I followed them to the top, and they just stopped.",
+    "start": 7.393,
+    "end": 9.783
+   },
+   {
+    "text": "No more tracks, nobody there, only wind and sand in every direction.",
+    "start": 10.133,
+    "end": 14.143
+   },
+   {
+    "text": "But from up there, I could see a tall rock tower far to the east.",
+    "start": 14.493,
+    "end": 17.949
+   },
+   {
+    "text": "According to the map, the mining camp was right beyond it.",
+    "start": 18.299,
+    "end": 21.393
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 19.72,
+  "captions": [
+   {
+    "text": "Rescuers would look for the truck, so I stayed with the truck.",
+    "start": 0.4,
+    "end": 3.387
+   },
+   {
+    "text": "I spelled SOS in big dark rocks beside it.",
+    "start": 3.737,
+    "end": 6.553
+   },
+   {
+    "text": "On day three, a small plane crossed the sky.",
+    "start": 6.903,
+    "end": 9.335
+   },
+   {
+    "text": "I flashed the mirror at it until my arm ached.",
+    "start": 9.685,
+    "end": 12.074
+   },
+   {
+    "text": "It flew on and never turned around.",
+    "start": 12.424,
+    "end": 14.387
+   },
+   {
+    "text": "That evening I counted what was left, and it was one bottle of water.",
+    "start": 14.737,
+    "end": 18.47
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 23.795,
+  "captions": [
+   {
+    "text": "Nobody was coming, and waiting would only dry me out.",
+    "start": 0.4,
+    "end": 3.429
+   },
+   {
+    "text": "So I scratched a note on the door and laid a stone arrow pointing east.",
+    "start": 3.779,
+    "end": 7.619
+   },
+   {
+    "text": "At sunset, I started walking toward the rock tower, and walked all night.",
+    "start": 7.969,
+    "end": 11.873
+   },
+   {
+    "text": "At sunrise, I crawled under a rock ledge and stretched the tarp across it.",
+    "start": 12.223,
+    "end": 15.914
+   },
+   {
+    "text": "I woke up to the tarp snapping in the wind.",
+    "start": 16.264,
+    "end": 18.376
+   },
+   {
+    "text": "Another sandstorm was rolling in, and the rock tower had disappeared.",
+    "start": 18.726,
+    "end": 22.545
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 21.119,
+  "captions": [
+   {
+    "text": "I pulled my shirt over my nose and mouth and pressed my back to the rock.",
+    "start": 0.4,
+    "end": 4.325
+   },
+   {
+    "text": "The storm screamed past for hours, and sand piled up around my legs.",
+    "start": 4.675,
+    "end": 8.878
+   },
+   {
+    "text": "When it finally passed, the sun was going down.",
+    "start": 9.228,
+    "end": 11.809
+   },
+   {
+    "text": "Every dune looked different, and I had no idea which way was east.",
+    "start": 12.159,
+    "end": 15.914
+   },
+   {
+    "text": "Then, far away in the dusk, a light blinked on, and off, and on again.",
+    "start": 16.264,
+    "end": 19.869
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 19.647,
+  "captions": [
+   {
+    "text": "It was the warning light on top of the mining camp's water tower.",
+    "start": 0.4,
+    "end": 3.728
+   },
+   {
+    "text": "I walked toward it all night, one slow step at a time.",
+    "start": 4.078,
+    "end": 7.043
+   },
+   {
+    "text": "At dawn on day five, I stumbled onto a gravel road.",
+    "start": 7.393,
+    "end": 10.636
+   },
+   {
+    "text": "A pickup truck came over the hill and skidded to a stop.",
+    "start": 10.986,
+    "end": 13.717
+   },
+   {
+    "text": "The driver handed me a canteen, and I sipped it slowly, shaking with relief.",
+    "start": 14.067,
+    "end": 18.397
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "duration": 22.045,
+  "captions": [
+   {
+    "text": "At the camp, the search team told me how they found my truck.",
+    "start": 0.4,
+    "end": 3.365
+   },
+   {
+    "text": "They spotted a line of small, bare footprints leading from the road right to it.",
+    "start": 3.715,
+    "end": 7.619
+   },
+   {
+    "text": "They thought the prints were mine, but I had boots on the whole time.",
+    "start": 7.969,
+    "end": 11.319
+   },
+   {
+    "text": "And nobody has lived out there for a hundred miles.",
+    "start": 11.669,
+    "end": 14.314
+   },
+   {
+    "text": "Subscribe to hear about the fourth time I got stranded.",
+    "start": 14.664,
+    "end": 17.565
+   },
+   {
+    "text": "That time, I finally saw who was leaving the footprints.",
+    "start": 17.915,
+    "end": 20.795
+   }
+  ]
+ }
+]
