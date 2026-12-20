@@ -20,7 +20,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
    - Open `config.youtube_studio_upload_url`. Wait about 3 seconds for the upload dialog, then run JavaScript in the page that fetches the raw link, wraps it in `new File([blob], name, {type: 'video/mp4'})`, puts it into `ytcp-uploads-file-picker input[type=file]` with a DataTransfer, and dispatches a `change` event.
    - When the title box appears, set the title and description from meta.json (description plus a link to the full episode for parts). Choose "No, it's not made for kids". Under "Show more", add the tags.
    - Click Next three times to reach Visibility.
-   - Full episode: choose Public, then Publish. Part k: choose Schedule, type today's date in the date box (for example "Dec 20, 2026"), press Enter, type the time `full time + k × config.shorts_spacing_minutes` (10 minutes apart), press Enter, then click Schedule.
+   - Full episode: choose Public, then Publish. Part k: choose Schedule, type today's date in the date box (for example "Dec 20, 2026"), press Enter, type the time `full time + k × config.shorts_spacing_minutes` (30 minutes apart), press Enter, then click Schedule.
    - Check that the page shows "Video published" or "Video scheduled", and record the links in meta.json `youtube`.
    - Open each upload in its own new tab (`preview_start` with the upload URL), because another Producer run may be uploading in the same browser. Close your tabs when done.
    - If YouTube Studio says the daily upload limit is reached, leave the remaining uploads for the next run (keep the status "producing", note `"pending_uploads"` in meta.json) and finish without an error. The next run that finds `pending_uploads` on an episode it claims does only the uploads.
