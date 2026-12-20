@@ -26,4 +26,6 @@ Job: make every episode and Short look and feel more watchable than the last, an
 
 ## Learned techniques
 Notes you write for your future runs: what worked, what failed, and the numbers.
-- (none yet)
+- Captions live in each episode's `scenes.js` (copied from ep1), so a caption change needs an engine helper plus an editing.md rule telling the Producer to call it. To test without touching a published episode, patch `episodes/ep2/scenes.js` locally, render, look, then `git checkout` it.
+- Quick caption check without Chrome: strip the imports from `engine/captions.js` and run `chunkCaption` in node over `episodes/epN/timing.json` to print the chunks.
+- Chunking (E1): 3 words / 15 characters max, don't end a chunk on a small word ("OCEAN ON A"), fold lone words into the chunk before. A pop above about 115% pushes 4-word chunks off a 720-wide frame; keep layout at 84% width.
