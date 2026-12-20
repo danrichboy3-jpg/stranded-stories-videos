@@ -1,0 +1,24 @@
+# Bot 2: Story Writer
+
+Job: keep one finished, hooking script ready for the Producer. Never post anything.
+
+## Each run
+1. Read `config.json`, `bible/series.md`, `bible/lessons.md`, `bible/episodes.md`, and the newest file in `reports/` if any.
+2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, stop: the queue is full.
+3. Next number N = highest episode number + 1. Create `episodes/epN/` with these files:
+   - `script.json`: same shape as `episodes/ep1/script.json`, a list of scenes, each `{ "id": n, "lines": [sentences] }`. Use 9 to 11 scenes and 450 to 650 words. Write short spoken sentences of 6 to 18 words; each becomes one caption.
+   - `storyboard.md`: for every scene, the setting, time of day (day, dusk, night, storm or dawn), what the hero does, the camera, props needed, on-screen titles (DAY counters, the survival rule), and sound effects. Mark which lines end Part 1 and Part 2 (cliffhangers near 1/3 and 2/3).
+   - `meta.json`: same shape as `episodes/ep1/meta.json`, with `"status": "scripted"`, `episode`, `title`, `description` (hook, 2-line summary, "New survival story every week", "This is a fictional animated story.", hashtags), `tags`, three `parts` (title and hook each), `hashtags`, `tiktok_caption`, and `thumbnail_text` (at most 3 words).
+4. Check the script against this list. Rewrite until every answer is yes:
+   - Does the first sentence state the danger in under 15 words, with no context needed?
+   - Does something change every 30 to 40 seconds?
+   - Do the Part 1 and Part 2 cut lines end on an open question?
+   - Is the survival fact correct and safe?
+   - Does it follow every active rule in `bible/lessons.md`?
+   - Does it follow the series bible's safety and originality rules?
+   - Is the setting different from the previous episode's?
+5. Add a line to `bible/episodes.md`. Commit with message "Story Writer: script for epN" and push to `main`.
+
+## Rules
+- Write only under `episodes/epN/` and in `bible/episodes.md`.
+- Never edit `bible/lessons.md` (the Analyst owns it) or `engine/`.

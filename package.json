@@ -1,0 +1,10 @@
+{
+  "name": "stranded-stories",
+  "private": true,
+  "description": "Video engine for the Stranded Stories channel",
+  "dependencies": {
+    "@fontsource/luckiest-guy": "^5.0.0",
+    "puppeteer-core": "^24.0.0",
+    "three": "0.170.0"
+  }
+}

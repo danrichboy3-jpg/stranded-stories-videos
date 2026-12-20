@@ -1,0 +1,10 @@
+<!doctype html><html><head><style>
+@font-face{font-family:"Lucky";src:url(../node_modules/@fontsource/luckiest-guy/files/luckiest-guy-latin-400-normal.woff2)}
+body{margin:0;background:#000}</style></head><body>
+<script type="module">
+// Loads the episode's scene file: engine/index.html?ep=ep1[&v=1 for vertical]
+const ep = new URLSearchParams(location.search).get('ep') || 'ep1';
+const mod = await import(`../episodes/${ep}/scenes.js`);
+window.ready = mod.init().then(total => { window.TOTAL = total; return total; });
+window.grab = (T, only, q) => mod.frameAt(T, only).toDataURL('image/jpeg', q || 0.9);
+</script></body></html>

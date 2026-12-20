@@ -1,0 +1,387 @@
+[
+ {
+  "id": 1,
+  "duration": 11.054,
+  "captions": [
+   {
+    "text": "On my first day, this island was the size of a football field.",
+    "start": 0.4,
+    "end": 3.984
+   },
+   {
+    "text": "By day seven, it was the size of a bedroom.",
+    "start": 4.334,
+    "end": 6.851
+   },
+   {
+    "text": "And every single night, the ocean took a little more.",
+    "start": 7.201,
+    "end": 9.804
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 20.719,
+  "captions": [
+   {
+    "text": "My name is Leo.",
+    "start": 0.4,
+    "end": 1.616
+   },
+   {
+    "text": "I was a deckhand on a supply boat crossing the Pacific.",
+    "start": 1.966,
+    "end": 5.038
+   },
+   {
+    "text": "It was supposed to be an easy two-week trip.",
+    "start": 5.388,
+    "end": 7.649
+   },
+   {
+    "text": "Then the storm hit.",
+    "start": 7.999,
+    "end": 9.13
+   },
+   {
+    "text": "The radio died first. Then the engine.",
+    "start": 9.48,
+    "end": 11.912
+   },
+   {
+    "text": "Then a wave the size of a building rolled us over.",
+    "start": 12.262,
+    "end": 14.993
+   },
+   {
+    "text": "I don't remember swimming.",
+    "start": 15.343,
+    "end": 16.665
+   },
+   {
+    "text": "I just remember waking up with sand in my mouth.",
+    "start": 17.015,
+    "end": 19.469
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 33.408,
+  "captions": [
+   {
+    "text": "The island looked like a postcard.",
+    "start": 0.4,
+    "end": 2.256
+   },
+   {
+    "text": "White sand, three palm trees, a little hill in the middle.",
+    "start": 2.606,
+    "end": 5.55
+   },
+   {
+    "text": "Pieces of the boat were everywhere.",
+    "start": 5.9,
+    "end": 7.671
+   },
+   {
+    "text": "I grabbed what I could carry.",
+    "start": 8.021,
+    "end": 9.535
+   },
+   {
+    "text": "A pocketknife. An empty bottle. Twenty feet of rope. A torn tarp. Half a box of crackers.",
+    "start": 9.885,
+    "end": 15.155
+   },
+   {
+    "text": "Rule number one: water before food.",
+    "start": 15.505,
+    "end": 17.702
+   },
+   {
+    "text": "You can last weeks without food, but only about three days without water.",
+    "start": 18.052,
+    "end": 22.212
+   },
+   {
+    "text": "So I dug a hole, covered it with the tarp, and made a solar still to pull fresh water out of the sand.",
+    "start": 22.562,
+    "end": 27.917
+   },
+   {
+    "text": "By sunset I had one mouthful.",
+    "start": 28.267,
+    "end": 30.208
+   },
+   {
+    "text": "Best thing I've ever tasted.",
+    "start": 30.558,
+    "end": 32.158
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 14.719,
+  "captions": [
+   {
+    "text": "That night I slept under the palms.",
+    "start": 0.4,
+    "end": 2.299
+   },
+   {
+    "text": "Around midnight, something cold touched my feet.",
+    "start": 2.649,
+    "end": 5.123
+   },
+   {
+    "text": "The tide.",
+    "start": 5.473,
+    "end": 6.263
+   },
+   {
+    "text": "Normal, I thought. Tides come in, tides go out.",
+    "start": 6.613,
+    "end": 9.343
+   },
+   {
+    "text": "But in the morning, when the water went back out, it didn't go back as far.",
+    "start": 9.693,
+    "end": 13.469
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 15.475,
+  "captions": [
+   {
+    "text": "I started marking the shoreline with a stick every morning.",
+    "start": 0.4,
+    "end": 3.195
+   },
+   {
+    "text": "Day two, the water was three steps closer.",
+    "start": 3.545,
+    "end": 5.721
+   },
+   {
+    "text": "Day three, five steps.",
+    "start": 6.071,
+    "end": 7.5
+   },
+   {
+    "text": "The island wasn't just small.",
+    "start": 7.85,
+    "end": 9.386
+   },
+   {
+    "text": "It was sinking. Or the sea was rising.",
+    "start": 9.736,
+    "end": 11.784
+   },
+   {
+    "text": "Either way, I was running out of island.",
+    "start": 12.134,
+    "end": 14.225
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 25.625,
+  "captions": [
+   {
+    "text": "If the ground was disappearing, I had to get above it.",
+    "start": 0.4,
+    "end": 3.259
+   },
+   {
+    "text": "I dragged every plank from the wreck up the hill and lashed them to the two strongest palms.",
+    "start": 3.609,
+    "end": 8.259
+   },
+   {
+    "text": "It took two days.",
+    "start": 8.609,
+    "end": 9.761
+   },
+   {
+    "text": "By night four I was sleeping six feet off the ground.",
+    "start": 10.111,
+    "end": 12.735
+   },
+   {
+    "text": "For food, I sharpened a stick into a spear.",
+    "start": 13.085,
+    "end": 15.411
+   },
+   {
+    "text": "I missed about forty fish before I caught one.",
+    "start": 15.761,
+    "end": 18.171
+   },
+   {
+    "text": "I started a fire by focusing sunlight through my water bottle.",
+    "start": 18.521,
+    "end": 21.849
+   },
+   {
+    "text": "That fish was dinner, breakfast and lunch.",
+    "start": 22.199,
+    "end": 24.375
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 15.56,
+  "captions": [
+   {
+    "text": "On night six, the storm came back.",
+    "start": 0.4,
+    "end": 2.235
+   },
+   {
+    "text": "Waves washed right over the beach.",
+    "start": 2.585,
+    "end": 4.483
+   },
+   {
+    "text": "When the sun came up, my solar still was gone.",
+    "start": 4.833,
+    "end": 7.265
+   },
+   {
+    "text": "My fire pit was gone.",
+    "start": 7.615,
+    "end": 9.066
+   },
+   {
+    "text": "The palm tree on the beach was gone.",
+    "start": 9.416,
+    "end": 11.229
+   },
+   {
+    "text": "All that was left was the hill, my platform, and me.",
+    "start": 11.579,
+    "end": 14.31
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 25.826,
+  "captions": [
+   {
+    "text": "I sat on what was left of my island and did the math.",
+    "start": 0.4,
+    "end": 3.408
+   },
+   {
+    "text": "Maybe two more days before the hill went under.",
+    "start": 3.758,
+    "end": 5.998
+   },
+   {
+    "text": "I could wait for a rescue that might never come.",
+    "start": 6.348,
+    "end": 8.737
+   },
+   {
+    "text": "Or I could leave.",
+    "start": 9.087,
+    "end": 10.218
+   },
+   {
+    "text": "Then it hit me.",
+    "start": 10.568,
+    "end": 11.571
+   },
+   {
+    "text": "The thing keeping me above the water was made of wood.",
+    "start": 11.921,
+    "end": 14.651
+   },
+   {
+    "text": "And wood floats.",
+    "start": 15.001,
+    "end": 16.004
+   },
+   {
+    "text": "So I spent my last day tearing down my house and turning it into a raft.",
+    "start": 16.354,
+    "end": 20.471
+   },
+   {
+    "text": "Coconuts for water. Dried fish for food. My tarp for a sail.",
+    "start": 20.821,
+    "end": 24.576
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 16.618,
+  "captions": [
+   {
+    "text": "On the morning of day eight, I pushed off.",
+    "start": 0.4,
+    "end": 2.469
+   },
+   {
+    "text": "I watched my island get smaller and smaller, until the ocean closed over the top of the hill.",
+    "start": 2.819,
+    "end": 7.811
+   },
+   {
+    "text": "Three days later, a fishing boat spotted my sail.",
+    "start": 8.161,
+    "end": 10.828
+   },
+   {
+    "text": "The captain said I was lucky.",
+    "start": 11.178,
+    "end": 12.885
+   },
+   {
+    "text": "He said that island wasn't on any map.",
+    "start": 13.235,
+    "end": 15.368
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "duration": 13.994,
+  "captions": [
+   {
+    "text": "When I got home, I looked it up.",
+    "start": 0.4,
+    "end": 2.0
+   },
+   {
+    "text": "There's no record of an island there. Not now, not ever.",
+    "start": 2.35,
+    "end": 5.486
+   },
+   {
+    "text": "So where was I?",
+    "start": 5.836,
+    "end": 6.903
+   },
+   {
+    "text": "If you want to hear about the second time I got stranded, subscribe.",
+    "start": 7.253,
+    "end": 10.879
+   },
+   {
+    "text": "Because that one was worse.",
+    "start": 11.229,
+    "end": 12.744
+   }
+  ]
+ }
+]

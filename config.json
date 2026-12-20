@@ -1,0 +1,17 @@
+{
+  "channel": "Stranded Stories",
+  "youtube_channel_id": "UCO336fnSAxjCcQ3eBgoc_IA",
+  "youtube_studio_upload_url": "https://studio.youtube.com/channel/UCO336fnSAxjCcQ3eBgoc_IA/videos/upload?d=ud",
+  "windsor_youtube_account": "232506",
+  "tiktok_handle": "@thestrandedstories",
+  "repo": "danrichboy3-jpg/stranded-stories-videos",
+  "timezone": "America/Los_Angeles",
+  "new_episode_every_hours": 2,
+  "shorts_spacing_minutes": 30,
+  "autopost_youtube": true,
+  "tiktok": "manual: files are copied to the PC (Videos/Stranded Stories/TikTok queue) and the owner is notified",
+  "made_for_kids": false,
+  "narrator_voice": "am_adam",
+  "max_scripts_waiting": 1,
+  "pc_videos_folder": "C:\\Users\\PC\\Videos\\Stranded Stories"
+}

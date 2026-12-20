@@ -1,0 +1,51 @@
+"""Build the final files for one episode from per-scene renders.
+usage: python3 tools/assemble.py EP
+Reads  episodes/EP/timing.json, build/EP/mix.wav, build/EP/h_sceneNN.mp4, build/EP/v_sceneNN.mp4, build/EP/end_pN.mp4
+Writes out/EP/full.mp4 (16:9) and out/EP/part1.mp4..part3.mp4 (9:16, each at least 61 s)
+"""
+import json, os, subprocess, sys
+
+EP = sys.argv[1]
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+B = f"{ROOT}/build/{EP}"; O = f"{ROOT}/out/{EP}"; os.makedirs(O, exist_ok=True)
+FONT = os.path.expanduser(os.environ.get("STRANDED_CACHE", "~/.cache/stranded")) + "/LuckiestGuy.ttf"
+T = json.load(open(f"{ROOT}/episodes/{EP}/timing.json"))
+t0 = {}; acc = 0
+for s in T: t0[s["id"]] = acc; acc += s["duration"]
+TOTAL = acc
+
+def run(cmd): subprocess.run(cmd, check=True)
+def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
+
+def concat(files, out):
+    lst = out + ".txt"
+    open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
+    run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
+
+# full episode
+concat([f"{B}/h_scene{s['id']:02d}.mp4" for s in T], f"{B}/full_video.mp4")
+run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{B}/full_video.mp4", "-i", f"{B}/mix.wav", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+     "-shortest", "-movflags", "+faststart", f"{O}/full.mp4"])
+
+# split into 3 parts at scene boundaries closest to thirds
+ids = [s["id"] for s in T]
+def nearest_cut(target):
+    return min(ids[1:], key=lambda i: abs(t0[i] - target))
+c1 = nearest_cut(TOTAL / 3); c2 = nearest_cut(2 * TOTAL / 3)
+if c2 <= c1: c2 = ids[min(len(ids) - 1, ids.index(c1) + 1)]
+groups = [[i for i in ids if i < c1], [i for i in ids if c1 <= i < c2], [i for i in ids if i >= c2]]
+meta = []
+for p, g in enumerate(groups, 1):
+    a0 = t0[g[0]]; a1 = t0[g[-1]] + next(s["duration"] for s in T if s["id"] == g[-1]); L = a1 - a0
+    pad = max(0.0, 61.0 - (L + 2.5))
+    concat([f"{B}/v_scene{i:02d}.mp4" for i in g] + [f"{B}/end_p{p}.mp4"], f"{B}/part{p}_video.mp4")
+    vf = (f"tpad=stop_mode=clone:stop_duration={pad:.2f},fps=24,scale=1080:1920:flags=lanczos,"
+          f"drawtext=fontfile={FONT}:text='PART {p}/3':fontsize=96:fontcolor=white:borderw=8:bordercolor=black:x=(w-text_w)/2:y=h*0.08:enable='lt(t,3.5)'")
+    af = (f"[1:a]atrim=start={a0}:end={a1},asetpts=PTS-STARTPTS,afade=t=out:st={L - 0.15:.2f}:d=0.15[m];"
+          f"anoisesrc=color=brown:amplitude=0.02:r=48000:d={2.5 + pad:.2f}[n];[m][n]concat=n=2:v=0:a=1,aformat=channel_layouts=stereo[a]")
+    out = f"{O}/part{p}.mp4"
+    run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{B}/part{p}_video.mp4", "-i", f"{B}/mix.wav", "-filter_complex", f"[0:v]{vf}[v];{af}",
+         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
+    meta.append({"part": p, "scenes": g, "seconds": round(dur(out), 1)})
+json.dump({"full_seconds": round(dur(f"{O}/full.mp4"), 1), "parts": meta}, open(f"{O}/files.json", "w"), indent=1)
+print(json.dumps(meta))
