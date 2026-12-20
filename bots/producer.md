@@ -5,7 +5,10 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 ## Each run
 0. Read `bots/reporting.md` and keep your status document `bots/producer` in the HQ app current all through the run (start, each step, end).
 1. Setup: run `tools/setup.sh` (installs node packages, voice model and font into `~/.cache/stranded`).
-2. Pick the lowest-numbered episode whose `meta.json` has `"status": "scripted"`. If there is none, stop.
+2. Claim an episode. Producer runs start every hour and a render takes longer than that, so several runs may be working at once; each must take a different episode.
+   - Pick the lowest-numbered episode whose `meta.json` has `"status": "scripted"`, or `"status": "producing"` with a `claimed_at` older than `config.claim_stale_hours` (a run that died). If there is none, set your HQ status to idle with result "Nothing to produce" and stop.
+   - Set `"status": "producing"` and `"claimed_at"` (ISO time) in its meta.json, commit "Producer: claim epN" and push. If the push is rejected, run `git pull --rebase`, check whether another run claimed that episode, and if so pick the next one.
+   - Read `bible/editing.md` (the Editor bot's current style rules) and follow every active rule when you write the scenes.
 3. Write the scenes:
    - Copy `episodes/ep1/scenes.js` and `episodes/ep1/cues.py` into `episodes/epN/` as a starting point. They show how to use the engine (`engine/engine.js`): sky presets, water level, voxel island, palms, boats, raft, fire, Leo's poses and faces, captions, DAY titles, item pop-ups, end card scene 98 and thumbnail scene 99.
    - Rewrite the cast, props and every `S[n]` scene to match `storyboard.md`. Keep `S[98]` (end card) and write a new `S[99]` thumbnail using the meta.json `thumbnail_text`. You may add new props or helpers to the episode's own `scenes.js`; change `engine/engine.js` only for general fixes that keep ep1 working.
@@ -17,8 +20,10 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
    - Open `config.youtube_studio_upload_url`. Wait about 3 seconds for the upload dialog, then run JavaScript in the page that fetches the raw link, wraps it in `new File([blob], name, {type: 'video/mp4'})`, puts it into `ytcp-uploads-file-picker input[type=file]` with a DataTransfer, and dispatches a `change` event.
    - When the title box appears, set the title and description from meta.json (description plus a link to the full episode for parts). Choose "No, it's not made for kids". Under "Show more", add the tags.
    - Click Next three times to reach Visibility.
-   - Full episode: choose Public, then Publish. Part k: choose Schedule, type today's date in the date box (for example "Dec 20, 2026"), press Enter, type the time `full time + k × shorts_spacing_minutes`, press Enter, then click Schedule.
+   - Full episode: choose Public, then Publish. Part k: choose Schedule, type today's date in the date box (for example "Dec 20, 2026"), press Enter, type the time `full time + k × config.shorts_spacing_minutes` (10 minutes apart), press Enter, then click Schedule.
    - Check that the page shows "Video published" or "Video scheduled", and record the links in meta.json `youtube`.
+   - Open each upload in its own new tab (`preview_start` with the upload URL), because another Producer run may be uploading in the same browser. Close your tabs when done.
+   - If YouTube Studio says the daily upload limit is reached, leave the remaining uploads for the next run (keep the status "producing", note `"pending_uploads"` in meta.json) and finish without an error. The next run that finds `pending_uploads` on an episode it claims does only the uploads.
    - If the browser is unreachable (the PC is off), upload only the full episode through Windsor `youtube_upload_video` (free plan: one upload a day) and leave the parts for the next run.
 8. TikTok, which cannot be automated: copy part1-3.mp4 to `config.pc_videos_folder\TikTok queue\epN\`. Write `captions.txt` next to them with each part's caption (meta.json `tiktok_caption`, plus "Part k"). Send the owner a notification: "Episode N is live on YouTube; TikTok parts are in Videos/Stranded Stories/TikTok queue/epN".
 9. Update `episodes/epN` in the HQ app (status "producing" while you render, then "published" with the YouTube link). Set meta.json `"status": "published"`, update `bible/episodes.md`, commit and push.
@@ -27,3 +32,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 - Never publish an episode whose stills you have not looked at.
 - If a render or upload fails twice, set `"status": "needs_help"` with the error in meta.json, notify the owner, and stop.
 - Do not delete videos from YouTube, and do not change any channel settings.
+
+## Rules from the Analyst
+The Analyst bot maintains this section from viewer data (titles, descriptions, upload times, Short lengths). Follow every line.
+- (none yet)

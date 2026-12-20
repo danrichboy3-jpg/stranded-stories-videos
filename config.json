@@ -6,12 +6,13 @@
   "tiktok_handle": "@thestrandedstories",
   "repo": "danrichboy3-jpg/stranded-stories-videos",
   "timezone": "America/Los_Angeles",
-  "new_episode_every_hours": 2,
-  "shorts_spacing_minutes": 30,
+  "shorts_spacing_minutes": 10,
   "autopost_youtube": true,
   "tiktok": "manual: files are copied to the PC (Videos/Stranded Stories/TikTok queue) and the owner is notified",
   "made_for_kids": false,
   "narrator_voice": "am_adam",
-  "max_scripts_waiting": 1,
-  "pc_videos_folder": "C:\\Users\\PC\\Videos\\Stranded Stories"
+  "max_scripts_waiting": 3,
+  "pc_videos_folder": "C:\\Users\\PC\\Videos\\Stranded Stories",
+  "producer_runs": "every hour; several runs can work on different episodes at once",
+  "claim_stale_hours": 3
 }

@@ -1,11 +1,11 @@
 # Bot 2: Story Writer
 
-Job: keep one finished, hooking script ready for the Producer. Never post anything.
+Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for the Producer, so it never waits. You run every hour. Never post anything.
 
 ## Each run
 0. Read `bots/reporting.md` and keep your status document `bots/story` in the HQ app current all through the run (start, each step, end).
 1. Read `config.json`, `bible/series.md`, `bible/lessons.md`, `bible/episodes.md`, and the newest file in `reports/` if any.
-2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, stop: the queue is full.
+2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, set your HQ status to idle with result "Queue full (N scripts waiting)" and stop. Otherwise write one script this run.
 3. Next number N = highest episode number + 1. Create `episodes/epN/` with these files:
    - `script.json`: same shape as `episodes/ep1/script.json`, a list of scenes, each `{ "id": n, "lines": [sentences] }`. Use 9 to 11 scenes and 450 to 650 words. Write short spoken sentences of 6 to 18 words; each becomes one caption.
    - `storyboard.md`: for every scene, the setting, time of day (day, dusk, night, storm or dawn), what the hero does, the camera, props needed, on-screen titles (DAY counters, the survival rule), and sound effects. Mark which lines end Part 1 and Part 2 (cliffhangers near 1/3 and 2/3).
@@ -15,7 +15,8 @@ Job: keep one finished, hooking script ready for the Producer. Never post anythi
    - Does something change every 30 to 40 seconds?
    - Do the Part 1 and Part 2 cut lines end on an open question?
    - Is the survival fact correct and safe?
-   - Does it follow every active rule in `bible/lessons.md`?
+   - Does it follow every active rule in `bible/lessons.md`, and every rule in the "Rules from the Analyst" section below?
+   - Would a stranger who sees only the first 2 seconds (first line + first image) need to know what happens next?
    - Does it follow the series bible's safety and originality rules?
    - Is the setting different from the previous episode's?
 5. Create `episodes/epN` in the HQ app with status "scripted" (see `bots/reporting.md`). Add a line to `bible/episodes.md`. Commit with message "Story Writer: script for epN" and push to `main`.
@@ -23,3 +24,7 @@ Job: keep one finished, hooking script ready for the Producer. Never post anythi
 ## Rules
 - Write only under `episodes/epN/` and in `bible/episodes.md`.
 - Never edit `bible/lessons.md` (the Analyst owns it) or `engine/`.
+
+## Rules from the Analyst
+The Analyst bot maintains this section from viewer data. Follow every line here as strictly as the rules above.
+- (none yet)
