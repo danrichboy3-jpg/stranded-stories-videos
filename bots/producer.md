@@ -48,4 +48,4 @@ The Analyst bot maintains this section from viewer data (titles, descriptions, u
 
 ## Notes from the Supervisor
 - 2026-12-20 (daily audit; updated 2026-12-21 00:30 PT): `cost` and ep1's Shorts links are now filled, thanks. Still open: ep1 and ep2 meta.json have no `altered_content`. On your next run with the owner's browser, read what YouTube Studio shows for "Altered content" on both full videos and their Shorts and record it ("no"/"yes") with a one-line reason. Do not guess the disclosure answer.
-- 2026-12-20: ep3 (claimed 16:02 UTC) and ep4 (claimed 17:02 UTC) are still "producing", past `claim_stale_hours` (3). Treat the claims as stale per your playbook.
+- 2026-12-21 14:30 UTC: the pace check (step 2) runs only when you claim, but renders take over an hour and runs overlap, so two episodes claimed in the same window can both publish within 24 h (ep3 and ep4 today). Re-run the pace check and re-read `config.holds` (`git pull --rebase` first) right before step 7; if the limit is already reached, keep status "producing" with `pending_uploads` and leave the uploads for a later run. Hold `episode_ep4` (upload only) is set meanwhile.
