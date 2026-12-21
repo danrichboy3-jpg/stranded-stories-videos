@@ -6,7 +6,7 @@
 // usage in an episode's scenes.js:
 //   import { drawCaption } from '../../engine/captions.js';
 //   function caption(caps, t) { drawCaption(g2, caps, t); }
-import { W, H, VERT, clamp, ease, prog } from './engine.js';
+import { W, H, VERT, clamp, ease, prog, camera } from './engine.js';
 
 const FONT = '"Lucky"';
 const NUM = /\d|^(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|million|half|first|second|third|last|only|single)$/i;
@@ -85,4 +85,22 @@ export function drawCaption(g2, caps, t, opts = {}) {
   lines.forEach((l, i) => { let x = -l.cw / 2;
     l.cur.forEach(w => { stroke(g2, w, x, i * lh, size, isHot(w) ? st.hot : (c.color || st.color)); g2.font = `${size}px ${FONT}`; x += g2.measureText(w).width + sp; }); });
   g2.restore();
+}
+
+// Word punch (prepared for a future experiment; opt-in, vertical only): a quick camera zoom-in on the first
+// yellow word (number or danger word) of each narration sentence, in sync with its caption chunk popping in.
+// Call it in frameAt() after the scene function has set the camera and before renderer.render():
+//   const fn = (S[sc.id] || S[1])(t, sc.duration); punchCam(this_caps, t);
+// The episode's cam() sets camera.fov again on the next frame, so nothing leaks between frames.
+// opts: amt (zoom at the peak, default 0.12 = 12%), dur (seconds back to rest, 0.45), force (also in wide video).
+export function punchCam(caps, t, opts = {}) {
+  const { amt = 0.12, dur = 0.45, force = false } = opts;
+  if ((!VERT && !force) || !caps || !caps.length) return 0;
+  const c = caps.find(c => t >= c.start - 0.05 && t < c.end + 0.3); if (!c) return 0;
+  const hit = chunkCaption(c).find(k => k.words.some(isHot)); if (!hit) return 0;
+  const dt = t - hit.start; if (dt < 0 || dt >= dur) return 0;
+  const env = dt < 0.05 ? ease(dt / 0.05) : dt < 0.15 ? 1 : 1 - ease((dt - 0.15) / (dur - 0.15));   // snap in, hold, ease out
+  const z = 1 + amt * env; if (z <= 1.0005) return 0;
+  camera.fov = 2 * Math.atan(Math.tan(camera.fov * Math.PI / 360) / z) * 180 / Math.PI; camera.updateProjectionMatrix();
+  return env;
 }
