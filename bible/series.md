@@ -20,9 +20,24 @@ First-person, animated survival stories. A narrator tells what happened to them,
 - Recurring hero: Leo, a deckhand (orange shirt, blue jeans, brown hair). Episode 1 promised "the second time I got stranded", so early episodes continue Leo's story. New narrators are allowed later. Give each one their own shirt colour and hair.
 - Only original characters. No Roblox logos, names or branding, no real people, no real brands, no copyrighted characters.
 
+### The wider cast (owner's direction, 2026-12-20, from ep8 on)
+The owner wants more characters, funnier moments and stories that keep people watching. From ep8 every episode has company for Leo. There is still one narrator voice: Leo tells the story and quotes the others in short lines ("Gus said, 'I've named the raft Brenda.'"). Keep quoted lines to 12 words or fewer so they work as captions.
+
+- **Gus (recurring sidekick, from ep8).** The ferry crewman who hauled Leo into the last lifeboat in ep7. He saw the boy's ticket and invited himself along. Big, bald, bushy red beard, mustard-yellow rain jacket, dark green trousers, black boots, a green knitted hat he takes off when he's nervous. He's loud, overconfident and warm. He names every object (the raft, the flare, a coconut) and mourns it when it's lost. He's always hungry, superstitious about silly things, and brave at exactly the wrong moment. He is the comic engine; Leo is the dry straight man. Gus is never stupid in a way that gets someone hurt, and he gets one moment of real usefulness per episode (he's a cook: fire, food, knots). He isn't in every scene: losing him, splitting up or waiting for him is a good turn.
+- **One-off survivors (1 or 2 per episode).** People stranded with Leo and Gus: a hiker, a pilot, a lighthouse keeper's grandmother, a pair of rival tour guides. Give each a name, one clear look (shirt colour and hair, written in the storyboard), one trait people will remember and one want. At most 4 people on screen, counting Leo. They can be funny, brave or suspicious, and in horror episodes one may not be what they seem.
+- **The Keeper (recurring villain, horror episodes).** A very tall, thin figure in a long grey oilskin coat and a wide brimmed hat. His face is always in shadow, and he carries an old lantern that burns green. Signs that he is near: green light in fog, wet footprints that start from nowhere, a pocket watch ticking. He wants the barefoot boy, and the boy is running from him; that is the next layer of the running mystery. Menace comes from presence, never from violence: he watches, follows, knocks, takes things, blocks the way. He is never shown hurting anyone. Reveal him slowly: a glimpse in ep8 at most, his first full episode in ep9.
+- The boy (from ep3 on) stays as he is: small, orange shirt, brown hair, Leo's face, barefoot, only ever seen briefly or from far away.
+
+### Horror twist episodes (owner's direction, 2026-12-20)
+- About one episode in three is a horror episode: every episode number divisible by 3, from ep9 (ep9, ep12, ep15...). The others are survival stories with humour, and may carry at most one small sign of the Keeper.
+- A horror episode is still a survival story. Nature is the first danger (storm, cold, water, dark), and the twist is that something or someone is out there too: the Keeper, or a survivor who isn't what they seem.
+- Scare level: creepy, with no gore (owner's choice). Use dread, a shape in the fog, a knock at the wrong time, a jump-scare beat, a reveal. See "Tone and safety".
+- Put the title's horror word in the first line too ("Something was knocking on the hatch from outside").
+
 ## Our fingerprint (why we are not AI slop)
 YouTube pays for "a real person who adds something" and refuses channels whose AI videos look templated or mass-produced. These make every episode recognisably ours; keep all of them:
 - Leo's voice: calm, a little dry, laughs at his own bad luck. One small moment of his humour per episode (a wry aside, not a gag), never during the hook.
+- Funny parts (owner's direction, from ep8): besides Leo's aside, 2 or 3 short comic beats per episode, mostly from Gus or the survivors. A joke comes right after a scare, as a breath of relief, and the next danger cuts it off. Never put a joke in the hook, on a Part cut line or in the last line before the call to action. The humour comes from the characters (what Gus would really say), never from mocking a group of people.
 - Signature beats: the "Rule #N" survival card, the DAY/NIGHT counters, and the closing line "Subscribe for the Nth time I got stranded...".
 - The running mystery (the barefoot boy with Leo's face, from ep3) carries across episodes. Every episode moves it one step and answers what the last one promised.
 - The owner's own ideas in `bible/owner-notes.md` come first: use at least one item from it per episode when there is one.
@@ -32,7 +47,9 @@ YouTube pays for "a real person who adds something" and refuses channels whose A
 Islands, open sea, rafts, Arctic ice, desert, jungle, caves, mountains, a stuck elevator, a sinking ship, a snowed-in cabin. Do not repeat a setting twice in a row.
 
 ## Tone and safety
-Tense but family-friendly. No gore, no self-harm, no cruelty to animals, no real disasters or victims, no politics. Danger comes from nature, bad luck and time.
+Tense but family-friendly. No gore, no self-harm, no cruelty to animals, no real disasters or victims, no politics. Danger comes from nature, bad luck and time, and in horror episodes from the Keeper or a stranger who isn't what they seem.
+
+Horror rules (owner's choice: creepy, no gore): no blood, no wounds described, no deaths on screen, no torture, no weapons used on people, no kidnapping shown. Nobody in the cast dies. Scares come from what is half-seen, heard or hinted at. A jump-scare beat is fine, but not in the first 2 seconds (the hook shows the danger instead). The boy is never hurt and never shown in the Keeper's grip: he is always running, hiding or just out of reach. The horror ends with the danger escaped and a question, never with despair.
 
 ## Titles, thumbnails and tags
 - Full episode title: first person, specific, with a number or a strange detail, under 60 characters. Example: "I Was Stranded on an Island That Was Sinking".

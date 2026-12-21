@@ -9,13 +9,17 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
 2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, set your HQ status to idle with result "Queue full (N scripts waiting)" and stop. Otherwise write one script this run.
 3. Next number N = highest episode number + 1. Create `episodes/epN/` with these files:
    - `script.json`: same shape as `episodes/ep1/script.json`, a list of scenes, each `{ "id": n, "lines": [sentences] }`. Use 9 to 11 scenes and 450 to 650 words. Write short spoken sentences of 6 to 18 words; each becomes one caption.
-   - `storyboard.md`: for every scene, the setting, time of day (day, dusk, night, storm or dawn), what the hero does, the camera, props needed, on-screen titles (DAY counters, the survival rule), and sound effects. Mark which lines end Part 1 and Part 2 (cliffhangers near 1/3 and 2/3).
+   - `storyboard.md`: start with a Cast list (every character: name, shirt colour, trousers, hair, hat or props, one trait), so the Producer can build them. Then, for every scene, the setting, time of day (day, dusk, night, storm or dawn), what the hero does, the camera, props needed, on-screen titles (DAY counters, the survival rule), and sound effects. Mark which lines end Part 1 and Part 2 (cliffhangers near 1/3 and 2/3).
    - `meta.json`: same shape as `episodes/ep1/meta.json`, with `"status": "scripted"`, `episode`, `title`, `description` (hook, 2-line summary, "New survival story every week", "This is a fictional animated story.", hashtags), `tags`, three `parts` (title and hook each), `hashtags`, `tiktok_caption`, and `thumbnail_text` (at most 3 words).
 4. Check the script against this list. Rewrite until every answer is yes:
    - Does the first sentence state the danger in under 15 words, with no context needed?
    - Does something new happen every 10 to 15 seconds (every 2 to 3 lines), with a bigger turn every 30 to 40 seconds? Read it line by line and mark any 3 lines in a row where nothing new happens; rewrite them.
    - Is the danger something the first image can *show*, not only say?
    - Is there one moment of Leo's own dry humour, outside the hook?
+   - From ep8: is Leo with other people (Gus, and 1 or 2 one-off survivors with their look written in the storyboard), with 4 people on screen at most?
+   - From ep8: are there 2 or 3 short comic beats besides Leo's aside, each right after a scare, and none in the hook, on a cut line or in the last line before the call to action?
+   - If N is divisible by 3 (from ep9), is it a horror episode (the Keeper, or a survivor who isn't what they seem) inside a real survival story, and does it keep every horror rule in the series bible (creepy, no gore, nobody in the cast dies, the boy never hurt)? If N is not divisible by 3, is there at most one small sign of the Keeper?
+   - With the extra people, is it still 450 to 500 words (the Analyst's rule below), with every quoted line 12 words or fewer?
    - Does the episode move the running mystery one step and pay off what the last episode promised?
    - If `bible/owner-notes.md` has unused ideas, does the episode use at least one (and mark it used there)?
    - Does the title use words people would search, and does the narration say them in the first 30 seconds?

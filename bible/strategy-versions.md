@@ -6,3 +6,4 @@ One row per version of the rules (bible, playbooks, lessons, editing rules). Res
 |---|---|---|---|---|---|---|
 | v1 | 2026-12-20 | 2b788b7 | Original bible and playbooks; 30-40 s change rule; long Shorts | ep1-ep4 | pending (retention not reported yet) | baseline, not proven |
 | v2 | 2026-12-20 | f76fe18 + 71b6553 | Reference-video upgrade, one episode a day, charter | ep5 onward (ep5 partly) | pending | testing |
+| v3 | 2026-12-20 | see commit "Owner direction: strategy v3" | Owner's direction: wider cast (Gus, one-off survivors, the Keeper), 2-3 comic beats, horror twist every ep divisible by 3 (creepy, no gore) | ep8 onward (horror: ep9, ep12, ep15...) | pending | testing |
