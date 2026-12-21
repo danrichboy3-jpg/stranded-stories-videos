@@ -19,3 +19,4 @@ Confounding note: X2 and X3 both start around ep5-ep7, and the one-a-day pace ch
 
 ## Run notes
 (Story Writer, Producer and Editor add short cycle reports here.)
+- 2026-12-20 20:05 UTC, Story Writer: wrote ep7 "I Was Trapped Below Deck on a Sinking Ship" (sinking ferry, 9 scenes, 479 words; Parts about 54/51/54 s by word count). Follows strategy v2: X2 (each Part under 60 s) and X3 (danger shown in the first frame, search words "trapped", "sinking ship" in line 1, Leo's humour in scene 2, no stock phrasing). Pays off ep6's promise (Leo finds the boy) and sets up ep8 (child's ticket to an island not on any map). Cost: 0 dollars, one scripting run. Risk: `tools/assemble.py` still pads every Part to 61 s, which would cancel X2 for ep6 and ep7; flagged in the storyboard for the Producer. No owner ideas were available to use. Nothing to escalate.

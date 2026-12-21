@@ -10,3 +10,4 @@ One line per episode: number, title, setting, narrator, status. The Story Writer
 | 4 | I Was Trapped in a Cave That Was Flooding | Flooding jungle cave, climb out through a chimney | Leo | scripted |
 | 5 | I Was Snowed In at a Cabin Something Kept Circling | Blizzard, snowed-in mountain ranger cabin, helicopter rescue | Leo | scripted |
 | 6 | My Cable Car Stopped 300 Feet Above a Frozen River | Stuck cable car over a mountain gorge in a storm, top-station rescue | Leo | scripted |
+| 7 | I Was Trapped Below Deck on a Sinking Ship | Sinking night ferry in fog, cabin below deck, lifeboat rescue | Leo | scripted |
