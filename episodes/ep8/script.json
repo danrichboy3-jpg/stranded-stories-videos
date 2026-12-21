@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "lines": [
+   "The tide was swallowing our sandbar, and the island was half a mile away.",
+   "Cold seawater swirled around our ankles in the fog, deeper every minute.",
+   "Then, on the empty beach ahead of us, someone lit a fire."
+  ]
+ },
+ {
+  "id": 2,
+  "lines": [
+   "This was the eighth time I got stranded, and this time I wasn't alone.",
+   "After the sinking ferry, I found a twenty-year-old child's ticket in my pocket.",
+   "It was for an island that isn't on any map.",
+   "On the back, in crayon, it said: take me home.",
+   "The crewman who pulled me into the lifeboat had seen that ticket.",
+   "His name was Gus, and he invited himself. Gus said,",
+   {
+    "who": "gus",
+    "text": "Where that kid goes, we go. Also, I'm bored."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "lines": [
+   "The ticket had faded numbers. Gus said they were coordinates.",
+   "We rented an old skiff with a cough in its motor. Gus named it Brenda.",
+   "Before we left, I texted my mom the numbers and a plan.",
+   "If I'm not back by Thursday, call the coast guard.",
+   "Rule number eight: always tell someone where you're going and when you'll be back.",
+   "My mom replied with nine anchor emojis, which I chose to read as support."
+  ]
+ },
+ {
+  "id": 4,
+  "lines": [
+   "Two hours out, the fog came down like a wall.",
+   "Brenda coughed, sputtered and died. Gus patted the motor and whispered to it.",
+   "We drifted in grey silence. No land, no birds, no signal.",
+   "Then a hard scrape shook the hull, and water bubbled up through the floor."
+  ]
+ },
+ {
+  "id": 5,
+  "lines": [
+   "We'd hit a sandbar at low tide. Brenda had a fist-sized hole.",
+   "Through the fog, a dark island rose ahead, and the sandbar ran toward it.",
+   "Gus took off his green hat. He only does that when he's scared.",
+   "We grabbed our bags and started walking before the tide came back."
+  ]
+ },
+ {
+  "id": 6,
+  "lines": [
+   "Halfway across, the water turned. It came in fast, sliding over the sand.",
+   "Ankles, then shins, then knees. Our bags got heavier with every step.",
+   "Gus held his one flare above his head. He'd named it Gloria.",
+   "I told him to light it. He shook his head.",
+   {
+    "who": "gus",
+    "text": "Gloria's for emergencies."
+   },
+   "I pointed at the sea, now up to my waist.",
+   {
+    "who": "gus",
+    "text": "Gloria's for a bigger emergency."
+   },
+   "That's when the fire flared up on the empty beach ahead."
+  ]
+ },
+ {
+  "id": 7,
+  "lines": [
+   "We waded the last stretch with our bags over our heads.",
+   "We crawled up the sand, soaked and shaking, and stumbled to the fire.",
+   "Driftwood, stacked neatly, burning hot. Nobody anywhere.",
+   "Beside it, small bare footprints led away into the trees.",
+   "The size of a child's feet. The boy with my face had been here."
+  ]
+ },
+ {
+  "id": 8,
+  "lines": [
+   "Gus dropped to his knees and kissed the sand.",
+   {
+    "who": "gus",
+    "text": "I will never complain about sand again."
+   },
+   "He complained about sand four minutes later.",
+   "Then a branch snapped behind us, and someone shouted from the trees."
+  ]
+ },
+ {
+  "id": 9,
+  "lines": [
+   "An old woman stepped out, holding a walking stick and huge binoculars.",
+   {
+    "who": "woman_1",
+    "text": "Are you the rescue? You look terrible for a rescue."
+   },
+   "Ruth was a birdwatcher, stuck here for two days.",
+   "Behind her came Theo, the young pilot who flew her in.",
+   "His seaplane's engine quit, and it came down in the lagoon.",
+   "Theo didn't say much. He kept checking his watch."
+  ]
+ },
+ {
+  "id": 10,
+  "lines": [
+   "I asked Ruth if they'd lit the fire for us.",
+   {
+    "who": "woman_1",
+    "text": "Lit it with what? We've had no matches for two days."
+   },
+   "The four of us stared at the flames.",
+   "So we weren't the only ones on this island.",
+   "And there was a second problem. Ruth's last water bottle ran dry that morning.",
+   "We needed water before dark, or tomorrow would be much worse."
+  ]
+ },
+ {
+  "id": 11,
+  "lines": [
+   "The footprints went inland, so we followed them while the light lasted.",
+   "Theo took the lead without being asked, straight up a narrow path.",
+   {
+    "who": "man_1",
+    "text": "It's up here. Keep left of the rocks."
+   },
+   "At the top stood a concrete water tank with a brass tap.",
+   "A new padlock on the hatch, on an island no map shows.",
+   "The small footprints stopped right at the tap, as if he'd waited for us.",
+   "I looked at Theo. He had walked straight here, like he knew the way."
+  ]
+ },
+ {
+  "id": 12,
+  "lines": [
+   "Then Gus did the useful thing. He filled Ruth's tin mug at the tap.",
+   "He set it in the coals and let it boil hard before anyone drank.",
+   "You never know what's living in a tank nobody admits to building.",
+   {
+    "who": "gus",
+    "text": "This is Kevin. Kevin is our hero now."
+   },
+   "We passed Kevin around until everyone had water. Then night fell."
+  ]
+ },
+ {
+  "id": 13,
+  "lines": [
+   "We slept back to back around the fire.",
+   "I woke at three in the morning to a sound like paper.",
+   "On my bag lay a cream envelope, sealed with green wax.",
+   "Inside was one line, in perfect handwriting.",
+   "Day three will be the hard one, Leo.",
+   "Only my mom knew I had until Thursday."
+  ]
+ },
+ {
+  "id": 14,
+  "lines": [
+   "Then I saw him, where the firelight met the wet sand. The boy.",
+   "Barefoot, orange shirt, my face, crouched low with a stick in his hand.",
+   "He wrote three words, looked straight at me, and ran into the dark.",
+   "A wave took the last word before I got there.",
+   "Two were left: don't trust.",
+   "I turned to wake the others. Theo's place by the fire was empty.",
+   "Day two is next. Subscribe so you don't miss it."
+  ]
+ }
+]

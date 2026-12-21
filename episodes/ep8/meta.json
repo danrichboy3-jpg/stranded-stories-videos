@@ -1,0 +1,86 @@
+{
+  "episode": 8,
+  "status": "scripted",
+  "day": 1,
+  "title": "I Was Stranded on an Island Missing From Every Map (Day 1)",
+  "title_options": [
+    "Someone Lit a Fire on Our Empty Island (Day 1)",
+    "I Was Stranded on a Sandbar as the Tide Came In (Day 1)",
+    "I Followed a 20-Year-Old Ticket to a Missing Island (Day 1)",
+    "Lost on an Island No Map Shows (Day 1)"
+  ],
+  "title_scores": {
+    "_note": "1-5 each: searchability / curiosity / specificity / honesty",
+    "I Was Stranded on an Island Missing From Every Map (Day 1)": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "Someone Lit a Fire on Our Empty Island (Day 1)": [
+      3,
+      5,
+      4,
+      5
+    ],
+    "I Was Stranded on a Sandbar as the Tide Came In (Day 1)": [
+      4,
+      3,
+      4,
+      5
+    ],
+    "I Followed a 20-Year-Old Ticket to a Missing Island (Day 1)": [
+      2,
+      4,
+      5,
+      5
+    ],
+    "Lost on an Island No Map Shows (Day 1)": [
+      4,
+      3,
+      3,
+      5
+    ]
+  },
+  "description": "The tide was swallowing our sandbar, the island was half a mile away, and someone on that empty beach had just lit a fire.\n\nLeo and Gus follow a twenty-year-old child's ticket to an island that isn't on any map. They meet two other castaways, find water someone else built a tank for, and at 3 a.m. the boy with Leo's face leaves a warning in the sand.\n\nDay 1 of 3. Subscribe to follow what happens to Leo next.\n\nThis is a fictional animated story.\n\n#survival #storytime #animation #stranded #islandsurvival",
+  "tags": [
+    "stranded on an island",
+    "island not on any map",
+    "survival story",
+    "animated story",
+    "survival animation",
+    "mystery island",
+    "castaway story",
+    "story time"
+  ],
+  "parts": [
+    {
+      "title": "The tide was rising. Then someone lit a fire 🔥 #shorts",
+      "hook": "The tide was swallowing our sandbar, and the island was half a mile away.",
+      "scenes": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "title": "Nobody on this island lit that fire #shorts",
+      "hook": "Lit it with what? We've had no matches for two days.",
+      "scenes": [
+        10,
+        11
+      ]
+    },
+    {
+      "title": "A boy wrote two words in the sand: don't trust #shorts",
+      "hook": "At 3 a.m., a cream envelope sealed with green wax lay on my bag.",
+      "scenes": [
+        13,
+        14
+      ]
+    }
+  ],
+  "hashtags": "#shorts #survival #storytime #animation #stranded #islandsurvival",
+  "tiktok_caption": "Stranded on an island that isn't on any map... and someone on the empty beach just lit a fire. 🔥 Day 1 #survival #storytime #animation #stranded #islandsurvival #fyp",
+  "thumbnail_text": "SOMEONE'S HERE"
+}

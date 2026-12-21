@@ -11,3 +11,4 @@ One line per episode: number, title, setting, narrator, status. The Story Writer
 | 5 | I Was Snowed In at a Cabin Something Kept Circling | Blizzard, snowed-in mountain ranger cabin, helicopter rescue | Leo | scripted |
 | 6 | My Cable Car Stopped 300 Feet Above a Frozen River | Stuck cable car over a mountain gorge in a storm, top-station rescue | Leo | scripted |
 | 7 | I Was Trapped Below Deck on a Sinking Ship | Sinking night ferry in fog, cabin below deck, lifeboat rescue | Leo | scripted |
+| 8 | I Was Stranded on an Island Missing From Every Map (Day 1) | Island not on any map: sandbar at rising tide, empty beach, water tank (story ep8-10, Day 1) | Leo (with Gus, Ruth, Theo) | scripted |
