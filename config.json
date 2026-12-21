@@ -46,7 +46,7 @@
   },
   "holds": {},
   "voices": {
-    "_note": "Voice per speaker (tools/narrate.py). script.json lines are strings (Leo) or {\"who\": key, \"text\": ...}. gus and vale are provisional until the owner picks from the audition (2026-12-20). The Keeper and the boy never speak. One-off survivors use woman_1/woman_2/man_1/man_2; the storyboard's Cast list says who is who.",
+    "_note": "Voice per speaker (tools/narrate.py). script.json lines are strings (Leo) or {\"who\": key, \"text\": ...}. Owner picked gus = am_puck (option A) and vale = bm_lewis (option B) from the audition, 2026-12-20. The Keeper and the boy never speak. One-off survivors use woman_1/woman_2/man_1/man_2; the storyboard's Cast list says who is who.",
     "leo": {
       "voice": "am_adam",
       "speed": 1.0
@@ -57,7 +57,7 @@
       "color": "#74c0fc"
     },
     "vale": {
-      "voice": "bm_george",
+      "voice": "bm_lewis",
       "speed": 0.9,
       "color": "#69db7c"
     },
