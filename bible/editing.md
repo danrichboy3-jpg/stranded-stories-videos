@@ -13,6 +13,8 @@ Owned by the Editor bot. The Producer follows every active rule when it writes s
 
 - Hook framing, prepared for Analyst request #1 (not a rule yet: no free experiment slot, so the Producer need not use it): `hookCam(target, t, opts)` in `engine/engine.js`. Call it at the end of a scene function, after the scene's own `cam()`, in the first scene of a vertical Short: for the first 1.6 s the camera is close on `target` (a character, `leo.userData.headG` for a face close-up, or a prop), centred at 40% height above the captions, with a slow push-in, then it eases back to the scene camera over 0.6 s. Options: `dir: 'front'` to see the face, `fill` (0.4 body, about 0.3 for a head), `dur`, `blend`. Wide video is never changed.
 
+- First-frame caption, prepared with E2 (not a rule yet): `drawCaption(g2, caps, t, { lead: 0.4 })` in the first scene of a vertical Short shows its first caption chunk from frame 0 instead of from 0.4 s, when the voice starts. Vertical only; other scenes keep `drawCaption(g2, caps, t)`. Pair it with `hookCam` when E2 starts.
+
 - Signature sting, prepared for Analyst request #2 (not a rule yet: no free experiment slot, so the Producer need not use it): `signature` in `tools/sfx.py`, an original 1.4 s sound (short rise, low hit, three bell notes D-A-G#), identical every time. To use it, add `"signature": 0.55` to the dict `cues.py` writes: `tools/sfx.py` then plays it 0.15 s after every caption that says "Rule number N" (in sync with the RULE #N card). Cue it by hand with `Q(scene, t, "signature", 0.5)` on each appearance of the mystery (the boy, Mr. Vale's signs). Don't put the generic `sting` on the same moment. Without the key nothing changes.
 
 ## Requests from the Analyst

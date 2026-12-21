@@ -61,8 +61,11 @@ function layout(g2, words, size) {
   return { lines, size, sp };
 }
 
+// opts.lead (vertical only, opt-in): show the scene's first caption `lead` seconds before its voice starts,
+// fully popped, so a Short's very first frame already has a big caption (seed rule). Default 0: unchanged.
 export function drawCaption(g2, caps, t, opts = {}) {
-  const c = caps.find(c => t >= c.start - 0.05 && t < c.end + 0.3); if (!c) return;
+  const lead = VERT && opts.lead > 0 && caps.length ? opts.lead : 0;
+  const c = caps.find((c, i) => t >= c.start - 0.05 - (i === 0 ? lead : 0) && t < c.end + 0.3); if (!c) return;
   if (!VERT) { // wide: unchanged sentence caption
     const size = 40, maxW = W * 0.86; g2.font = `${size}px ${FONT}`; const words = c.text.toUpperCase().split(' '), lines = []; let cur = '';
     for (const w of words) { const s = cur ? cur + ' ' + w : w; if (g2.measureText(s).width > maxW && cur) { lines.push(cur); cur = w; } else cur = s; } if (cur) lines.push(cur);
@@ -70,11 +73,12 @@ export function drawCaption(g2, caps, t, opts = {}) {
     lines.forEach((l, i) => { g2.save(); g2.globalAlpha = k; g2.font = `${size}px ${FONT}`; const lw = g2.measureText(l).width; stroke(g2, l, W / 2 - lw / 2, H - 70 - (lines.length - 1 - i) * 48 + (1 - k) * 10, size, c.color || '#fff', 0.16); g2.restore(); });
     return;
   }
-  const st = { ...CAPTION_STYLE, ...opts };
+  const { lead: _l, ...rest } = opts; const st = { ...CAPTION_STYLE, ...rest };
   const chunks = chunkCaption(c, st.maxWords, st.maxChars);
   const ch = chunks.find(k => t < k.end) || chunks[chunks.length - 1];
   const { lines, size, sp } = layout(g2, ch.words, st.size);
-  const k = clamp((t - ch.start + 0.02) / 0.12);                 // pop: 112% -> 100% in 0.12 s
+  const popAt = lead && c === caps[0] && ch === chunks[0] ? Math.min(ch.start, -1) : ch.start; // lead-in: already popped
+  const k = clamp((t - popAt + 0.02) / 0.12);                    // pop: 112% -> 100% in 0.12 s
   const s = 1 + 0.12 * (1 - ease(k));
   const lh = size * 1.08, y0 = H * st.y - (lines.length - 1) * lh / 2;
   g2.save(); g2.translate(W / 2, y0); g2.scale(s, s); g2.globalAlpha = 0.35 + 0.65 * clamp(k * 2);
