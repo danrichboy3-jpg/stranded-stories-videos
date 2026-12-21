@@ -1,6 +1,7 @@
 // Shorts-style captions (experiment E1, bible/experiments.md).
 // Vertical video: each narration caption is split into chunks of 1-3 words that pop in one at a time,
 // big and centred, with numbers and danger words in yellow. Wide video keeps the old sentence caption.
+// A character's quoted line (caption with `color`, from config.json voices) is drawn in that colour.
 //
 // usage in an episode's scenes.js:
 //   import { drawCaption } from '../../engine/captions.js';
@@ -66,7 +67,7 @@ export function drawCaption(g2, caps, t, opts = {}) {
     const size = 40, maxW = W * 0.86; g2.font = `${size}px ${FONT}`; const words = c.text.toUpperCase().split(' '), lines = []; let cur = '';
     for (const w of words) { const s = cur ? cur + ' ' + w : w; if (g2.measureText(s).width > maxW && cur) { lines.push(cur); cur = w; } else cur = s; } if (cur) lines.push(cur);
     const k = ease(prog(t, c.start - 0.05, c.start + 0.12));
-    lines.forEach((l, i) => { g2.save(); g2.globalAlpha = k; g2.font = `${size}px ${FONT}`; const lw = g2.measureText(l).width; stroke(g2, l, W / 2 - lw / 2, H - 70 - (lines.length - 1 - i) * 48 + (1 - k) * 10, size, '#fff', 0.16); g2.restore(); });
+    lines.forEach((l, i) => { g2.save(); g2.globalAlpha = k; g2.font = `${size}px ${FONT}`; const lw = g2.measureText(l).width; stroke(g2, l, W / 2 - lw / 2, H - 70 - (lines.length - 1 - i) * 48 + (1 - k) * 10, size, c.color || '#fff', 0.16); g2.restore(); });
     return;
   }
   const st = { ...CAPTION_STYLE, ...opts };
@@ -78,6 +79,6 @@ export function drawCaption(g2, caps, t, opts = {}) {
   const lh = size * 1.08, y0 = H * st.y - (lines.length - 1) * lh / 2;
   g2.save(); g2.translate(W / 2, y0); g2.scale(s, s); g2.globalAlpha = 0.35 + 0.65 * clamp(k * 2);
   lines.forEach((l, i) => { let x = -l.cw / 2;
-    l.cur.forEach(w => { stroke(g2, w, x, i * lh, size, isHot(w) ? st.hot : st.color); g2.font = `${size}px ${FONT}`; x += g2.measureText(w).width + sp; }); });
+    l.cur.forEach(w => { stroke(g2, w, x, i * lh, size, isHot(w) ? st.hot : (c.color || st.color)); g2.font = `${size}px ${FONT}`; x += g2.measureText(w).width + sp; }); });
   g2.restore();
 }

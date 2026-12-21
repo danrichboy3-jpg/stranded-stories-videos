@@ -44,5 +44,42 @@
       "max_new_experiments_per_day": 0
     }
   },
-  "holds": {}
+  "holds": {},
+  "voices": {
+    "_note": "Voice per speaker (tools/narrate.py). script.json lines are strings (Leo) or {\"who\": key, \"text\": ...}. gus and vale are provisional until the owner picks from the audition (2026-12-20). The Keeper and the boy never speak. One-off survivors use woman_1/woman_2/man_1/man_2; the storyboard's Cast list says who is who.",
+    "leo": {
+      "voice": "am_adam",
+      "speed": 1.0
+    },
+    "gus": {
+      "voice": "am_puck",
+      "speed": 1.05,
+      "color": "#74c0fc"
+    },
+    "vale": {
+      "voice": "bm_george",
+      "speed": 0.9,
+      "color": "#69db7c"
+    },
+    "woman_1": {
+      "voice": "af_heart",
+      "speed": 1.0,
+      "color": "#ffa8a8"
+    },
+    "woman_2": {
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "color": "#e599f7"
+    },
+    "man_1": {
+      "voice": "am_liam",
+      "speed": 1.0,
+      "color": "#ffc078"
+    },
+    "man_2": {
+      "voice": "am_echo",
+      "speed": 1.0,
+      "color": "#99e9f2"
+    }
+  }
 }
