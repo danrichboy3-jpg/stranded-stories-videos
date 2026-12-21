@@ -39,7 +39,7 @@ const caveG = new THREE.Group();
   for (let x = CX0; x <= CX1; x++) for (let z = CZ0; z <= CZ1; z++) { const [f, c] = cell(x, z);
     if (f >= 99 || f >= c) { cols.push([x, z, -4, TOPY_ROCK, 0]); continue; }
     cols.push([x, z, -4, f, 1]); if (c < TOPY_ROCK) cols.push([x, z, c, TOPY_ROCK, 2]); }
-  const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat(0xffffff, { roughness: 0.85 }), cols.length); im.castShadow = true; im.receiveShadow = true;
+  const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat(0xffffff, { roughness: 0.85 }), cols.length); im.castShadow = false; im.receiveShadow = true;
   const o = new THREE.Object3D(), col = new THREE.Color(), r = rnd(7);
   cols.forEach(([x, z, a, b, kind], i) => { o.position.set(x, (a + b) / 2, z); o.scale.set(1, b - a, 1); o.updateMatrix(); im.setMatrixAt(i, o.matrix);
     if (kind === 1) col.setHSL(0.08 + r() * 0.02, 0.18, (b > 1.5 ? 0.36 : 0.27) + r() * 0.05); else col.setHSL(0.07 + r() * 0.03, 0.14 + r() * 0.06, 0.3 + r() * 0.08);
@@ -476,6 +476,7 @@ export function frameAt(T, only = null) {
   this_caps = sc.captions;
   const fn = (S[sc.id] || S[1])(t, sc.duration);
   water.visible = false;
+  [lamp, fill, faceFill, guideLamp, crackLight, boyLight, ...team.map(p => p.userData.lamp)].forEach(l => { l.visible = l.intensity > 0 && (l !== boyLight || boyLight.visible); });
   renderer.render(scene, camera);
   g2.drawImage(renderer.domElement, 0, 0); fn && fn();
   return out;
