@@ -1,0 +1,44 @@
+# Video notes: what is doing well, what is doing badly, and why
+
+Kept by the Analyst at the owner's request (2026-12-21): every run looks at the YouTube numbers, says which videos and Shorts are doing well or badly, and why. **Facts** are numbers from YouTube (via Windsor) and say where they came from. **Hypotheses** are labelled and are not rules until the data backs them (charter: no verdict under 3 episodes or about 1,000 views per arm; under about 200 views on a video only hypotheses). When a hypothesis is confirmed or killed, move it to "Settled" with the evidence, and turn it into a rule for the right bot.
+
+## Current standings (newest first)
+
+### 2026-12-21 08:05 UTC (live Data API counts; YouTube Analytics has only reported up to Dec 18, so no retention, average %, traffic sources or viewed-vs-swiped exist yet for any of our videos)
+
+| Video | Type | Age | Views | Since 02:50 UTC | Likes / comments / subs | Verdict |
+|---|---|---|---|---|---|---|
+| ep1 full "I Was Stranded on an Island That Was Sinking" | Long 3:14 | 24 h | **135** | +20 | 0 / 0 / 0 | **Best video** (65% of all views) |
+| ep2 full "I Was Stranded on Ice That Was Breaking Apart" | Long 3:31 | 19 h | 44 | +14 (+11 since 04:50) | 0 / 0 / 0 | Good: fastest riser right now |
+| ep1 Part 3 "How I escaped the sinking island" | Short 1:15 | 22 h | **19** | +7 | 0 / 0 / 0 | **Best Short** |
+| ep1 Part 2 "The ocean took more of my island every night" | Short 1:02 | 23 h | 5 | +4 | 0 / 0 / 0 | Weak |
+| ep1 Part 1 "I had 7 days before my island disappeared" | Short 1:08 | 23.5 h | 3 | +2 | 0 / 0 / 0 | Bad |
+| ep2 Part 3 "The ice cracked right through my camp" | Short 1:14 | 17.5 h | 3 | 0 | 0 / 0 / 0 | Bad |
+| ep2 Part 2 "My ice floe was shrinking every hour" | Short 1:20 | 18 h | **0** | 0 | 0 / 0 / 0 | **Worst**: not shown at all |
+| ep2 Part 1 "I was stranded on a slab of melting ice" | Short 1:05 | 18.5 h | **0** | 0 | 0 / 0 / 0 | **Worst**: not shown at all |
+
+Total 209 views; full episodes 179 (86%), six Shorts 30 (14%).
+
+## Patterns and why (facts first, then hypotheses)
+
+1. **Full episodes get views; Shorts are barely being shown.** (Fact: 179 vs 30 views.) Benchmarks say a new channel's Shorts usually out-pull its long videos: vidIQ's study of 367,000 new channels found a median of about 1,362 views in 30 days for a first Short against about 180 for a first long video. Our long videos are on or above that track after one day; our Shorts are far below it. So the problem is specific to the Shorts, at stage 1 (distribution).
+   - Hypothesis A, length: all six Shorts run 62-80 s. In YouMind's sample of 27,710 Shorts from small channels, 61-180 s Shorts had a median of 291 views against 993 for 1-15 s, and 62% stayed under 500. Being tested as X2 (every Part under 60 s from ep6).
+   - Hypothesis B, upload pattern: each episode went out as 4 videos in 90 minutes (full, then Parts 30 min apart), 8 videos on the channel's first day. The pace is now 1 episode a day; ep3 onward will show whether that helps.
+   - Hypothesis C, too early: Shorts can take 24-72 h to get their first push. Re-check at 48 h and 72 h before concluding.
+2. **Part 3 is the best Short in both episodes** (fact: ep1 19 vs 5 and 3; ep2 3 vs 0 and 0). Two out of two, but tiny numbers.
+   - Hypothesis D, title: Part 3 titles promise the payoff or action ("How I escaped…", "…cracked right through my camp 🚨"); Part 1 and Part 2 titles describe the situation. Test only once a slot is free; check against ep3 and ep4.
+   - Hypothesis E, source: Part 3 may be reached from the full episode or the channel page, not the Shorts feed. Traffic sources will tell (expected Dec 22-23).
+3. **ep1 beats ep2 about 3 to 1 on both formats** (fact). Do not read this as "the island beats the ice" (owner's rule: under about 2,000 views a weak result means "not shown enough yet"). Likely causes: ep1 had 5 more hours, and was the channel's first upload.
+4. **0 likes, 0 comments, 0 subscribers on 209 views** (fact). Small channels' median like rate is about 2% (YouMind), so about 4 likes would be typical. Hypothesis F: many views stop early or are low-intent. Average view percentage will tell (expected Dec 22-23). If average % is low, the fix is story pacing; if it is fine, the fix is a clear ask at the end (subscribe or comment prompt).
+
+## What was changed because of these notes
+- 2026-12-21 08:15 UTC: live descriptions of ep1 full (3I9PGXvi4j0) and ep2 full (dK8lgxweV9Q) corrected and linked to each other. Old line, ep1: "New survival story every week. Subscribe so you don't miss story #2." Old line, ep2: "New survival story every week." New lines: a link to the other episode, then "Subscribe to follow what happens to Leo next." Watch whether ep2 full gains faster in the next 24 h (baseline: +14 views in the 5 h before the change).
+- Producer: 2 rules (no schedule or story-number promise; full episodes link to each other). Story Writer: 1 rule (same description line). ep5-ep7 meta.json fixed.
+- No story, editing or Shorts rules added: no retention or swipe data exists yet, so any such rule would be a guess.
+
+## Settled
+(nothing yet: no video has enough data)
+
+## Next look
+- Dec 21 18:47 PT daily report: 48-hour counts for ep1 and ep2 Shorts (Hypothesis C), and ep3 if it is live.
+- Dec 22-23: first retention curves, average %, traffic sources. Map drops to scenes with timing.json; check the "My name is Leo" line at about 0:11 in both full episodes.
