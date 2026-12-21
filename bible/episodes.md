@@ -8,3 +8,4 @@ One line per episode: number, title, setting, narrator, status. The Story Writer
 | 2 | I Was Stranded on Ice That Was Breaking Apart | Arctic sea ice, drifting floe | Leo | published |
 | 3 | I Was Stranded in a Desert With One Bottle of Water | Desert, sandstorm-stuck truck, walk to mining camp | Leo | scripted |
 | 4 | I Was Trapped in a Cave That Was Flooding | Flooding jungle cave, climb out through a chimney | Leo | scripted |
+| 5 | I Was Snowed In at a Cabin Something Kept Circling | Blizzard, snowed-in mountain ranger cabin, helicopter rescue | Leo | scripted |
