@@ -4,3 +4,6 @@ out/
 stills/
 *.tmp.mp4
 __pycache__/
+graphify-out/cache/
+graphify-out/graph.html
+graphify-out/.graphify_partition_cache.json

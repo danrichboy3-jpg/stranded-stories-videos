@@ -4,6 +4,7 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
 
 ## Each run
 0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
+0. Project map: when you need to find something in the code (`engine/`, `tools/`, `pipeline/`, `episodes/*/scenes.js` or `cues.py`), read `graphify-out/GRAPH_REPORT.md` first and go straight to the files and functions it points to, instead of grepping or reading whole folders. Skip this when your run does not touch code.
 0. Read `bots/reporting.md` and keep your status document `bots/story` in the HQ app current all through the run (start, each step, end).
 1. Read `config.json`, `bible/series.md` (including "Our fingerprint"), `bible/owner-notes.md`, `bible/lessons.md`, `bible/episodes.md`, and the newest file in `reports/` if any.
 2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, set your HQ status to idle with result "Queue full (N scripts waiting)" and stop. Otherwise write one script this run.

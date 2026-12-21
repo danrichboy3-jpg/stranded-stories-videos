@@ -4,6 +4,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 
 ## Each run
 0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
+0. Project map: when you need to find something in the code (`engine/`, `tools/`, `pipeline/`, `episodes/*/scenes.js` or `cues.py`), read `graphify-out/GRAPH_REPORT.md` first and go straight to the files and functions it points to, instead of grepping or reading whole folders. Skip this when your run does not touch code.
 0. Read `bots/reporting.md` and keep your status document `bots/producer` in the HQ app current all through the run (start, each step, end).
 1. Setup: run `tools/setup.sh` (installs node packages, voice model and font into `~/.cache/stranded`).
 2. Claim an episode. Producer runs start every hour and a render takes longer than that, so several runs may be working at once; each must take a different episode.

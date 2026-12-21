@@ -10,6 +10,7 @@ Job: make every episode and Short look and feel more watchable than the last, an
 
 ## Each run (every 2 hours)
 0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
+0. Project map: when you need to find something in the code (`engine/`, `tools/`, `pipeline/`, `episodes/*/scenes.js` or `cues.py`), read `graphify-out/GRAPH_REPORT.md` first and go straight to the files and functions it points to, instead of grepping or reading whole folders. Skip this when your run does not touch code.
 0. Read `bots/reporting.md` and keep your status document `bots/editor` in the HQ app current all through the run.
 1. Run `tools/setup.sh`. Read `config.json`, `bible/series.md`, `bible/lessons.md`, `bible/editing.md` (including "Requests from the Analyst"), `bible/experiments.md`, the newest report, and this file's "Learned techniques".
 2. **Close experiments.** For every experiment the Analyst has given a verdict: keep → make it a permanent rule or the engine default; revert → undo the change and add what you learned to "Learned techniques". Inconclusive after 6 episodes → revert to the simpler version.
@@ -18,7 +19,7 @@ Job: make every episode and Short look and feel more watchable than the last, an
 4. **Build it** as a general improvement (an engine helper, a caption style, an assembly step, or a rule the Producer applies in scenes), keeping episode 1 renderable.
 5. **Test it:** run `QUICK=1 pipeline/produce.sh ep1` and the newest produced episode, look at every still, and render a 10-second vertical sample of the changed moment (`node engine/render.js --ep epN --vert --start S --end E`) and check frames from it with ffmpeg. If anything is broken, unreadable, flickers, or faces leave the frame, fix it or abandon the change. Never commit a change you have not looked at.
 6. **Log it** in `bible/experiments.md`: date, the change, why (data or request), which episode number is the first to use it, and the metric that should move (for example "Shorts viewed vs swiped above 70%"). Add or update the rule in `bible/editing.md` with the experiment id.
-7. Write a short cycle report under "Run notes" in `bible/improvement-log.md`. Commit "Editor: <change>" and push. Episodes already claimed (status "producing") keep the old style; the next claim uses the new one.
+7. Write a short cycle report under "Run notes" in `bible/improvement-log.md`. If you changed code in `engine/` or `tools/`, refresh the project map first: `pip install --break-system-packages -q graphifyy && graphify update .`, and commit `graphify-out/` with your change. Commit "Editor: <change>" and push. Episodes already claimed (status "producing") keep the old style; the next claim uses the new one.
 
 ## Rules
 - One measurable change per run; never several untested changes at once.

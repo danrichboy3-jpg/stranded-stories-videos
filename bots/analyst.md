@@ -4,6 +4,7 @@ Job: work out why videos are not going viral, and fix it by changing what the ot
 
 ## Each run
 0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
+0. Project map: when you need to find something in the code (`engine/`, `tools/`, `pipeline/`, `episodes/*/scenes.js` or `cues.py`), read `graphify-out/GRAPH_REPORT.md` first and go straight to the files and functions it points to, instead of grepping or reading whole folders. Skip this when your run does not touch code.
 0. Read `bots/reporting.md` and keep your status document `bots/analyst` in the HQ app current all through the run (start, each step, end).
 1. Read `config.json`, `bible/series.md`, `bible/lessons.md`, `bible/editing.md`, `bible/experiments.md`, every `episodes/*/meta.json` and `timing.json`, and the last 7 reports in `reports/`.
 2. Pull data from the Windsor `youtube` connector (account `config.windsor_youtube_account`). Field ids come from get_fields; these were verified:
