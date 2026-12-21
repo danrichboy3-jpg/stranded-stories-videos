@@ -37,5 +37,9 @@
     "part3": "https://youtube.com/shorts/_yqcmAvh7EI"
   },
   "shorts_schedule": "Dec 20, 2026 5:27 / 5:57 / 6:27 AM PT",
-  "tiktok": "not staged on the PC this run (folder not connected); files attached in the Producer session"
+  "tiktok": "not staged on the PC this run (folder not connected); files attached in the Producer session",
+  "cost": {
+    "render_minutes": "unknown",
+    "paid_tools": 0
+  }
 }

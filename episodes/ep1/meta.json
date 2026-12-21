@@ -3,13 +3,40 @@
   "status": "published",
   "title": "I Was Stranded on an Island That Was Sinking",
   "description": "Day 1, my island was the size of a football field. By day 7, it was the size of a bedroom. Every night, the ocean took a little more.\n\nNew survival story every week. Subscribe so you don't miss story #2.\n\nThis is a fictional animated story.\n\n#survival #animation #survivalstory",
-  "tags": ["survival story", "stranded on an island", "animated story", "sinking island", "survival animation", "castaway", "island survival", "raft escape"],
+  "tags": [
+    "survival story",
+    "stranded on an island",
+    "animated story",
+    "sinking island",
+    "survival animation",
+    "castaway",
+    "island survival",
+    "raft escape"
+  ],
   "parts": [
-    {"title": "I had 7 days before my island disappeared 🏝️ Part 1 #shorts", "hook": "Day 1, my island was the size of a football field. By day 7, it was the size of a bedroom."},
-    {"title": "The ocean took more of my island every night 🌊 Part 2 #shorts", "hook": "The tide came in... and didn't go back as far."},
-    {"title": "How I escaped the sinking island 🛶 Part 3 #shorts", "hook": "My island had two days left. Wood floats."}
+    {
+      "title": "I had 7 days before my island disappeared 🏝️ Part 1 #shorts",
+      "hook": "Day 1, my island was the size of a football field. By day 7, it was the size of a bedroom."
+    },
+    {
+      "title": "The ocean took more of my island every night 🌊 Part 2 #shorts",
+      "hook": "The tide came in... and didn't go back as far."
+    },
+    {
+      "title": "How I escaped the sinking island 🛶 Part 3 #shorts",
+      "hook": "My island had two days left. Wood floats."
+    }
   ],
   "hashtags": "#shorts #survival #storytime #animation #stranded",
   "tiktok_caption": "Day 1 it was a football field. Day 7 it was a bedroom. 🏝️ #survival #storytime #animation #stranded #fyp",
-  "youtube": {"full": "https://youtu.be/3I9PGXvi4j0", "part1": "https://www.youtube.com/watch?v=SG6e-OJ0mFg"}
+  "youtube": {
+    "full": "https://youtu.be/3I9PGXvi4j0",
+    "part1": "https://www.youtube.com/watch?v=SG6e-OJ0mFg",
+    "part2": "https://youtube.com/shorts/JYve41IUn8U",
+    "part3": "https://youtube.com/shorts/nJpjbjltwPw"
+  },
+  "cost": {
+    "render_minutes": "unknown",
+    "paid_tools": 0
+  }
 }
