@@ -69,6 +69,21 @@ Horror rules (owner's choice: creepy, no gore): no blood, no wounds described, n
 - Hashtags: #shorts #survival #storytime #animation #stranded, plus one about the setting. Hashtags and tags play only a small role; the title, thumbnail and description together decide the click, so spend the effort there.
 - Use the words a person would search ("stranded on an island", "snowed in", "trapped in a cave") in the title and say them out loud in the first 30 seconds of narration.
 
+### Click-worthy titles (owner's direction, 2026-12-20, from ep8)
+The title is the first thing people decide on. From ep8 every title must make a stranger need to know what happened, using the words our niche searches for, and it must be true.
+- **Niche words first.** Open with, or put early, a search phrase of the survival / stranded / horror-story niche: "I Was Stranded...", "I Was Trapped...", "I Survived 3 Days...", "Lost on...", "Nobody Came for Us...". Survival and "I survived" story viewers search in the first person.
+- **One curiosity gap.** Add one strange, specific detail the viewer can't explain without watching: an island that isn't on any map, a lantern burning on an empty beach, footprints that start in the sea, a note that knew my name. Specific beats vague: "a note that knew my name" beats "something creepy happened".
+- **Stakes or a number** where it fits: a clock, a count or a limit (3 days, one match, 40 feet of rope, the last lifeboat).
+- **Horror days (Day 2) lean into dread:** "something", "someone", "who", "don't", "never", knocking, watching, footsteps, whispering. Survival days lean into the danger and the clock.
+- **Series tag at the end:** full episodes end with "(Day 1)", "(Day 2)", "(Day 3)", so returning viewers find the next one and new ones know where to start. The whole title stays under 60 characters, tag included.
+- **Shape:** sentence case or title case, at most one word in capitals, no "!!!", no emojis in full-episode titles (one emoji is fine in a Short's title).
+- **Honest:** everything the title says must happen in the video, and the thumbnail shows that moment. No fake rescues, deaths or real-event claims. Misleading titles break YouTube's rules and burn the viewers we're trying to keep.
+- **Thumbnail text adds, never repeats:** it's a second hook. With the title "I Was Stranded on an Island That Isn't on Any Map (Day 1)", use "WHO LIT THIS?" on the thumbnail, not "NOT ON MAPS".
+- **Shorts titles (highlights from ep8):** a hook under 50 characters that makes sense alone, then "#shorts". No "Part N". Short 3's title teases the cliffhanger without giving away its answer.
+- **Write 5, keep 1:** write 5 different title options, score each from 1 to 5 on searchability, curiosity, specificity and honesty, use the best one, and keep the other 4 in meta.json `title_options` so the Analyst can swap or test them later.
+
+Example (ep8-10 story, for the style, not to copy word for word): "I Was Stranded on an Island That Isn't on Any Map (Day 1)", "Something Was Lighting Fires on Our Empty Island (Day 2)", "We Found Out Who Owns the Island (Day 3)". Short: "This beach was empty. So who lit the fire? #shorts".
+
 ## Pace and posting
 - Quality over quantity. More uploads do not help a video get picked up; a better video does. At most `config.max_episodes_per_day` full episodes per day (each with its 3 Shorts).
 - Posting time does not matter (except for news); do not optimise it.
