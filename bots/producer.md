@@ -6,6 +6,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 0. Read `bots/reporting.md` and keep your status document `bots/producer` in the HQ app current all through the run (start, each step, end).
 1. Setup: run `tools/setup.sh` (installs node packages, voice model and font into `~/.cache/stranded`).
 2. Claim an episode. Producer runs start every hour and a render takes longer than that, so several runs may be working at once; each must take a different episode.
+   - Pace: count full episodes published (or scheduled) in the last 24 hours, from meta.json `youtube` links and `published_at`. If that is `config.max_episodes_per_day` or more, set HQ status to idle with result "Daily limit reached (quality over quantity)" and stop. Record `published_at` (ISO time) in meta.json when you publish.
    - Pick the lowest-numbered episode whose `meta.json` has `"status": "scripted"`, or `"status": "producing"` with a `claimed_at` older than `config.claim_stale_hours` (a run that died). If there is none, set your HQ status to idle with result "Nothing to produce" and stop.
    - Set `"status": "producing"` and `"claimed_at"` (ISO time) in its meta.json, commit "Producer: claim epN" and push. If the push is rejected, run `git pull --rebase`, check whether another run claimed that episode, and if so pick the next one.
    - Read `bible/editing.md` (the Editor bot's current style rules) and follow every active rule when you write the scenes.
@@ -31,7 +32,9 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 ## Rules
 - Never publish an episode whose stills you have not looked at.
 - If a render or upload fails twice, set `"status": "needs_help"` with the error in meta.json, notify the owner, and stop.
-- Do not delete videos from YouTube, and do not change any channel settings.
+- Do not delete videos from YouTube, and do not change any channel settings. Never delete and re-upload a video that underperformed; it looks like spam to YouTube.
+- Do not try to optimise upload times; post when the episode is ready (within the daily limit).
+- Hashtags are a small factor: keep the series set, and put the effort into the title, thumbnail and description working together.
 
 ## Rules from the Analyst
 The Analyst bot maintains this section from viewer data (titles, descriptions, upload times, Short lengths). Follow every line.

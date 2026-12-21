@@ -4,7 +4,7 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
 
 ## Each run
 0. Read `bots/reporting.md` and keep your status document `bots/story` in the HQ app current all through the run (start, each step, end).
-1. Read `config.json`, `bible/series.md`, `bible/lessons.md`, `bible/episodes.md`, and the newest file in `reports/` if any.
+1. Read `config.json`, `bible/series.md` (including "Our fingerprint"), `bible/owner-notes.md`, `bible/lessons.md`, `bible/episodes.md`, and the newest file in `reports/` if any.
 2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, set your HQ status to idle with result "Queue full (N scripts waiting)" and stop. Otherwise write one script this run.
 3. Next number N = highest episode number + 1. Create `episodes/epN/` with these files:
    - `script.json`: same shape as `episodes/ep1/script.json`, a list of scenes, each `{ "id": n, "lines": [sentences] }`. Use 9 to 11 scenes and 450 to 650 words. Write short spoken sentences of 6 to 18 words; each becomes one caption.
@@ -12,7 +12,13 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
    - `meta.json`: same shape as `episodes/ep1/meta.json`, with `"status": "scripted"`, `episode`, `title`, `description` (hook, 2-line summary, "New survival story every week", "This is a fictional animated story.", hashtags), `tags`, three `parts` (title and hook each), `hashtags`, `tiktok_caption`, and `thumbnail_text` (at most 3 words).
 4. Check the script against this list. Rewrite until every answer is yes:
    - Does the first sentence state the danger in under 15 words, with no context needed?
-   - Does something change every 30 to 40 seconds?
+   - Does something new happen every 10 to 15 seconds (every 2 to 3 lines), with a bigger turn every 30 to 40 seconds? Read it line by line and mark any 3 lines in a row where nothing new happens; rewrite them.
+   - Is the danger something the first image can *show*, not only say?
+   - Is there one moment of Leo's own dry humour, outside the hook?
+   - Does the episode move the running mystery one step and pay off what the last episode promised?
+   - If `bible/owner-notes.md` has unused ideas, does the episode use at least one (and mark it used there)?
+   - Does the title use words people would search, and does the narration say them in the first 30 seconds?
+   - Is it free of stock AI phrasing (the list in the series bible)?
    - Do the Part 1 and Part 2 cut lines end on an open question?
    - Is the survival fact correct and safe?
    - Does it follow every active rule in `bible/lessons.md`, and every rule in the "Rules from the Analyst" section below?
@@ -22,7 +28,7 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
 5. Create `episodes/epN` in the HQ app with status "scripted" (see `bots/reporting.md`). Add a line to `bible/episodes.md`. Commit with message "Story Writer: script for epN" and push to `main`.
 
 ## Rules
-- Write only under `episodes/epN/` and in `bible/episodes.md`.
+- Write only under `episodes/epN/`, in `bible/episodes.md`, and the "used in epN" marks in `bible/owner-notes.md`.
 - Never edit `bible/lessons.md` (the Analyst owns it) or `engine/`.
 
 ## Rules from the Analyst

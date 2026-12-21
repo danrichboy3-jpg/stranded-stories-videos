@@ -14,5 +14,6 @@
   "max_scripts_waiting": 3,
   "pc_videos_folder": "C:\\Users\\PC\\Videos\\Stranded Stories",
   "producer_runs": "every hour; several runs can work on different episodes at once",
-  "claim_stale_hours": 3
+  "claim_stale_hours": 3,
+  "max_episodes_per_day": 1
 }

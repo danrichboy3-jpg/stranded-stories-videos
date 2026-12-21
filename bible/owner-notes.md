@@ -1,0 +1,12 @@
+# Owner's notes: the human fingerprint
+
+This is the owner's file. Put your own ideas here: jokes Leo would make, things that happened to you, settings you want, how the mystery should go, a character's hat or shoes, lines you love. The Story Writer must use at least one unused item per episode and mark it "(used in epN)". Your ideas are what make this channel yours instead of a template, and they're what YouTube looks for when it reviews the channel for monetization.
+
+## Ideas, jokes and lines
+- (add yours here)
+
+## How the mystery should go
+- (optional: where the boy story is heading, what he wants, how it ends)
+
+## Things never to do
+- (optional)

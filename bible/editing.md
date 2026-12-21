@@ -10,7 +10,8 @@ Owned by the Editor bot. The Producer follows every active rule when it writes s
 
 ## Requests from the Analyst
 The Analyst adds ranked requests here from viewer data. The Editor handles the top one each run and marks it done with the experiment id.
-- (none yet)
+- 1. (owner, 2026-12-20, from a reference channel in our niche that monetized in 7 days) First second of every vertical video: open on the thing that makes people stop (the danger, the surprise, the rule of the world), shown close and readable, not a character standing in a wide shot. Matches the gap noted in "Learned techniques" (ep3 opens with Leo a few pixels tall for ~5 s). Metric: Part 1 viewed vs swiped away.
+- 2. (owner, 2026-12-20, same source) A recognisable signature sound: one short original sting that plays every time the "Rule #N" card appears and again on each appearance of the mystery. People should recognise our videos by ear. Metric: average view percentage and returning viewers.
 
 ## Retired
 (none yet)

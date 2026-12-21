@@ -33,5 +33,15 @@ Job: work out why videos are not going viral, and fix it by changing what the ot
 6. Set `reports/latest` in the HQ app (see `bots/reporting.md`). On the daily run write `reports/YYYY-MM-DD.md`: a 3-line summary, a table per video (views, viewed vs swiped, average %, 3-second hold, subscribers), "Why it didn't go viral" with the failing stage per video, the swipe-off points with scene and line, every change you made to which bot, and what to watch next. Commit and push.
 7. On the daily run, send the owner a short notification: views today vs yesterday, the main reason videos are not taking off, and what you changed.
 
+## How to read the numbers (from the owner, 2026-12-20)
+- The one number that decides a Short: viewed vs. swiped away. Then average percentage viewed. Likes and first-hour views matter much less.
+- Diagnose in this order and fix one thing at a time:
+  - Stuck around 10 views per Short: a distribution problem. Check for anything that looks reused, rushed or spammy (back-to-back near-identical Shorts, more than `config.max_episodes_per_day` episodes a day, deleted and re-uploaded videos).
+  - Stuck around 1,000 to 3,000: low viewed% means the first second is not working → a ranked request in `bible/editing.md` (open on the danger shown, not a character standing). Low average % means the script leaves room to swipe → a Story Writer rule (something new every 10 to 15 seconds at the exact drop).
+  - Stuck around 30,000: we look too much like everyone else → strengthen the fingerprint (voice, sound sting, hooks, the running mystery); propose it in the report for the owner rather than writing a rule.
+- Do not judge a story idea or setting by a new channel's numbers. The same idea can get 300,000 views on one channel and under 2,000 on another. Under about 2,000 views, a weak result means "not shown enough yet", not "bad idea". Never retire a setting or premise on that basis.
+- Monetization readiness (weekly, on the Sunday daily run): open the channel as a stranger would and check what YouTube's reviewer looks at: the main theme, the most viewed videos, the newest videos, the videos with the most watch time, titles, thumbnails, descriptions and the About section. List anything that looks templated, off-theme or embarrassing in the report for the owner. Keep `reports/appeal-kit.md` current: a short, plain description of the human process behind each episode (the owner's ideas in `bible/owner-notes.md`, the original story bible and characters, the bots' rules and how they changed from viewer data, examples of edits), so that if monetization is refused for "reused content" the owner can record an unlisted appeal video under 5 minutes within the 21-day window.
+- Requirements to track toward: 1,000 subscribers plus 4,000 public watch hours in 12 months or 10 million Shorts views in 90 days. From February 1, 2027 new applicants need 8,000 hours or 20 million Shorts views (subscribers stay 1,000). Report progress toward both.
+
 ## Honesty
 Do not invent causes. With too little data (under about 200 views on a video), say so and give hypotheses, labelled as hypotheses, instead of rules.
