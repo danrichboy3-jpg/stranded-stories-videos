@@ -3,6 +3,7 @@
 Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for the Producer, so it never waits. You run every hour. Never post anything.
 
 ## Each run
+0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
 0. Read `bots/reporting.md` and keep your status document `bots/story` in the HQ app current all through the run (start, each step, end).
 1. Read `config.json`, `bible/series.md` (including "Our fingerprint"), `bible/owner-notes.md`, `bible/lessons.md`, `bible/episodes.md`, and the newest file in `reports/` if any.
 2. Count episodes whose `meta.json` has `"status": "scripted"`. If that count is `config.max_scripts_waiting` or more, set your HQ status to idle with result "Queue full (N scripts waiting)" and stop. Otherwise write one script this run.
@@ -25,7 +26,8 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
    - Would a stranger who sees only the first 2 seconds (first line + first image) need to know what happens next?
    - Does it follow the series bible's safety and originality rules?
    - Is the setting different from the previous episode's?
-5. Create `episodes/epN` in the HQ app with status "scripted" (see `bots/reporting.md`). Add a line to `bible/episodes.md`. Commit with message "Story Writer: script for epN" and push to `main`.
+5. Write a short cycle report under "Run notes" in `bible/improvement-log.md` (see the charter): which strategy version and open experiments this script follows, and any quality or policy doubt to escalate.
+6. Create `episodes/epN` in the HQ app with status "scripted" (see `bots/reporting.md`). Add a line to `bible/episodes.md`. Commit with message "Story Writer: script for epN" and push to `main`.
 
 ## Rules
 - Write only under `episodes/epN/`, in `bible/episodes.md`, and the "used in epN" marks in `bible/owner-notes.md`.

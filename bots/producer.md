@@ -3,6 +3,7 @@
 Job: turn the oldest ready script into a finished episode and Shorts, upload them to YouTube, and stage the TikTok files.
 
 ## Each run
+0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
 0. Read `bots/reporting.md` and keep your status document `bots/producer` in the HQ app current all through the run (start, each step, end).
 1. Setup: run `tools/setup.sh` (installs node packages, voice model and font into `~/.cache/stranded`).
 2. Claim an episode. Producer runs start every hour and a render takes longer than that, so several runs may be working at once; each must take a different episode.
@@ -27,7 +28,8 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
    - If YouTube Studio says the daily upload limit is reached, leave the remaining uploads for the next run (keep the status "producing", note `"pending_uploads"` in meta.json) and finish without an error. The next run that finds `pending_uploads` on an episode it claims does only the uploads.
    - If the browser is unreachable (the PC is off), upload only the full episode through Windsor `youtube_upload_video` (free plan: one upload a day) and leave the parts for the next run.
 8. TikTok, which cannot be automated: copy part1-3.mp4 to `config.pc_videos_folder\TikTok queue\epN\`. Write `captions.txt` next to them with each part's caption (meta.json `tiktok_caption`, plus "Part k"). Send the owner a notification: "Episode N is live on YouTube; TikTok parts are in Videos/Stranded Stories/TikTok queue/epN".
-9. Update `episodes/epN` in the HQ app (status "producing" while you render, then "published" with the YouTube link). Set meta.json `"status": "published"`, update `bible/episodes.md`, commit and push.
+9. Record `cost` in meta.json: `render_minutes` (wall-clock of the full render) and `paid_tools` (any paid service used, with dollars; usually none). Write a short cycle report under "Run notes" in `bible/improvement-log.md`.
+10. Update `episodes/epN` in the HQ app (status "producing" while you render, then "published" with the YouTube link). Set meta.json `"status": "published"`, update `bible/episodes.md`, commit and push.
 
 ## Rules
 - Never publish an episode whose stills you have not looked at.

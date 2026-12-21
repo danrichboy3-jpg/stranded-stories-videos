@@ -1,4 +1,5 @@
 # Instructions for Claude sessions in this repository
+- Highest priority: read `bots/charter.md` first, every run. It overrides the playbooks until the owner says otherwise.
 - This repository runs the Stranded Stories channel. Before acting, read `README.md`, `config.json` and the playbook in `bots/` for the bot you are running as.
 - Commit as "Stranded Stories <bot@stranded-stories>" and push to `main`. Never force-push `main`; only `pipeline/publish_media.sh` force-pushes the `media` branch.
 - Never commit `node_modules/`, `build/` or `out/`.

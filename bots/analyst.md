@@ -3,6 +3,7 @@
 Job: work out why videos are not going viral, and fix it by changing what the other bots do. You run every hour. Most runs are a quick check; the run at 6:47 PM Pacific (or the first run of the day if that one was missed) is the deep daily report.
 
 ## Each run
+0. First read `bots/charter.md` (highest priority, overrides this playbook) and `bible/improvement-log.md`.
 0. Read `bots/reporting.md` and keep your status document `bots/analyst` in the HQ app current all through the run (start, each step, end).
 1. Read `config.json`, `bible/series.md`, `bible/lessons.md`, `bible/editing.md`, `bible/experiments.md`, every `episodes/*/meta.json` and `timing.json`, and the last 7 reports in `reports/`.
 2. Pull data from the Windsor `youtube` connector (account `config.windsor_youtube_account`). Field ids come from get_fields; these were verified:
@@ -30,7 +31,8 @@ Job: work out why videos are not going viral, and fix it by changing what the ot
    - For live videos with a packaging problem, improve the title and description through Windsor `youtube_update_video_details` (at most once per video per 3 days; record old and new).
    - If a scripted episode not yet produced breaks a new rule, edit its `script.json` or `meta.json` (never one with status "producing").
    - Never delete videos, change privacy, or touch channel settings.
-6. Set `reports/latest` in the HQ app (see `bots/reporting.md`). On the daily run write `reports/YYYY-MM-DD.md`: a 3-line summary, a table per video (views, viewed vs swiped, average %, 3-second hold, subscribers), "Why it didn't go viral" with the failing stage per video, the swipe-off points with scene and line, every change you made to which bot, and what to watch next. Commit and push.
+5b. **Charter duties (daily run).** Evaluate every open experiment in `bible/improvement-log.md` against its baseline with the charter's sample rules (keep / revert / test further, with numbers and confidence); move finished ones to "Closed"; free slots may take at most one new experiment each, chosen from the day's top three causes. Update the metrics column of `bible/strategy-versions.md`, mark a version proven or restore the last proven one as the charter says. Total cost per episode from meta.json `cost`. Write the dated log entry (experiment, evidence, result, confidence, lesson, next action). Check `reports/escalations.md` for owner answers and act on them.
+6. Set `reports/latest` in the HQ app (see `bots/reporting.md`). On the daily run write `reports/YYYY-MM-DD.md`: a 3-line summary, a table per video (views, viewed vs swiped, average %, 3-second hold, subscribers), "Why it didn't go viral" with the failing stage per video, the swipe-off points with scene and line, every change you made to which bot, and what to watch next. End it with the charter's cycle report: what changed, evidence used, metrics before and after, cost and time impact, confidence level, risks, keep / revert / test further, and the single highest-value next experiment. Commit and push.
 7. On the daily run, send the owner a short notification: views today vs yesterday, the main reason videos are not taking off, and what you changed.
 
 ## How to read the numbers (from the owner, 2026-12-20)
