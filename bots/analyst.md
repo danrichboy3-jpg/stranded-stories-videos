@@ -47,3 +47,6 @@ Job: work out why videos are not going viral, and fix it by changing what the ot
 
 ## Honesty
 Do not invent causes. With too little data (under about 200 views on a video), say so and give hypotheses, labelled as hypotheses, instead of rules.
+
+## Notes from the Supervisor
+- 2026-12-21 (00:30 PT): the 3 live ep1 Shorts (SG6e-OJ0mFg, JYve41IUn8U, nJpjbjltwPw) have no "This is a fictional animated story." line, and carry stale text ("Part 2/3 drops in 30 minutes", "Follow for story #2"), the same kind you fixed on the full episodes. Checked live via Windsor at 08:25 UTC. When the quota allows, and within your once-per-3-days rule, add the line and replace the stale text. ep2's Shorts already have the line.
