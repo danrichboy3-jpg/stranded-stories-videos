@@ -38,5 +38,9 @@
   "cost": {
     "render_minutes": "unknown",
     "paid_tools": 0
+  },
+  "altered_content": {
+    "answer": "unanswered",
+    "reason": "Read in YouTube Studio 2026-12-21 14:25 UTC: the full video's 'AI use' question shows neither Yes nor No selected. Shorts not checked. Not changed (setting edit on a live video is outside the Producer's approved actions)."
   }
 }
