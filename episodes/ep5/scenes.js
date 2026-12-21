@@ -39,7 +39,7 @@ terrain.receiveShadow = true; terrain.castShadow = false; scene.add(terrain);
   for (let x = TX0; x <= TX1; x++) for (let z = TZ0; z <= TZ1; z++) { const v = 0.9 + r() * 0.06; col.setRGB(v * 0.95, v * 0.97, v); terrain.setColorAt(i++, col); } }
 let builtDrift = -1;
 function setDrift(d) { DRIFT = d; if (Math.abs(builtDrift - d) < 1e-4) return; builtDrift = d; const o = new THREE.Object3D(); let i = 0;
-  for (let x = TX0; x <= TX1; x++) for (let z = TZ0; z <= TZ1; z++) { const h = colH(x, z, d), bottom = h - 8; o.position.set(x, (h + bottom) / 2, z); o.scale.set(1, h - bottom, 1); o.updateMatrix(); terrain.setMatrixAt(i++, o.matrix); }
+  for (let x = TX0; x <= TX1; x++) for (let z = TZ0; z <= TZ1; z++) { const h = colH(x, z, d), bottom = h - 3; o.position.set(x, (h + bottom) / 2, z); o.scale.set(1, h - bottom, 1); o.updateMatrix(); terrain.setMatrixAt(i++, o.matrix); }
   terrain.instanceMatrix.needsUpdate = true; terrain.computeBoundingSphere();
   skirt.forEach(b => { b.scale.y = Math.max(0.01, d); b.position.y = d / 2; }); }
 // snow packed right against the cabin walls (between the walls and the first columns)
@@ -48,19 +48,25 @@ const skirt = [[0, -3.33, 7.0, 0.34], [0, 3.08, 7.0, 0.84], [-3.33, 0, 0.34, 7.0
 
 // ---------- pines ----------
 const pines = new THREE.Group(); scene.add(pines);
-{ const trunkM = mat(0x5c3d24), needleM = [mat(0x1f4d33), mat(0x285c3c), mat(0x1b4430)], snowM = mat(0xf4f7fa);
-  const r = rnd(5); const spots = [];
+// all pines as a few instanced meshes (one draw call per part) for render speed
+const PINES = [];
+{ const r = rnd(5); const spots = [];
   for (let k = 0; k < 420 && spots.length < 150; k++) { const x = r() * 88 - 44, z = r() * 146 - 44;
     const inBench = Math.abs(x) < 24 && z > -17 && z < 30; const onTrail = Math.abs(x) < 4 && z > 30; const tooClose = spots.some(([a, b]) => Math.hypot(a - x, b - z) < 2.6);
     if (inBench || onTrail || tooClose) continue; spots.push([x, z]); }
   // a dense row along the tree line uphill, with a gap where the boy stands
   for (let x = -22; x <= 22; x += 2.6) if (Math.abs(x - 3) > 2.2) spots.push([x + (r() - 0.5), -19 - r() * 2]);
-  spots.forEach(([x, z], i) => { const g = new THREE.Group(); const s = 0.8 + r() * 0.6; const tr = box(0.5, 1.4, 0.5, trunkM); tr.castShadow = false; tr.position.y = 0.7; g.add(tr);
-    for (let k = 0; k < 3; k++) { const w = (2.6 - k * 0.75), n = box(w, 1.1, w, needleM[(i + k) % 3]); n.castShadow = false; n.position.y = 1.5 + k * 1.0; g.add(n);
-      const sc = box(w * 0.8, 0.18, w * 0.8, snowM); sc.castShadow = false; sc.position.y = 2.1 + k * 1.0; g.add(sc); }
-    g.scale.setScalar(s); g.userData.p = [x, z]; pines.add(g); });
-}
-function plantPines() { pines.children.forEach(g => { const [x, z] = g.userData.p; g.position.set(x, groundH(x, z), z); }); }
+  spots.forEach(([x, z], i) => PINES.push({ x, z, s: 0.8 + r() * 0.6, i })); }
+const PARTS = []; // [w, h, y, colour]
+PARTS.push([0.5, 1.4, 0.7, 0x5c3d24]);
+const NEEDLE = [0x1f4d33, 0x285c3c, 0x1b4430];
+for (let k = 0; k < 3; k++) { const w = 2.6 - k * 0.75; PARTS.push([w, 1.1, 1.5 + k, 'n' + k]); PARTS.push([w * 0.8, 0.18, 2.1 + k, 0xf4f7fa]); }
+const pineIM = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat(0xffffff), PINES.length * PARTS.length); pineIM.castShadow = false; pineIM.receiveShadow = true; pines.add(pineIM);
+{ const col = new THREE.Color(); let n = 0; PINES.forEach(p => PARTS.forEach(([w, h, y, c], j) => { col.set(typeof c === 'string' ? NEEDLE[(p.i + +c[1]) % 3] : c); pineIM.setColorAt(n++, col); })); }
+let pinesAt = -1;
+function plantPines() { if (pinesAt === DRIFT) return; pinesAt = DRIFT; const o = new THREE.Object3D(); let n = 0;
+  PINES.forEach(p => { const gy = groundH(p.x, p.z); PARTS.forEach(([w, h, y]) => { o.position.set(p.x, gy + y * p.s, p.z); o.scale.set(w * p.s, h * p.s, w * p.s); o.updateMatrix(); pineIM.setMatrixAt(n++, o.matrix); }); });
+  pineIM.instanceMatrix.needsUpdate = true; pineIM.computeBoundingSphere(); }
 
 // ---------- the cabin ----------
 const logM = [mat(0x8a5a33), mat(0x7a4e2c), mat(0x93623a)], darkM = mat(0x212529), boardM = mat(0xa87a4d), snowTop = mat(0xf4f7fa);
