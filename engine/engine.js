@@ -368,3 +368,35 @@ export function pose(leo, p = {}) {
   u.body.rotation.set(p.lie ? -Math.PI / 2 : (p.lean ?? 0), 0, 0);
   if (p.lie) u.body.position.y = 0.5;
 }
+
+// ---------- hook framing (prepared for Analyst request #1 in bible/editing.md; not yet a rule) ----------
+// hookCam(target, t, opts): call at the END of a scene function, after its own cam(), for the first scene of a
+// vertical Short. For the first `dur` seconds the camera is moved close to `target` (a character, their
+// userData.headG for a face, or a prop) so it fills `fill` of the frame height, centred at `y` of the frame
+// (above the captions at 62%), with a slow push-in; over the last `blend` seconds it eases back to the scene's
+// own camera. dir: 'scene' keeps the scene camera's side of the target; 'front' looks at the target's face
+// side (+z). maxUp caps how steeply the hook camera looks down (radians). Wide video is never changed.
+// Returns the hook weight (1 = full hook, 0 = scene camera).
+const _hb = new THREE.Box3(), _hc = new THREE.Vector3(), _hs = new THREE.Vector3(), _hd = new THREE.Vector3(),
+  _hp = new THREE.Vector3(), _hl = new THREE.Vector3(), _sp = new THREE.Vector3(), _fw = new THREE.Vector3(), _sl = new THREE.Vector3(), _so = new THREE.Vector3();
+export function hookCam(target, t, o = {}) {
+  const { dur = 1.6, blend = 0.6, fill = 0.4, y = 0.4, dir = 'scene', maxUp = 0.45, push = 0.1, force = false } = o;
+  if ((!VERT && !force) || !target || t >= dur) return 0;
+  target.updateWorldMatrix(true, true); _hb.setFromObject(target); _hb.getCenter(_hc); _hb.getSize(_hs);
+  const h = Math.max(_hs.y, 0.6 * Math.max(_hs.x, _hs.z), 0.2);
+  if (dir === 'front') target.getWorldDirection(_hd); else _hd.copy(camera.position).sub(_hc);
+  _hd.normalize(); const up = Math.asin(clamp(_hd.y, -1, 1));
+  if (up > maxUp || up < -0.2) { const flat = Math.hypot(_hd.x, _hd.z) || 1, a = clamp(up, -0.2, maxUp); _hd.x *= Math.cos(a) / flat; _hd.z *= Math.cos(a) / flat; _hd.y = Math.sin(a); }
+  const tf = Math.tan(camera.fov * Math.PI / 360);
+  const dist = h / fill / (2 * tf) * (1 - push * ease(prog(t, 0, dur - blend)));
+  _hl.copy(_hc); _hl.y -= (0.5 - y) * 2 * dist * tf;      // look a little below the subject so it sits at `y`
+  // blend: distance in log space and the look point along the way, so the subject stays in frame while pulling out
+  const k = 1 - ease(prog(t, dur - blend, dur));
+  _sp.copy(camera.position); camera.getWorldDirection(_fw);
+  _sl.copy(_sp).addScaledVector(_fw, Math.max(1, _hs.subVectors(_hc, _sp).dot(_fw)));   // scene look point nearest the subject
+  const dS = Math.max(0.1, _sp.distanceTo(_hc)); _so.subVectors(_sp, _hc).divideScalar(dS);
+  _so.lerp(_hd, k).normalize();
+  camera.position.copy(_hc).addScaledVector(_so, Math.exp(lerp(Math.log(dS), Math.log(dist), k)));
+  camera.lookAt(_sl.lerp(_hl, k));
+  return k;
+}
