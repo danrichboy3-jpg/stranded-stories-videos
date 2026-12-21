@@ -84,7 +84,7 @@ function makeArrow(x0, z0, a, y, rotZ = 0, s = 0.9) { const p = wallAt(x0, z0, a
   m.rotation.set(0, -a - Math.PI / 2, 0); m.rotateZ(rotZ); caveG.add(m); m.userData.y = y; return m; }
 // arrows round the ledge chamber, low ones and high ones, all pointing toward the entrance tunnel
 const wallArrows = [[0.4, 0.85, 0], [0.9, 1.3, 0.3], [2.4, 0.8, -0.2], [2.7, 1.25, 0], [2.05, 1.0, 0.2], [0.1, 1.35, -0.1]].map(([a, y, rz]) => makeArrow(0, 0.5, a, y, rz));
-const hookArrow = wallArrows[0]; hookArrow.scale.setScalar(1.35);
+const hookArrow = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.6), arrowM); hookArrow.position.set(0.9, 0.98, -3.47); hookArrow.userData.y = 0.98; caveG.add(hookArrow); // on the ledge's front face
 const forkArrow = makeArrow(4, -5.25, -Math.PI / 2, 2.6, 0, 0.8); // at the side-tunnel mouth (drawn in scene 3)
 const chimneyArrows = [0, 1, 2, 3].map(i => makeArrow(-6.5, -4.6, Math.PI, 2.6 + i * 1.5, Math.PI / 2, 0.8)); // on the chimney wall, pointing up
 
@@ -263,9 +263,8 @@ S[1] = (t, D) => { // hook: day 2, the water creeping up, the lamp flickering
   const flick = (t > cs(1) && t < cs(1) + 1.6 && Math.sin(t * 37) > 0.3) ? 0.25 : 0.8; lampSet(flick);
   stand(LX, LZ + 0.2, 0); sitDown(); const tap = t > cs(1) && t < cs(1) + 1.6; face(leo, t > cs(1) ? 'scared' : 'worried');
   pose(leo, { sit: true, armL: -0.5, armR: tap ? -3.0 + Math.sin(t * 18) * 0.15 : -0.5, armRz: tap ? 0.35 : 0, headX: t < cs(1) ? 0.35 : 0 });
-  if (t < cs(1)) { const p = hookArrow.position; const k = ease(prog(t, 0, cs(1))); const a = Math.atan2(p.z - 0.5, p.x);
-    const cx = p.x - Math.cos(a) * (1.7 - k * 0.4), cz = p.z - Math.sin(a) * (1.7 - k * 0.4) + 0.35; fillAt(lerp(cx, p.x, 0.5), lv + 1.0, lerp(cz, p.z, 0.5), 5);
-    cam(cx, lv + 0.3, cz, p.x, hookArrow.userData.y - 0.05, p.z, 40); }
+  if (t < cs(1)) { const k = ease(prog(t, 0, cs(1))); fillAt(1.2, lv + 0.9, -2.2, 4);
+    cam(1.5 - k * 0.2, lv + 0.35, -0.9 - k * 0.5, 0.75, 1.68, -3.9, 44); }
   else if (t < cs(2)) { const lp = leo.position; cam(lp.x + 0.15, lp.y + 0.85, lp.z + 1.75, lp.x, lp.y + 1.35, lp.z, 40); }
   else { const k = ease(prog(t, cs(2), D)); cam(5 + k * 0.5, 5.2, 3.8, LX, 1.6, LZ, 50); }
   return () => { vignette(0.45); hud('DAY 2', t, 0.25); if (t > cs(1)) { hud('BATTERY: 1 HOUR', t, cs(1) + 0.2, 70, 140, 48, '#ff6b6b'); battery(tap && flick < 0.5 ? 0.05 : 0.2, t, cs(1) + 0.2); }
