@@ -1,8 +1,10 @@
 """Procedural sound effects + mixer.
 usage: python3 sfx.py cues.json timing.json narration_dir out.wav [only_scene]
 cues.json: {"beds": [{"scene":1,"sound":"waves","gain":0.3}], "cues": [{"scene":1,"t":0.2,"sound":"pop","gain":0.5}]}
+optional "signature": 0.55 -> also plays the signature sting 0.15 s after every caption that says "Rule number" / "Rule #"
+(where the RULE #N card appears). Cue it by hand ({"sound":"signature"}) on each appearance of the mystery.
 """
-import json, sys, numpy as np, soundfile as sf
+import json, re, sys, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly
 SR = 48000
 rng = np.random.default_rng(1)
@@ -94,9 +96,25 @@ def eerie():
 def rope():
     tt = t_(0.5); n = rng.standard_normal(len(tt)); return norm(bp(n, 1500, 5000) * np.sin(np.pi * tt / 0.5), 0.35)
 
+def signature():
+    # Stranded Stories signature sting (original, Analyst request #2): a short noise rise into a low hit,
+    # then three bell notes D5 - A5 - G#5 (the last one a tritone above D: "something is wrong"), with a faint echo.
+    # About 1.4 s; mid-range bells so it reads on phone speakers. Same sound every time: no randomness.
+    g = np.random.default_rng(7); tt = t_(1.6); x = np.zeros(len(tt)); H = 0.22
+    n = g.standard_normal(int(H * SR)); rise = bp(n, 800, 5000) * np.linspace(0, 1, len(n)) ** 2 * env(len(n), 0, 0.03) * 0.35
+    x[:len(rise)] += rise
+    h = t_(0.6); hit = np.sin(2 * np.pi * (55 + 40 * np.exp(-h * 30)) * h) * np.exp(-h * 7) * env(len(h), 0.004, 0) * 1.1
+    i = int(H * SR); x[i:i + len(hit)] += hit
+    for k, (f, a) in enumerate([(587.3, 0.8), (880.0, 0.7), (830.6, 0.9)]):
+        b = t_(1.6 - H - k * 0.16 - 0.01)
+        bell = np.sin(2 * np.pi * f * b + 2.2 * np.exp(-b * 6) * np.sin(2 * np.pi * f * 1.4 * b)) * np.exp(-b * (5 if k < 2 else 2.6)) * env(len(b), 0.004, 0.05) * a
+        j = int((H + k * 0.16) * SR); x[j:j + len(bell)] += bell[:len(x) - j]
+    e = int(0.19 * SR); x[e:] += 0.25 * x[:-e].copy()
+    return norm(x * env(len(x), 0.0, 0.25), 0.85)
+
 BEDS = dict(waves=waves, wind=wind, rain=rain, crickets=crickets, gulls=gulls, music_tense=music_tense, music_calm=music_calm, music_hope=music_hope, drone=drone, fire=fire)
 SHOTS = dict(pop=pop, ding=ding, sting=sting, whoosh=whoosh, thunder=thunder, splash=splash, bigwave=bigwave, creak=creak, dig=dig, thunk=thunk,
-             hammer=hammer, drip=drip, cheer=cheer, horn=horn, tick=tick, eerie=eerie, rope=rope)
+             hammer=hammer, drip=drip, cheer=cheer, horn=horn, tick=tick, eerie=eerie, rope=rope, signature=signature)
 
 def main():
     cues, timing, ndir, out = sys.argv[1:5]; only = int(sys.argv[5]) if len(sys.argv) > 5 else None
@@ -113,6 +131,11 @@ def main():
         d = next(s["duration"] for s in timing if s["id"] == b["scene"]); st = b.get("start", 0); en = b.get("end", d)
         x = BEDS[b["sound"]](en - st) * b.get("gain", 0.3) * env(int((en - st) * SR), b.get("fadein", 0.6), b.get("fadeout", 0.6))
         i = int((t0[b["scene"]] - base + st) * SR); mix[i:i + len(x)] += x[:len(mix) - i]
+    if cues.get("signature"):  # opt-in signature sting on every "Rule number N" line
+        for s in timing:
+            for cap in s.get("captions", []):
+                if re.search(r"\brule (number|#)", cap["text"], re.I):
+                    cues.setdefault("cues", []).append(dict(scene=s["id"], t=cap["start"] + 0.15, sound="signature", gain=float(cues["signature"])))
     for c in cues.get("cues", []):
         if c["scene"] not in [s["id"] for s in scenes]: continue
         x = SHOTS[c["sound"]]() * c.get("gain", 0.5); i = int((t0[c["scene"]] - base + c["t"]) * SR); mix[i:i + len(x)] += x[:len(mix) - i]
