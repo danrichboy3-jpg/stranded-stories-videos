@@ -319,7 +319,7 @@ S[1] = (t, D) => { // hook: dawn of day 4, last bottle against the rising sun
   if (walking) { stand(x, z, face2(HD[0], HD[1])); const ph = t * 6; const aR = Math.sin(ph) * 0.5; pose(leo, { walk: ph, walkAmt: 1, armR: aR }); hold('bottle', aR); face(leo, 'determined'); }
   else { stand(x, z, face2(-HD[0], -HD[1])); const up = ease(prog(t, stopT, stopT + 0.6)); const aR = lerp(0, -2.5, up); pose(leo, { armR: aR, armL: 0, headX: -0.25 * up }); hold('bottle', aR); face(leo, 'worried'); }
   const lp = leo.position;
-  if (t < stopT) { const k = ease(prog(t, 0, stopT)); cam(lp.x - 14 - k * 4, lp.y + 24 + k * 6, lp.z + 6, lp.x, lp.y, lp.z, 40); }
+  if (t < stopT) { const k = ease(prog(t, 0, stopT)); cam(lp.x - 3.2 - k * 10, lp.y + 2.2 + k * 20, lp.z + 3.4 + k * 2, lp.x, lp.y + 1.1 - k * 0.9, lp.z, 42); }
   else if (t < resumeT) { leo.updateMatrixWorld(true); held.bottle.children[0].getWorldPosition(_v); const b = _v.clone(); cam(b.x + HD[0] * 1.5 + HD[1] * 0.35, b.y - 0.25, b.z + HD[1] * 1.5 - HD[0] * 0.35, b.x, b.y + 0.15, b.z, 34); }
   else cam(lp.x + HD[0] * 3.6 + 0.6, lp.y + 0.35, lp.z + HD[1] * 3.6 - 0.3, lp.x, lp.y + 1.2, lp.z, 44);
   return () => { heat(0.08); vignette(0.4); hud('DAY 4', t, 0.25); hud('40 MILES', t, 1.4, 70, 140, 50, '#fff'); hud('WATER: 1 BOTTLE', t, cs(1) + 0.3, 70, 205, 46, '#4dabf7');
@@ -344,7 +344,7 @@ S[2] = (t, D) => { // how it started: the truck, the wall of sand, stuck in the 
     if (!look) cam(tx + 4.8, 3.3, -3.6, tx - 30, 7, 0, 42); else cam(tx + 3.3, 2.7, -1.9, tx + 2.05, 2.55, -0.6, 34); }
   else if (t < cs(5)) { if (t < stopT) { inCab(tx); face(leo, 'scared'); pose(leo, { sit: true, armL: -1.2, armR: -1.2 }); } cam(tx + 8, 4, 11, tx + 1, 1.8, 0, 46); }
   else if (t < cs(6)) { stand(TRUCK.x + 0.3, -3.3, face2(1, 1)); face(leo, 'worried'); pose(leo, { headX: 0.35, armL: 0, armR: 0 }); const k = ease(prog(t, cs(5), cs(6)));
-    cam(TRUCK.x + 5.0 + k * 0.5, 0.45, -3.4, TRUCK.x + 2.5, 0.35, -1.2, 40); }
+    cam(TRUCK.x + 7.5 + k * 0.6, 2.6, -8.5, TRUCK.x + 1.2, 0.7, -2.0, 44); }
   else { inCab(TRUCK.x, -0.55); const tap = Math.max(0, Math.sin((t - cs(6)) * 7)); face(leo, 'worried'); pose(leo, { sit: true, armL: -0.3, armR: -1.35 - tap * 0.15, armRz: 0.15, headY: -0.35 });
     TU.radioLED.material.color.set(Math.sin(t * 40) > 0 ? 0x69db7c : 0x2b8a3e); cam(TRUCK.x + 3.25, 2.25, 0.95, TRUCK.x + 2.3, 1.75, -0.35, 46); }
   return () => { vignette(0.3); if (t > cs(1) && t < cs(3)) hud('3 MONTHS LATER', t, cs(1) + 0.1, W / 2, TOPY, 60, '#fff', 'center'); if (t > cs(3)) hud('DAY 1', t, cs(3) + 0.1); caption(this_caps, t); };
@@ -393,7 +393,7 @@ S[5] = (t, D) => { // following the tracks up the dune
   if (t < cs(1)) { const b0 = BOOT[0]; const L0 = Math.hypot(b0.x - CLOSE.x, b0.z - CLOSE.z), ex = (b0.x - CLOSE.x) / L0, ez = (b0.z - CLOSE.z) / L0; stand(b0.x + ex * 0.6, b0.z + ez * 0.6, face2(-ex, -ez)); face(leo, 'worried'); pose(leo, { lean: 0.55, headX: 0.5, armL: -0.6, armR: -0.6 });
     const p = BOOT[0]; cam(CLOSE.x - ex * 1.1 + ez * 0.25, 0.85, CLOSE.z - ez * 1.1 - ex * 0.25, (CLOSE.x + p.x) / 2, 0.15, (CLOSE.z + p.z) / 2, 42); }
   else if (t < cs(2) + 0.8) { const x = lerp(T0[0], DTOP.x, walk) - dz * 0.75, z = lerp(T0[1], DTOP.z, walk) + dx * 0.75; stand(x, z, face2(dx, dz)); face(leo, 'determined'); pose(leo, { walk: t * 6, walkAmt: 1 });
-    const lp = leo.position; cam(lp.x - dx * 4.5 + dz * 2.2, lp.y + 2.6, lp.z - dz * 4.5 - dx * 2.2, lp.x + dx * 2, lp.y + 0.3, lp.z + dz * 2, 44); }
+    const lp = leo.position; cam(lp.x - dx * 5 + dz * 2.2, lp.y + 5.5, lp.z - dz * 5 - dx * 2.2, lp.x + dx * 2, lp.y + 0.6, lp.z + dz * 2, 46); }
   else if (t < cs(3)) { stand(DTOP.x + dx * 0.9 - dz * 0.75, DTOP.z + dz * 0.9 + dx * 0.75, face2(dx, dz)); face(leo, 'worried'); pose(leo, { headX: 0.45, headY: Math.sin(t * 1.2) * 0.4 });
     cam(DTOP.x - dx * 3.4 + dz * 1.5, DTOP.h + 3.2, DTOP.z - dz * 3.4 - dx * 1.5, DTOP.x + dx * 0.4, DTOP.h, DTOP.z + dz * 0.4, 42); }
   else if (t < cs(4)) { stand(DTOP.x, DTOP.z, face2(dx, dz) + Math.sin(t * 0.8) * 0.8); face(leo, 'worried'); pose(leo, { headY: Math.sin(t * 1.5) * 0.5 });
@@ -423,7 +423,7 @@ S[6] = (t, D) => { // signals: SOS, the plane, the last bottle
   if (t < cs(1)) { stand(TRUCK.x - 1.2, 2.1, face2(1, 0.6)); face(leo, 'determined'); pose(leo, { sit: true, armL: -0.5, armR: -0.5 }); sitDown(); cam(TRUCK.x + 5.5, 0.9, 3.0, TRUCK.x - 1.2, 0.9, 2.0, 42); }
   else if (t < cs(2)) { const k = prog(t, cs(1), cs(2) - 0.3); stand(TRUCK.x - 4 + k * 8.8, 5.6 + Math.sin(k * 20) * 0.3, face2(1, 0)); face(leo, 'determined'); pose(leo, { walk: t * 7, walkAmt: 0.8, armL: -1.0, armR: -1.0, lean: 0.25 });
     cam(TRUCK.x + 0.5, 22, 15, TRUCK.x + 0.5, 0, 5.5, 45); }
-  else if (t < cs(3)) { stand(SX, SZ, face2(-0.6, -1)); face(leo, 'happy'); pose(leo, { headX: -0.7, armR: -2.8 + Math.sin(t * 10) * 0.4, armL: -2.8 + Math.cos(t * 10) * 0.4 }); cam(SX + 1.8, 0.6, SZ + 2.6, px, 30, pz, 50); }
+  else if (t < cs(3)) { stand(SX, SZ, face2(-0.6, -1)); face(leo, 'happy'); pose(leo, { headX: -0.7, armR: -2.8 + Math.sin(t * 10) * 0.4, armL: -2.8 + Math.cos(t * 10) * 0.4 }); cam(SX + 3.6, 1.1, SZ + 1.4, lerp(SX, px, 0.5), lerp(1.6, 30, 0.5), lerp(SZ, pz, 0.5), 62); }
   else if (t < cs(4)) { stand(SX, SZ, face2(-0.3, -1)); const aR = -2.3; face(leo, 'determined'); pose(leo, { armR: aR + Math.sin(t * 12) * 0.1, armL: 0, headX: -0.4 }); hold('mirror', aR);
     const lp = leo.position, fx = -0.287, fz = -0.958; cam(lp.x + fx * 2.0 + 0.958 * 1.0, lp.y + 1.3, lp.z + fz * 2.0 - 0.287 * 1.0, lp.x + 0.958 * 0.45, lp.y + 1.75, lp.z - 0.287 * 0.45, 42); }
   else if (t < cs(5)) { stand(SX, SZ, face2(1, -1)); face(leo, 'worried'); pose(leo, { headX: -0.3, armR: -0.2 }); const lp = leo.position; cam(lp.x - 3.0, lp.y + 0.9, lp.z + 1.0, px, 34, pz, 44); }
@@ -453,7 +453,7 @@ S[7] = (t, D) => { // the note, the night walk, the second storm
     else if (t < cs(5)) { stand(LEDGE.x, LEDGE.z + 0.3, Math.PI / 2); face(leo, t > cs(4) + 0.6 ? 'scared' : 'sleep'); pose(leo, { lie: true, headX: t > cs(4) + 0.6 ? 0.5 : 0 }); leo.position.y += 0.05;
       cam(LEDGE.x + 0.4, LY + 1.4, LEDGE.z + 3.8, LEDGE.x - 0.2, LY + 0.7, LEDGE.z + 0.4, 42); }
     else { const tw = [TOWER.x - LEDGE.x, TOWER.z - LEDGE.z]; const L = Math.hypot(...tw), ux = tw[0] / L, uz = tw[1] / L; stand(LEDGE.x + 0.4, LEDGE.z + 3.0, face2(ux, uz)); face(leo, 'scared'); pose(leo, { armL: -0.5, armR: -0.5, armLz: -0.3, armRz: 0.3 });
-      const lp = leo.position; cam(lp.x - ux * 3.0 - uz * 1.6, lp.y + 2.2, lp.z - uz * 3.0 + ux * 1.6, TOWER.x, 8, TOWER.z, 40); } }
+      const lp = leo.position; cam(lp.x - ux * 4.5 - uz * 0.6, lp.y + 2.0, lp.z - uz * 4.5 + ux * 0.6, lp.x + ux * 20, lp.y + 3.5, lp.z + uz * 20, 44); } }
   return () => { vignette(0.4); if (t > cs(2) && t < cs(3)) hud('NIGHT 3', t, cs(2) + 0.2, 70, 70, 64, '#a5d8ff'); if (t > cs(3)) hud('DAY 4', t, cs(3) + 0.2); caption(this_caps, t); };
 };
 
@@ -481,13 +481,13 @@ S[9] = (t, D) => { // the walk to the light; rescue on the gravel road
   const stopT = cs(3) + 2.2; const pz = t < stopT ? lerp(48, 4.2, ease(prog(t, cs(3), stopT))) : 4.2; pickup.visible = t > cs(3); pickup.position.set(GRX + 1.2, 0, pz); pickup.rotation.y = Math.PI / 2;
   puff(GRX + 1.2, pz + 2.5, t - stopT + 0.5);
   if (t < cs(2)) { const k = prog(t, 0, cs(2)); stand(lerp(GRX - 26, GRX - 9, k), -4 + k * 2, face2(1, -0.3)); roll.visible = true; face(leo, 'determined'); pose(leo, { walk: t * 3.6, walkAmt: 0.7, lean: 0.12, headX: 0.15 });
-    const lp = leo.position; if (t < cs(1)) cam(lp.x - 9, 3.5, lp.z + 10, GRX + 10, 4, -12, 46); else cam(lp.x + 0.5, 1.4, lp.z + 6, lp.x + 2, 1.0, lp.z, 40); }
+    const lp = leo.position; if (t < cs(1)) cam(lp.x - 9, 3.5, lp.z + 10, GRX + 10, 4, -12, 46); else cam(lp.x + 0.5, 1.4, lp.z + 6, lp.x + 0.6, 1.0, lp.z, 40); }
   else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); stand(lerp(GRX - 3, GRX - 1.0, k), -0.4, face2(1, 0)); face(leo, 'worried'); pose(leo, { walk: t * 3.6, walkAmt: k < 0.95 ? 0.7 : 0 }); roll.visible = true;
-    const lp = leo.position; cam(GRX + 1.6, 0.2, 2.2, lp.x, 0.2, lp.z, 40); }
+    const lp = leo.position; cam(GRX + 2.4, 0.9, 3.8, lp.x, 1.0, lp.z, 40); }
   else if (t < cs(4)) { stand(GRX - 1.0, -0.4, face2(0.3, 1)); face(leo, t > stopT ? 'happy' : 'worried'); pose(leo, t > stopT ? { armR: -2.6 } : { headX: -0.05 }); roll.visible = true; cam(GRX - 7, 2.6, -6, GRX, 1.2, 3, 44); }
   else { driver.visible = true; driver.position.set(GRX + 0.2, 0, 0.2); driver.rotation.y = face2(-1.2, -0.6); face(driver, 'happy'); pose(driver, { armR: t < cs(4) + 1.2 ? -1.3 : -0.3 });
     stand(GRX - 1.0, -0.4, face2(1.2, 0.6)); face(leo, t > cs(4) + 1.6 ? 'happy' : 'worried'); const sip = ease(prog(t, cs(4) + 1.4, cs(4) + 2.2)); const aR = t < cs(4) + 1.0 ? -1.2 : -1.4 - sip * 1.2; pose(leo, { armR: aR, headX: -sip * 0.35 }); if (t > cs(4) + 0.8) hold('canteen', aR);
-    if (t < cs(4) + 1.4) cam(GRX - 0.4 + 0.6 * 3.6, 1.7, -0.1 - 1.2 * 3.6, GRX - 0.4, 1.3, -0.1, 40); else cam(GRX - 1.0 + 1.2 * 0.9 + 0.6 * 0.9, 1.75, -0.4 + 0.6 * 0.9 - 1.2 * 0.9, GRX - 1.0, 1.65, -0.4, 38); }
+    { const k = ease(prog(t, cs(4), D)); cam(GRX - 0.4 + 0.45 * (6 - k * 1.5), 2.0, -0.1 - 0.89 * (6 - k * 1.5), GRX - 0.4, 1.2, -0.1, 40); } }
   return () => { vignette(0.4); if (t > cs(2)) hud('DAY 5', t, cs(2) + 0.3); caption(this_caps, t); };
 };
 
@@ -498,7 +498,7 @@ S[10] = (t, D) => { // the twist at the mining camp
     boss.visible = true; boss.position.set(-1.4, 0, -0.7); boss.rotation.y = face2(2.7, 1.6); face(boss, t > cs(2) ? 'worried' : 'neutral'); pose(boss, { armR: t > cs(1) && t < cs(2) ? -1.0 : -0.2, armL: 0 });
     if (t < cs(1)) cam(3.0, 2.8, 3.0, -0.4, 1.1, -0.6, 52);
     else if (t < cs(2)) cam(0.1, 1.75, 0.13, 0.1, 0.88, 0.1, 40);
-    else if (t < cs(3)) cam(2.1, 0.25, 1.9, 1.3, 0.15, 0.9, 40);
+    else if (t < cs(3)) cam(2.5, 0.6, -1.2, 1.3, 0.35, 0.9, 42);
     else if (t < cs(4)) { const lp = leo.position; cam(lp.x - 1.1, 1.85, lp.z - 1.6, lp.x, 1.7, lp.z, 40); }
     else if (t < cs(5)) cam(3.0, 2.8, 3.0, -0.4, 1.1, -0.6, 52);
     else { const lp = leo.position; const k = ease(prog(t, cs(5), cs(5) + 1)); camLerp([lp.x - 1.1, 1.85, lp.z - 1.6, lp.x, 1.72, lp.z, 40], [lp.x - 0.7, 1.82, lp.z - 1.0, lp.x, 1.75, lp.z, 32], k); } }
@@ -506,8 +506,8 @@ S[10] = (t, D) => { // the twist at the mining camp
   return () => { vignette(0.5);
     if (t > cs(3) && t < cs(4)) { hud('NOBODY LIVES', t, cs(3) + 0.1, W / 2, TOPY, 66, '#fff', 'center'); hud('OUT THERE', t, cs(3) + 0.5, W / 2, TOPY + 76, 66, '#ff6b6b', 'center'); }
     if (t > cs(4) && t < cs(5) + 0.2) { const k = ease(prog(t, cs(4), cs(4) + 0.3)); g2.save(); g2.translate(W / 2, H / 2 - 40); g2.scale(k, k);
-      const sz = fit('SUBSCRIBE FOR STORY #4', 54, W * 0.8); g2.font = `${sz}px "Lucky"`; const w = g2.measureText('SUBSCRIBE FOR STORY #4').width + 60;
-      g2.fillStyle = '#e03131'; g2.beginPath(); g2.roundRect(-w / 2, -50, w, 100, 18); g2.fill(); strokeText('SUBSCRIBE FOR STORY #4', 0, 4, sz, '#fff', 'center', 0.1); g2.restore(); }
+      const sz = fit('SUBSCRIBE FOR MORE', 54, W * 0.8); g2.font = `${sz}px "Lucky"`; const w = g2.measureText('SUBSCRIBE FOR MORE').width + 60;
+      g2.fillStyle = '#e03131'; g2.beginPath(); g2.roundRect(-w / 2, -50, w, 100, 18); g2.fill(); strokeText('SUBSCRIBE FOR MORE', 0, 4, sz, '#fff', 'center', 0.1); g2.restore(); }
     caption(this_caps, t); fade(prog(t, D - 0.8, D)); };
 };
 
