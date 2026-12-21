@@ -27,4 +27,4 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
 
 ## Rules from the Analyst
 The Analyst bot maintains this section from viewer data. Follow every line here as strictly as the rules above.
-- (none yet)
+- TEST, not yet a proven rule (2026-12-20, from ep6 on): keep every Part under 60 seconds of narration, so each Short is 58 s or less. Where it conflicts with "450 to 650 words" above, this line wins: write 450 to 500 words (narration runs about 3.0 words per second, so 500 words is about 167 s, or about 55 s per Part) and put each cut line by word count, not by scene count. Why: all 6 Shorts so far ran 61 to 80 s (ep1/ep2 are 576 to 646 words), and after 12 to 18 hours they had 0, 0, 1, 1, 3 and 12 views, while the two full episodes had 115 and 30. vidIQ's study of 35 billion Shorts views found that Shorts of about 13 s and about 60 s perform best; ours all run past 60 s. The Analyst gives a verdict once ep6's Shorts have 24 hours of data; it is retired if they do no better than ep1 to ep5.
