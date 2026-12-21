@@ -1,7 +1,9 @@
 """Build the final files for one episode from per-scene renders.
 usage: python3 tools/assemble.py EP
 Reads  episodes/EP/timing.json, build/EP/mix.wav, build/EP/h_sceneNN.mp4, build/EP/v_sceneNN.mp4, build/EP/end_pN.mp4
-Writes out/EP/full.mp4 (16:9) and out/EP/part1.mp4..part3.mp4 (9:16, each at least 61 s)
+Writes out/EP/full.mp4 (16:9) and out/EP/part1.mp4..part3.mp4 (9:16).
+Parts of ep1-ep5 are padded to at least 61 s (the strategy v1 baseline). From ep6 on (experiment X2,
+every Part under 60 s) a Part is its scenes plus the 2.5 s end card, with no padding.
 """
 import json, os, subprocess, sys
 
@@ -13,6 +15,8 @@ T = json.load(open(f"{ROOT}/episodes/{EP}/timing.json"))
 t0 = {}; acc = 0
 for s in T: t0[s["id"]] = acc; acc += s["duration"]
 TOTAL = acc
+EP_NUM = int(''.join(c for c in EP if c.isdigit()) or 0)
+MIN_PART = 61.0 if EP_NUM < 6 else 0.0  # X2: no padding from ep6 on
 
 def run(cmd): subprocess.run(cmd, check=True)
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
@@ -37,7 +41,7 @@ groups = [[i for i in ids if i < c1], [i for i in ids if c1 <= i < c2], [i for i
 meta = []
 for p, g in enumerate(groups, 1):
     a0 = t0[g[0]]; a1 = t0[g[-1]] + next(s["duration"] for s in T if s["id"] == g[-1]); L = a1 - a0
-    pad = max(0.0, 61.0 - (L + 2.5))
+    pad = max(0.0, MIN_PART - (L + 2.5))
     concat([f"{B}/v_scene{i:02d}.mp4" for i in g] + [f"{B}/end_p{p}.mp4"], f"{B}/part{p}_video.mp4")
     vf = (f"tpad=stop_mode=clone:stop_duration={pad:.2f},fps=24,scale=1080:1920:flags=lanczos,"
           f"drawtext=fontfile={FONT}:text='PART {p}/3':fontsize=96:fontcolor=white:borderw=8:bordercolor=black:x=(w-text_w)/2:y=h*0.08:enable='lt(t,3.5)'")
