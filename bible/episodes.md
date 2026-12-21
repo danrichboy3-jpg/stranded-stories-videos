@@ -7,7 +7,7 @@ One line per episode: number, title, setting, narrator, status. The Story Writer
 | 1 | I Was Stranded on an Island That Was Sinking | Sinking Pacific island, raft escape | Leo | published |
 | 2 | I Was Stranded on Ice That Was Breaking Apart | Arctic sea ice, drifting floe | Leo | published |
 | 3 | I Was Stranded in a Desert With One Bottle of Water | Desert, sandstorm-stuck truck, walk to mining camp | Leo | published |
-| 4 | I Was Trapped in a Cave That Was Flooding | Flooding jungle cave, climb out through a chimney | Leo | scripted |
+| 4 | I Was Trapped in a Cave That Was Flooding | Flooding jungle cave, climb out through a chimney | Leo | rendered; uploads waiting (hold episode_ep4, daily limit) |
 | 5 | I Was Snowed In at a Cabin Something Kept Circling | Blizzard, snowed-in mountain ranger cabin, helicopter rescue | Leo | scripted |
 | 6 | My Cable Car Stopped 300 Feet Above a Frozen River | Stuck cable car over a mountain gorge in a storm, top-station rescue | Leo | scripted |
 | 7 | I Was Trapped Below Deck on a Sinking Ship | Sinking night ferry in fog, cabin below deck, lifeboat rescue | Leo | scripted |
