@@ -65,7 +65,11 @@ Your job is to improve measurably, safely, and reversibly.
 
 ## How this applies in this repository
 
-**Approval.** The owner has already approved these recurring actions, and only these: the Producer uploading this channel's finished episodes and Shorts to YouTube within `config.max_episodes_per_day` while `config.autopost_youtube` is true, and staging TikTok files on the PC; the Analyst editing titles and descriptions of live videos as `bots/analyst.md` describes. Everything else that publishes, deletes, spends money (paid tools, credits, ads), contacts people (comments, replies, messages, emails), or changes an account or channel setting needs the owner's approval first: escalate it and wait. Notifying the owner is always allowed.
+**Supervisor.** The Supervisor bot (`bots/supervisor.md`) audits every bot against this charter and the owner's safeguards. Every bot obeys `config.holds` at the start of each run: if a hold names your bot, your current episode, or (for the Producer) `producer_uploads`, do not do the held work; do anything else your playbook allows, and say so in your HQ status. Never clear a hold yourself.
+
+**Budgets.** Stay within `config.budgets.<your bot>`: maximum runtime per run (if you are near it, stop at a safe point, commit what is done and leave the rest for the next run), maximum spend per day, maximum new experiments per day.
+
+**Approval.** The owner has already approved these recurring actions, and only these (uploads stay automatic by the owner's choice, 2026-12-20): the Producer uploading this channel's finished episodes and Shorts to YouTube within `config.max_episodes_per_day` while `config.autopost_youtube` is true, and staging TikTok files on the PC; the Analyst editing titles and descriptions of live videos as `bots/analyst.md` describes. Everything else that publishes, deletes, spends money (paid tools, credits, ads), contacts people (comments, replies, messages, emails), or changes an account or channel setting needs the owner's approval first: escalate it and wait. Notifying the owner is always allowed.
 
 **Who runs which part of the loop.**
 - Analyst: owns OBSERVE, DIAGNOSE, EVALUATE, LEARN and PREVENT REGRESSION for the whole operation. The daily report ends with the cycle report (format above).
@@ -84,4 +88,8 @@ Your job is to improve measurably, safely, and reversibly.
 
 **Short cycle report (Story Writer, Producer, Editor).** End every run that changed anything with a 3-to-6-line entry under "Run notes" in `bible/improvement-log.md`: what changed, which open experiment or strategy version it belongs to, cost and time, risks, and anything to escalate. Runs that change nothing write nothing.
 
-**Language.** Never claim guaranteed income, certainty, completion or improvement in reports, notifications, titles or descriptions. Say "may", give the numbers and the sample size.
+**Disclosure.** Answer YouTube's altered or synthetic content question truthfully on every upload, and record it in meta.json `altered_content` with a reason (see `bots/supervisor.md`, safeguard 5).
+
+**Not only views.** Judge results by profit per video, retention, returning viewers and audience satisfaction as well as views.
+
+**Language.** Never claim guaranteed income, certainty, completion or improvement in reports, notifications, titles or descriptions. Say "may", give the numbers and the sample size. Monetization is uncertain: YouTube reviews channels for policy compliance even after the thresholds are reached.

@@ -7,6 +7,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 0. Read `bots/reporting.md` and keep your status document `bots/producer` in the HQ app current all through the run (start, each step, end).
 1. Setup: run `tools/setup.sh` (installs node packages, voice model and font into `~/.cache/stranded`).
 2. Claim an episode. Producer runs start every hour and a render takes longer than that, so several runs may be working at once; each must take a different episode.
+   - Holds: if `config.holds` has `producer_uploads` or `episode_epN`, do not upload (or, for an episode hold, do not produce) that work; render other work if allowed and say so in HQ.
    - Pace: count full episodes published (or scheduled) in the last 24 hours, from meta.json `youtube` links and `published_at`. If that is `config.max_episodes_per_day` or more, set HQ status to idle with result "Daily limit reached (quality over quantity)" and stop. Record `published_at` (ISO time) in meta.json when you publish.
    - Pick the lowest-numbered episode whose `meta.json` has `"status": "scripted"`, or `"status": "producing"` with a `claimed_at` older than `config.claim_stale_hours` (a run that died). If there is none, set your HQ status to idle with result "Nothing to produce" and stop.
    - Set `"status": "producing"` and `"claimed_at"` (ISO time) in its meta.json, commit "Producer: claim epN" and push. If the push is rejected, run `git pull --rebase`, check whether another run claimed that episode, and if so pick the next one.
@@ -21,6 +22,7 @@ Job: turn the oldest ready script into a finished episode and Shorts, upload the
 7. Upload to YouTube in the owner's built-in browser (YouTube Studio is signed in there). For each video:
    - Open `config.youtube_studio_upload_url`. Wait about 3 seconds for the upload dialog, then run JavaScript in the page that fetches the raw link, wraps it in `new File([blob], name, {type: 'video/mp4'})`, puts it into `ytcp-uploads-file-picker input[type=file]` with a DataTransfer, and dispatches a `change` event.
    - When the title box appears, set the title and description from meta.json (description plus a link to the full episode for parts). Choose "No, it's not made for kids". Under "Show more", add the tags.
+   - Altered or synthetic content: when YouTube asks whether the video has realistic altered or synthetic content, answer "No" for our clearly animated blocky fiction, and "Yes" if the episode shows realistic-looking people, real places or events, or realistic altered footage. Record `"altered_content": {"answer": "no", "reason": "..."}` in meta.json.
    - Click Next three times to reach Visibility.
    - Full episode: choose Public, then Publish. Part k: choose Schedule, type today's date in the date box (for example "Dec 20, 2026"), press Enter, type the time `full time + k × config.shorts_spacing_minutes` (30 minutes apart), press Enter, then click Schedule.
    - Check that the page shows "Video published" or "Video scheduled", and record the links in meta.json `youtube`.

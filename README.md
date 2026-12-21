@@ -6,6 +6,7 @@ Three bots, run as scheduled Claude tasks, make and improve the Stranded Stories
 |---|---|---|---|
 | Story Writer | `bots/story-writer.md` | every 2 hours | Writes the next hooking script, storyboard, titles and hashtags |
 | Producer | `bots/producer.md` | every 2 hours, 1 hour after the Story Writer | Animates, narrates, renders the episode and 3 Shorts, uploads to YouTube, stages the TikTok files |
+| Supervisor | `bots/supervisor.md` | every 3 hours; daily audit; weekly scorecard on Sunday | Audits every bot against `bots/charter.md` and the owner's safeguards; sets holds and escalates |
 | Analyst | `bots/analyst.md` | daily | Finds swipe-off points and drops, writes rules in `bible/lessons.md`, fixes titles and descriptions |
 
 Settings live in `config.json` (`new_episode_every_hours`, spacing of the Shorts, and so on).

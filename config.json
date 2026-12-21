@@ -15,5 +15,34 @@
   "pc_videos_folder": "C:\\Users\\PC\\Videos\\Stranded Stories",
   "producer_runs": "every hour; several runs can work on different episodes at once",
   "claim_stale_hours": 3,
-  "max_episodes_per_day": 1
+  "max_episodes_per_day": 1,
+  "budgets": {
+    "_note": "Per bot. max_spend_usd_per_day 0 = any spending needs the owner's approval. Enforced by the Supervisor.",
+    "story": {
+      "max_runtime_minutes": 30,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 0
+    },
+    "producer": {
+      "max_runtime_minutes": 150,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 0
+    },
+    "editor": {
+      "max_runtime_minutes": 60,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 1
+    },
+    "analyst": {
+      "max_runtime_minutes": 45,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 1
+    },
+    "supervisor": {
+      "max_runtime_minutes": 30,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 0
+    }
+  },
+  "holds": {}
 }
