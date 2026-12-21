@@ -11,6 +11,18 @@ const ROOT = path.resolve(__dirname, '..');
 const CHROME = process.env.CHROME || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(p => fs.existsSync(p));
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2' };
 
+// Style check (bible/editing.md): warn on stderr when an episode's scenes.js misses an active engine rule.
+// It never stops a render. Each check applies from its first episode on (earlier episodes keep their old style).
+const STYLE_CHECKS = [
+  { id: 'E1', from: 4, ok: s => /from\s+['"]\.\.\/\.\.\/engine\/captions\.js['"]/.test(s) && /drawCaption\s*\(\s*g2\s*,/.test(s),
+    fix: "vertical captions must use the engine's pop captions: add `import { drawCaption } from '../../engine/captions.js';` and make caption() `function caption(caps, t) { drawCaption(g2, caps, t); }`" },
+];
+try {
+  const epName = args.ep || 'ep1', num = +(String(epName).match(/\d+/) || [0])[0];
+  const src = fs.readFileSync(path.join(ROOT, 'episodes', epName, 'scenes.js'), 'utf8');
+  for (const c of STYLE_CHECKS) if (num >= c.from && !c.ok(src)) console.error(`STYLE CHECK ${c.id} FAILED for ${epName}: ${c.fix} (bible/editing.md)`);
+} catch (e) { /* no scenes.js yet: the render itself will report it */ }
+
 const srv = http.createServer((q, r) => {
   const p = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));
   if (!p.startsWith(ROOT)) { r.writeHead(403); r.end(); return; }
