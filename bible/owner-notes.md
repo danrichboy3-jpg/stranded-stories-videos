@@ -9,6 +9,7 @@ This is the owner's file. Put your own ideas here: jokes Leo would make, things 
 ## How the mystery should go
 - (optional: where the boy story is heading, what he wants, how it ends)
 - (owner, 2026-12-20) An evil character comes into the mystery: the Keeper hunts the barefoot boy, and the boy is running from him. Leo and Gus are caught in between. How it ends is still open.
+- (owner, 2026-12-20) An evil mastermind runs it all: Mr. Vale, an original character (not based on any existing game character), who owns the island not on any map and gives the Keeper his orders. Details in `bible/series.md`.
 
 ## Things never to do
 - (optional)

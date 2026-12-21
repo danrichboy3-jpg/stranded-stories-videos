@@ -18,7 +18,7 @@ Job: keep up to `config.max_scripts_waiting` finished, hooking scripts ready for
    - Is there one moment of Leo's own dry humour, outside the hook?
    - From ep8: is Leo with other people (Gus, and 1 or 2 one-off survivors with their look written in the storyboard), with 4 people on screen at most?
    - From ep8: are there 2 or 3 short comic beats besides Leo's aside, each right after a scare, and none in the hook, on a cut line or in the last line before the call to action?
-   - If N is divisible by 3 (from ep9), is it a horror episode (the Keeper, or a survivor who isn't what they seem) inside a real survival story, and does it keep every horror rule in the series bible (creepy, no gore, nobody in the cast dies, the boy never hurt)? If N is not divisible by 3, is there at most one small sign of the Keeper?
+   - If N is divisible by 3 (from ep9), is it a horror episode (the Keeper, or a survivor who isn't what they seem) inside a real survival story, and does it keep every horror rule in the series bible (creepy, no gore, nobody in the cast dies, the boy never hurt)? If N is not divisible by 3, is there at most one small sign of the Keeper or Mr. Vale (a green-sealed envelope, a glimpse)?
    - With the extra people, is it still 450 to 500 words (the Analyst's rule below), with every quoted line 12 words or fewer?
    - Does the episode move the running mystery one step and pay off what the last episode promised?
    - If `bible/owner-notes.md` has unused ideas, does the episode use at least one (and mark it used there)?
