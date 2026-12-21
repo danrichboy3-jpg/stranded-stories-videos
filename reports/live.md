@@ -8,3 +8,4 @@ Live counts are YouTube Data API view counts via Windsor (`video_view_count`). T
 | 2026-12-20 16:17 | 32 | 0 | 0 | 6 | 6 | 0 | 0 | 0 | 44 | from daily report |
 | 2026-12-20 16:50 | 32 | 0 | 0 | 6 | 6 | 0 | 0 | 0 | 44 | no change; retention not reported yet; no rule changes |
 | 2026-12-21 02:50 | 115 | 1 | 1 | 12 | 30 | 0 | 0 | 3 | 162 | daily run; full eps rising, Shorts still near 0; retention still not reported |
+| 2026-12-21 03:51 | 130 | 1 | 1 | 12 | 30 | 0 | 0 | 3 | 177 | quick check; +15 all on ep1 full (slow organic trickle, ~3/h); Shorts flat; forced refresh refused (Windsor YouTube API daily quota used up, resets midnight PT), cached-read counts used; no rule changes |
