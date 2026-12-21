@@ -274,7 +274,88 @@ export function makeLeo() {
   root.userData = { body, legL, legR, armL, armR, headG, faceM };
   scene.add(root); return root;
 }
-export function face(leo, kind) { leo.userData.faceM.map = FACES[kind]; }
+export function face(leo, kind) { const F = leo.userData.faces || FACES; leo.userData.faceM.map = F[kind] || F.neutral; }
+
+// ---------- wider cast (strategy v3, bible/series.md "The wider cast") ----------
+// makePerson(look): same blocky build and pose()/face() rig as makeLeo, with its own colours.
+// look: { skin, shirt, pants, shoes, hair (null = bald), brows, beard (null = none), hat (null = none), hatBrim, height (1 = Leo), width (1 = Leo), coat (long coat colour, or null) }
+// Every person gets fresh materials, so recolouring one never recolours another.
+const _faceSets = {};
+function faceSet(skin, brows, beard) {
+  const key = [skin, brows, beard].join('|'); if (_faceSets[key]) return _faceSets[key];
+  const hex = v => '#' + v.toString(16).padStart(6, '0');
+  const set = {};
+  for (const k of ['neutral', 'happy', 'worried', 'scared', 'sleep', 'determined']) {
+    const t = faceTex(k), x = t.image.getContext('2d'), d = x.getImageData(0, 0, 128, 128), rgb = v => ({ r: ((v >> 16) & 255) / 255, g: ((v >> 8) & 255) / 255, b: (v & 255) / 255 }), sk = rgb(skin), br = rgb(brows);
+    for (let i = 0; i < d.data.length; i += 4) { // recolour Leo's skin and brows
+      const r = d.data[i], g = d.data[i + 1], b = d.data[i + 2];
+      if (r === 0xf2 && g === 0xc7 && b === 0x9b) { d.data[i] = sk.r * 255; d.data[i + 1] = sk.g * 255; d.data[i + 2] = sk.b * 255; }
+      else if (Math.abs(r - 0x5a) < 6 && Math.abs(g - 0x3a) < 6 && Math.abs(b - 0x1e) < 6) { d.data[i] = br.r * 255; d.data[i + 1] = br.g * 255; d.data[i + 2] = br.b * 255; }
+    }
+    x.putImageData(d, 0, 0);
+    if (beard != null) { // full beard from the cheeks down, mouth drawn on top
+      x.fillStyle = hex(beard); x.fillRect(0, 74, 128, 54); x.fillRect(0, 60, 14, 20); x.fillRect(114, 60, 14, 20);
+      x.fillStyle = '#1a1a1a';
+      if (k === 'happy') { x.fillRect(42, 84, 44, 7); } else if (k === 'scared') { x.fillRect(50, 82, 28, 18); } else if (k !== 'sleep') { x.fillRect(48, 87, 32, 6); }
+    }
+    t.needsUpdate = true; set[k] = t;
+  }
+  return (_faceSets[key] = set);
+}
+export function makePerson(look = {}) {
+  const L = { skin: 0xf2c79b, shirt: 0x868e96, pants: 0x495057, shoes: 0x343a40, hair: 0x5a3a1e, brows: null, beard: null, hat: null, hatBrim: 0, height: 1, width: 1, coat: null, belt: 0x6b4423, ...look };
+  const skin = mat(L.skin), shirt = mat(L.shirt), pants = mat(L.pants), shoe = mat(L.shoes);
+  const root = new THREE.Group(); const body = new THREE.Group(); root.add(body);
+  const mkLimb = (w, h, m, m2) => { const p = new THREE.Group(); const a = box(w, h * 0.55, w, m); a.position.y = -h * 0.275; p.add(a); const b = box(w * 0.98, h * 0.45, w * 0.98, m2); b.position.y = -h * 0.775; p.add(b); return p; };
+  const legL = mkLimb(0.95, 2, pants, shoe); legL.position.set(-0.5, 2, 0); body.add(legL);
+  const legR = mkLimb(0.95, 2, pants, shoe); legR.position.set(0.5, 2, 0); body.add(legR);
+  for (const l of [legL, legR]) { l.children[1].scale.y = 0.35; l.children[1].position.y = -1.85; l.children[0].scale.y = 1.55; l.children[0].position.y = -0.85; }
+  const torso = box(2, 2, 1, shirt); torso.position.y = 3; body.add(torso);
+  if (L.belt != null && !L.coat) { const belt = box(2.02, 0.25, 1.02, mat(L.belt)); belt.position.y = 2.1; body.add(belt); }
+  if (L.coat != null) { const cm = mat(L.coat); const skirt = box(2.1, 1.5, 1.1, cm); skirt.position.y = 1.35; body.add(skirt); torso.material = cm; }
+  const sleeve = L.coat != null ? torso.material : shirt;
+  const armL = mkLimb(0.95, 2, sleeve, skin); armL.position.set(-1.48, 3.9, 0); body.add(armL);
+  const armR = mkLimb(0.95, 2, sleeve, skin); armR.position.set(1.48, 3.9, 0); body.add(armR);
+  const headG = new THREE.Group(); headG.position.y = 4.0; body.add(headG);
+  const faces = faceSet(L.skin, L.brows ?? L.hair ?? 0x5a3a1e, L.beard);
+  const faceM = new THREE.MeshStandardMaterial({ map: faces.neutral, roughness: 0.6 });
+  const head = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.3, 1.3), [skin, skin, skin, skin, faceM, skin]); head.position.y = 0.65; head.castShadow = true; headG.add(head);
+  if (L.hair != null) { const hair = mat(L.hair);
+    const hairTop = box(1.42, 0.38, 1.42, hair); hairTop.position.y = 1.36; headG.add(hairTop);
+    const hairBack = box(1.42, 0.9, 0.3, hair); hairBack.position.set(0, 0.95, -0.6); headG.add(hairBack); }
+  if (L.beard != null) { const bm = mat(L.beard); const chin = box(1.36, 0.55, 0.5, bm); chin.position.set(0, -0.02, 0.45); headG.add(chin); }
+  let hat = null;
+  if (L.hat != null) { const hm = mat(L.hat); hat = new THREE.Group(); hat.position.y = 1.3; headG.add(hat);
+    const crown = box(1.46, L.hatBrim ? 0.55 : 0.5, 1.46, hm); crown.position.y = L.hatBrim ? 0.27 : 0.1; hat.add(crown);
+    if (L.hatBrim) { const brim = box(1.46 + L.hatBrim * 2, 0.1, 1.46 + L.hatBrim * 2, hm); brim.position.y = 0.0; hat.add(brim); }
+    else { const top = box(0.6, 0.2, 0.6, hm); top.position.y = 0.42; hat.add(top); } }
+  root.scale.set(0.36 * L.width, 0.36 * L.height, 0.36 * L.width);
+  headG.scale.set(1 / L.width, 1 / L.height, 1 / L.width); // head stays a cube whatever the build
+  root.userData = { body, legL, legR, armL, armR, headG, faceM, faces, hat };
+  scene.add(root); return root;
+}
+// Gus: big, bald, bushy red beard, mustard-yellow rain jacket, dark green trousers, black boots, green knitted hat (hide it with gus.userData.hat.visible = false when he's nervous).
+export function makeGus() {
+  return makePerson({ skin: 0xe8b48a, shirt: 0xe0a526, pants: 0x2f5233, shoes: 0x1a1a1a, hair: null, brows: 0xb8471f, beard: 0xc4511f, hat: 0x2b8a3e, height: 1.08, width: 1.22, belt: null });
+}
+// The Keeper: very tall, thin, long grey coat, wide brimmed hat, face always in shadow, old lantern that burns green.
+// keeper.userData.lantern (Group) and .lanternLight (PointLight): set lanternLight.intensity to dim or flicker it.
+export function makeKeeper() {
+  const k = makePerson({ skin: 0x111418, shirt: 0x6c757d, pants: 0x343a40, shoes: 0x1a1a1a, hair: null, brows: 0x111418, coat: 0x6c7378, hat: 0x2b2f33, hatBrim: 0.45, height: 1.45, width: 0.85 });
+  const u = k.userData, shadowFace = document.createElement('canvas'); shadowFace.width = shadowFace.height = 64;
+  const x = shadowFace.getContext('2d'); x.fillStyle = '#0b0d10'; x.fillRect(0, 0, 64, 64); x.fillStyle = '#9dffb0'; x.fillRect(17, 30, 6, 3); x.fillRect(41, 30, 6, 3);
+  const t = new THREE.CanvasTexture(shadowFace); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+  u.faces = {}; for (const f of ['neutral', 'happy', 'worried', 'scared', 'sleep', 'determined']) u.faces[f] = t; u.faceM.map = t;
+  const lantern = new THREE.Group(); const frame = mat(0x3d3d3d, { metalness: 0.6, roughness: 0.4 });
+  const glass = new THREE.MeshStandardMaterial({ color: 0x8cff9e, emissive: 0x3dff6a, emissiveIntensity: 2.2 });
+  const g = box(0.55, 0.7, 0.55, glass); g.castShadow = false; lantern.add(g);
+  const cap = box(0.7, 0.14, 0.7, frame); cap.position.y = 0.42; lantern.add(cap); const base = box(0.7, 0.12, 0.7, frame); base.position.y = -0.41; lantern.add(base);
+  const handle = box(0.08, 0.45, 0.08, frame); handle.position.y = 0.7; lantern.add(handle);
+  lantern.position.set(0, -2.2, 0.15); u.armR.add(lantern);
+  const light = new THREE.PointLight(0x5dff7d, 6, 9, 1.6); light.position.set(0, 0, 0.3); lantern.add(light);
+  u.lantern = lantern; u.lanternLight = light;
+  return k;
+}
 // pose: { walk: phase(rad) amount via walkAmt, armL, armR (x rot), lie, sit, headTilt, bob }
 export function pose(leo, p = {}) {
   const u = leo.userData; const w = p.walkAmt ?? 0, ph = p.walk ?? 0;
