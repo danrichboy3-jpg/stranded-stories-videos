@@ -5,7 +5,17 @@ Every bot reads this before doing anything. `bible/lessons.md` holds rules learn
 ## What the channel is
 First-person, animated survival stories. A narrator tells what happened to them, day by day, with a clear danger, a ticking clock and a twist at the end. Blocky, Roblox-like look with our own original characters.
 
-## Format of one episode
+## Format from ep8: one day per episode, 3-day stories (owner's direction, 2026-12-20)
+This section wins over "Format of one episode" below for ep8 onward. Everything else in that section (hook rules, something new every 10 to 15 seconds, a bigger turn every 30 to 40 seconds, one survival fact, the description's last line) still applies.
+- **One story = 3 episodes = 3 days.** ep8-10 is one story, ep11-13 the next, and so on. Each episode is one day (DAY 1, DAY 2, DAY 3), and a new story gets a new setting. In each story, the middle day is the horror episode (ep9, ep12, ep15...).
+- **Length:** 4 to 5 minutes of narration: 720 to 880 words, 12 to 16 scenes (narration runs about 3 words per second).
+- **Structure of a day:** (1) a hook from the most dramatic moment of this day, shown in the first second; (2) on Day 2 and Day 3, a recap of 2 or 3 lines ("Yesterday, the boat sank and we found a lantern burning on an empty beach."), so a new viewer can follow; (3) the day told in order, with a clear goal for the day (find water, reach the lighthouse, fix the radio); (4) a midpoint reversal that turns the goal upside down; (5) the ending.
+- **Endings:** Day 1 and Day 2 end on a cliffhanger that leads straight into the next episode: a new danger at the door, a reveal, a choice left open. Close on "Day N+1 is next. Subscribe so you don't miss it." Day 3 ends the story: escape or rescue, then the twist that sets up the next story, then "Subscribe for the Nth time I got stranded...".
+- **Plot across 3 days:** decide the whole story before writing Day 1, and write it as a plan in Day 1's storyboard (the goal, the clock, what each day reveals, how it ends). Plant something on Day 1 that pays off on Day 3 (an object, a line, a warning). Each day must answer the question the previous day ended on, then raise a bigger one. Gus and the one-off survivors each have a small thread that changes across the 3 days (a secret, a rivalry, a promise). The running mystery moves one step per story, with one clear clue per day.
+- **Great writing:** concrete details over adjectives (the number of matches left, the sound the ice makes); every scene changes something; dialogue that sounds like people; no explaining what the viewer just saw. The funniest and scariest lines must be the most specific ones.
+- **Shorts from ep8:** 3 highlight Shorts of at most 55 seconds of narration each (about 165 words), plus a 2.5-second end card that says "full episode on my page". The Story Writer picks each Short's scenes in meta.json `parts[k].scenes`: Short 1 always starts with scene 1 (the hook); Short 2 is the biggest scare or twist; Short 3 ends on the day's final cliffhanger without giving away its answer. Each Short must make sense to a stranger and end on an open question. The scenes in a Short may be apart (for example 6, 9, 10) but stay in story order.
+
+## Format of one episode (ep1 to ep7)
 - Length: 3 to 4 minutes of narration, 9 to 11 scenes, about 450 to 650 words.
 - Scene 1 is the hook: the most dramatic moment of the story, stated in the first 10 seconds as a strange rule, a countdown or an impossible danger. The first sentence must make sense without any context. The danger must be *shown* in the first second, not only said: the opening image is the danger itself (water at the ledge, the cabin buried in snow), never the hero just standing there.
 - Then go back to how it started, and tell it in order with DAY or NIGHT counters on screen.
@@ -45,7 +55,7 @@ YouTube pays for "a real person who adds something" and refuses channels whose A
 - Avoid stock AI phrasing: "little did I know", "every part of me", "a chill ran down my spine", "in that moment", "it was then that I realised". Say it plainly, the way a person would tell a friend.
 
 ## Settings to rotate
-Islands, open sea, rafts, Arctic ice, desert, jungle, caves, mountains, a stuck elevator, a sinking ship, a snowed-in cabin. Do not repeat a setting twice in a row.
+Islands, open sea, rafts, Arctic ice, desert, jungle, caves, mountains, a stuck elevator, a sinking ship, a snowed-in cabin. Do not repeat a setting twice in a row. From ep8, a setting lasts one 3-day story, and the next story gets a different one.
 
 ## Tone and safety
 Tense but family-friendly. No gore, no self-harm, no cruelty to animals, no real disasters or victims, no politics. Danger comes from nature, bad luck and time, and in horror episodes from the Keeper or a stranger who isn't what they seem.

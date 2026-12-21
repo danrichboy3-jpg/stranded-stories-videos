@@ -39,6 +39,10 @@ while read id a b; do
   [ -s "$B/h_scene$n.mp4" ] || { node engine/render.js --ep "$EP" --out "$B/h_scene$n.tmp.mp4" --start $a --end $b | tail -1; mv "$B/h_scene$n.tmp.mp4" "$B/h_scene$n.mp4"; }
   [ -s "$B/v_scene$n.mp4" ] || { node engine/render.js --ep "$EP" --vert --out "$B/v_scene$n.tmp.mp4" --start $a --end $b | tail -1; mv "$B/v_scene$n.tmp.mp4" "$B/v_scene$n.mp4"; }
 done < "$B/scenes.txt"
+EPNUM=$(echo "$EP" | tr -dc 0-9)
+if [ "${EPNUM:-0}" -ge 8 ]; then  # v3: highlight Shorts point to the full episode
+  for p in 1 2 3; do [ -s "$B/end_p$p.mp4" ] || node engine/render.js --ep "$EP" --vert --only 98 --start 0 --end 2.5 --out "$B/end_p$p.mp4" --qs "c1=FULL%20EPISODE&c2=ON%20MY%20PAGE" >/dev/null; done
+fi
 [ -s "$B/end_p1.mp4" ] || node engine/render.js --ep "$EP" --vert --only 98 --start 0 --end 2.5 --out "$B/end_p1.mp4" --qs "c1=PART%202&c2=ON%20MY%20PAGE" >/dev/null
 [ -s "$B/end_p2.mp4" ] || node engine/render.js --ep "$EP" --vert --only 98 --start 0 --end 2.5 --out "$B/end_p2.mp4" --qs "c1=PART%203&c2=ON%20MY%20PAGE" >/dev/null
 [ -s "$B/end_p3.mp4" ] || node engine/render.js --ep "$EP" --vert --only 98 --start 0 --end 2.5 --out "$B/end_p3.mp4" --qs "c1=FOLLOW%20FOR&c2=THE%20NEXT%20STORY" >/dev/null
