@@ -34,5 +34,18 @@
   "cost": {
     "render_minutes": 82,
     "paid_tools": 0
+  },
+  "published_at": "2026-12-21T15:15:05+00:00",
+  "youtube": {
+    "full": "https://youtu.be/7wQR8RXgmpo"
+  },
+  "pending_uploads": [
+    "part1",
+    "part2",
+    "part3"
+  ],
+  "altered_content": {
+    "answer": "no",
+    "reason": "Clearly animated blocky fictional story; no real people, real events/places or realistic footage. Narration is a synthetic voice for a fictional character. Answered on the full video and Shorts."
   }
 }
