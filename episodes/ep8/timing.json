@@ -1,0 +1,492 @@
+[
+ {
+  "id": 1,
+  "duration": 13.337,
+  "captions": [
+   {
+    "text": "The tide was swallowing our sandbar, and the island was half a mile away.",
+    "start": 0.4,
+    "end": 4.389
+   },
+   {
+    "text": "Cold seawater swirled around our ankles in the fog, deeper every minute.",
+    "start": 4.739,
+    "end": 8.814
+   },
+   {
+    "text": "Then, on the empty beach ahead of us, someone lit a fire.",
+    "start": 9.164,
+    "end": 12.087
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 25.51,
+  "captions": [
+   {
+    "text": "This was the eighth time I got stranded, and this time I wasn't alone.",
+    "start": 0.4,
+    "end": 4.112
+   },
+   {
+    "text": "After the sinking ferry, I found a twenty-year-old child's ticket in my pocket.",
+    "start": 4.462,
+    "end": 8.793
+   },
+   {
+    "text": "It was for an island that isn't on any map.",
+    "start": 9.143,
+    "end": 11.404
+   },
+   {
+    "text": "On the back, in crayon, it said: take me home.",
+    "start": 11.754,
+    "end": 14.25
+   },
+   {
+    "text": "The crewman who pulled me into the lifeboat had seen that ticket.",
+    "start": 14.6,
+    "end": 17.821
+   },
+   {
+    "text": "His name was Gus, and he invited himself. Gus said,",
+    "start": 18.171,
+    "end": 21.329
+   },
+   {
+    "text": "Where that kid goes, we go. Also, I'm bored.",
+    "start": 21.679,
+    "end": 24.26,
+    "who": "gus",
+    "color": "#74c0fc"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 24.904,
+  "captions": [
+   {
+    "text": "The ticket had faded numbers. Gus said they were coordinates.",
+    "start": 0.4,
+    "end": 3.771
+   },
+   {
+    "text": "We rented an old skiff with a cough in its motor. Gus named it Brenda.",
+    "start": 4.121,
+    "end": 8.025
+   },
+   {
+    "text": "Before we left, I texted my mom the numbers and a plan.",
+    "start": 8.375,
+    "end": 11.575
+   },
+   {
+    "text": "If I'm not back by Thursday, call the coast guard.",
+    "start": 11.925,
+    "end": 14.57
+   },
+   {
+    "text": "Rule number eight: always tell someone where you're going and when you'll be back.",
+    "start": 14.92,
+    "end": 18.653
+   },
+   {
+    "text": "My mom replied with nine anchor emojis, which I chose to read as support.",
+    "start": 19.003,
+    "end": 23.654
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 16.524,
+  "captions": [
+   {
+    "text": "Two hours out, the fog came down like a wall.",
+    "start": 0.4,
+    "end": 2.875
+   },
+   {
+    "text": "Brenda coughed, sputtered and died. Gus patted the motor and whispered to it.",
+    "start": 3.225,
+    "end": 7.193
+   },
+   {
+    "text": "We drifted in grey silence. No land, no birds, no signal.",
+    "start": 7.543,
+    "end": 11.297
+   },
+   {
+    "text": "Then a hard scrape shook the hull, and water bubbled up through the floor.",
+    "start": 11.647,
+    "end": 15.274
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 17.42,
+  "captions": [
+   {
+    "text": "We'd hit a sandbar at low tide. Brenda had a fist-sized hole.",
+    "start": 0.4,
+    "end": 4.027
+   },
+   {
+    "text": "Through the fog, a dark island rose ahead, and the sandbar ran toward it.",
+    "start": 4.377,
+    "end": 8.686
+   },
+   {
+    "text": "Gus took off his green hat. He only does that when he's scared.",
+    "start": 9.036,
+    "end": 12.385
+   },
+   {
+    "text": "We grabbed our bags and started walking before the tide came back.",
+    "start": 12.735,
+    "end": 16.17
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 25.967,
+  "captions": [
+   {
+    "text": "Halfway across, the water turned. It came in fast, sliding over the sand.",
+    "start": 0.4,
+    "end": 4.581
+   },
+   {
+    "text": "Ankles, then shins, then knees. Our bags got heavier with every step.",
+    "start": 4.931,
+    "end": 8.857
+   },
+   {
+    "text": "Gus held his one flare above his head. He'd named it Gloria.",
+    "start": 9.207,
+    "end": 12.663
+   },
+   {
+    "text": "I told him to light it. He shook his head.",
+    "start": 13.013,
+    "end": 15.253
+   },
+   {
+    "text": "Gloria's for emergencies.",
+    "start": 15.603,
+    "end": 17.117,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "I pointed at the sea, now up to my waist.",
+    "start": 17.467,
+    "end": 19.622
+   },
+   {
+    "text": "Gloria's for a bigger emergency.",
+    "start": 19.972,
+    "end": 21.743,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "That's when the fire flared up on the empty beach ahead.",
+    "start": 22.093,
+    "end": 24.717
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 18.73,
+  "captions": [
+   {
+    "text": "We waded the last stretch with our bags over our heads.",
+    "start": 0.4,
+    "end": 3.045
+   },
+   {
+    "text": "We crawled up the sand, soaked and shaking, and stumbled to the fire.",
+    "start": 3.395,
+    "end": 6.894
+   },
+   {
+    "text": "Driftwood, stacked neatly, burning hot. Nobody anywhere.",
+    "start": 7.244,
+    "end": 10.337
+   },
+   {
+    "text": "Beside it, small bare footprints led away into the trees.",
+    "start": 10.687,
+    "end": 13.674
+   },
+   {
+    "text": "The size of a child's feet. The boy with my face had been here.",
+    "start": 14.024,
+    "end": 17.48
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 12.919,
+  "captions": [
+   {
+    "text": "Gus dropped to his knees and kissed the sand.",
+    "start": 0.4,
+    "end": 2.64
+   },
+   {
+    "text": "I will never complain about sand again.",
+    "start": 2.99,
+    "end": 4.974,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "He complained about sand four minutes later.",
+    "start": 5.324,
+    "end": 7.628
+   },
+   {
+    "text": "Then a branch snapped behind us, and someone shouted from the trees.",
+    "start": 7.978,
+    "end": 11.669
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 22.003,
+  "captions": [
+   {
+    "text": "An old woman stepped out, holding a walking stick and huge binoculars.",
+    "start": 0.4,
+    "end": 4.475
+   },
+   {
+    "text": "Are you the rescue? You look terrible for a rescue.",
+    "start": 4.825,
+    "end": 7.491,
+    "who": "woman_1",
+    "color": "#ffa8a8"
+   },
+   {
+    "text": "Ruth was a birdwatcher, stuck here for two days.",
+    "start": 7.841,
+    "end": 10.636
+   },
+   {
+    "text": "Behind her came Theo, the young pilot who flew her in.",
+    "start": 10.986,
+    "end": 14.122
+   },
+   {
+    "text": "His seaplane's engine quit, and it came down in the lagoon.",
+    "start": 14.472,
+    "end": 17.693
+   },
+   {
+    "text": "Theo didn't say much. He kept checking his watch.",
+    "start": 18.043,
+    "end": 20.753
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "duration": 20.061,
+  "captions": [
+   {
+    "text": "I asked Ruth if they'd lit the fire for us.",
+    "start": 0.4,
+    "end": 2.64
+   },
+   {
+    "text": "Lit it with what? We've had no matches for two days.",
+    "start": 2.99,
+    "end": 5.763,
+    "who": "woman_1",
+    "color": "#ffa8a8"
+   },
+   {
+    "text": "The four of us stared at the flames.",
+    "start": 6.113,
+    "end": 7.884
+   },
+   {
+    "text": "So we weren't the only ones on this island.",
+    "start": 8.234,
+    "end": 10.367
+   },
+   {
+    "text": "And there was a second problem. Ruth's last water bottle ran dry that morning.",
+    "start": 10.717,
+    "end": 15.048
+   },
+   {
+    "text": "We needed water before dark, or tomorrow would be much worse.",
+    "start": 15.398,
+    "end": 18.811
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "duration": 25.809,
+  "captions": [
+   {
+    "text": "The footprints went inland, so we followed them while the light lasted.",
+    "start": 0.4,
+    "end": 3.984
+   },
+   {
+    "text": "Theo took the lead without being asked, straight up a narrow path.",
+    "start": 4.334,
+    "end": 7.747
+   },
+   {
+    "text": "It's up here. Keep left of the rocks.",
+    "start": 8.097,
+    "end": 10.124,
+    "who": "man_1",
+    "color": "#ffc078"
+   },
+   {
+    "text": "At the top stood a concrete water tank with a brass tap.",
+    "start": 10.474,
+    "end": 13.29
+   },
+   {
+    "text": "A new padlock on the hatch, on an island no map shows.",
+    "start": 13.64,
+    "end": 16.904
+   },
+   {
+    "text": "The small footprints stopped right at the tap, as if he'd waited for us.",
+    "start": 17.254,
+    "end": 21.03
+   },
+   {
+    "text": "I looked at Theo. He had walked straight here, like he knew the way.",
+    "start": 21.38,
+    "end": 24.559
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "duration": 19.562,
+  "captions": [
+   {
+    "text": "Then Gus did the useful thing. He filled Ruth's tin mug at the tap.",
+    "start": 0.4,
+    "end": 4.048
+   },
+   {
+    "text": "He set it in the coals and let it boil hard before anyone drank.",
+    "start": 4.398,
+    "end": 8.025
+   },
+   {
+    "text": "You never know what's living in a tank nobody admits to building.",
+    "start": 8.375,
+    "end": 11.617
+   },
+   {
+    "text": "This is Kevin. Kevin is our hero now.",
+    "start": 11.967,
+    "end": 14.229,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "We passed Kevin around until everyone had water. Then night fell.",
+    "start": 14.579,
+    "end": 18.312
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "duration": 18.141,
+  "captions": [
+   {
+    "text": "We slept back to back around the fire.",
+    "start": 0.4,
+    "end": 2.405
+   },
+   {
+    "text": "I woke at three in the morning to a sound like paper.",
+    "start": 2.755,
+    "end": 5.273
+   },
+   {
+    "text": "On my bag lay a cream envelope, sealed with green wax.",
+    "start": 5.623,
+    "end": 8.823
+   },
+   {
+    "text": "Inside was one line, in perfect handwriting.",
+    "start": 9.173,
+    "end": 11.903
+   },
+   {
+    "text": "Day three will be the hard one, Leo.",
+    "start": 12.253,
+    "end": 14.173
+   },
+   {
+    "text": "Only my mom knew I had until Thursday.",
+    "start": 14.523,
+    "end": 16.891
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "duration": 24.443,
+  "captions": [
+   {
+    "text": "Then I saw him, where the firelight met the wet sand. The boy.",
+    "start": 0.4,
+    "end": 3.92
+   },
+   {
+    "text": "Barefoot, orange shirt, my face, crouched low with a stick in his hand.",
+    "start": 4.27,
+    "end": 8.003
+   },
+   {
+    "text": "He wrote three words, looked straight at me, and ran into the dark.",
+    "start": 8.353,
+    "end": 11.425
+   },
+   {
+    "text": "A wave took the last word before I got there.",
+    "start": 11.775,
+    "end": 14.25
+   },
+   {
+    "text": "Two were left: don't trust.",
+    "start": 14.6,
+    "end": 15.987
+   },
+   {
+    "text": "I turned to wake the others. Theo's place by the fire was empty.",
+    "start": 16.337,
+    "end": 19.942
+   },
+   {
+    "text": "Day two is next. Subscribe so you don't miss it.",
+    "start": 20.292,
+    "end": 23.193
+   }
+  ]
+ }
+]
