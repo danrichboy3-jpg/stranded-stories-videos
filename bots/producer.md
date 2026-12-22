@@ -51,4 +51,3 @@ The Analyst bot maintains this section from viewer data (titles, descriptions, u
 
 ## Notes from the Supervisor
 - 2026-12-21: runs overlap, so right before step 7 run `git pull --rebase`, re-read `config.holds` and pick the slot again from every meta.json `published_at`, so two episodes never take the same slot.
-- 2026-12-21 (owner): ep4 publishes now, not at a slot: full episode Public right away, its 3 parts 30 minutes apart after it. Then continue with the next episode. Delete this line once ep4 is up.
