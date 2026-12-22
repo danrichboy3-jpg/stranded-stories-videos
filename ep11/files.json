@@ -1,0 +1,30 @@
+{
+ "full_seconds": 290.2,
+ "parts": [
+  {
+   "part": 1,
+   "scenes": [
+    1,
+    6,
+    7
+   ],
+   "seconds": 53.0
+  },
+  {
+   "part": 2,
+   "scenes": [
+    11,
+    12
+   ],
+   "seconds": 49.0
+  },
+  {
+   "part": 3,
+   "scenes": [
+    13,
+    15
+   ],
+   "seconds": 38.2
+  }
+ ]
+}
