@@ -8,7 +8,14 @@
   "timezone": "America/Los_Angeles",
   "shorts_spacing_minutes": 30,
   "autopost_youtube": true,
-  "tiktok": "manual: files are copied to the PC (Videos/Stranded Stories/TikTok queue) and the owner is notified",
+  "tiktok": {
+    "posting": "manual: the owner posts from the phone app; the TikTok Coach (bots/tiktok.md) plans each day's posts at 7:00 PM Pacific",
+    "phase": "warmup",
+    "warmup_until": "2026-12-24",
+    "default_post_time": "18:00",
+    "max_posts_per_day_restart": 1,
+    "max_posts_per_day_grow": 2
+  },
   "made_for_kids": false,
   "narrator_voice": "am_adam",
   "max_scripts_waiting": 3,
@@ -47,6 +54,11 @@
       "max_runtime_minutes": 30,
       "max_spend_usd_per_day": 0,
       "max_new_experiments_per_day": 0
+    },
+    "tiktok": {
+      "max_runtime_minutes": 30,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 1
     }
   },
   "holds": {},
@@ -86,5 +98,6 @@
       "speed": 1.0,
       "color": "#99e9f2"
     }
-  }
+  },
+  "windsor_tiktok_account": "_000SZhGyg2igY-A99UzflICEelPSZ0LWFQy"
 }

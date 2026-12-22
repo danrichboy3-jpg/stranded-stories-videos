@@ -73,6 +73,7 @@ Your job is to improve measurably, safely, and reversibly.
 
 **Who runs which part of the loop.**
 - Analyst: owns OBSERVE, DIAGNOSE, EVALUATE, LEARN and PREVENT REGRESSION for the whole operation. The daily report ends with the cycle report (format above).
+- TikTok Coach (owner, 2026-12-21; `bots/tiktok.md`): runs the same loop for TikTok only, daily at 7:00 PM Pacific, keeps `bible/tiktok-playbook.md`, and plans each day's posts; the owner posts them by hand. It never posts or changes anything on TikTok.
 - Story Writer, Producer, Editor: apply the current strategy, run only experiments already listed as open in the improvement log, PROTECT QUALITY on their own work, and end each run with a short cycle report (below).
 - Every bot: KNOW YOUR LIMITS.
 
