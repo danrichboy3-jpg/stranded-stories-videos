@@ -46,5 +46,9 @@
     "files": "media branch (published 2026-12-22 04:00 UTC together with ep5): raw.githubusercontent.com/danrichboy3-jpg/stranded-stories-videos/media/ep6/<file>. If you need to run publish_media.sh for another episode before these are up, first restore them into out/: git fetch origin media; git show origin/media:ep6/<file> > out/ep6/<file> (same for ep5), then run publish_media.sh ep5 ep6 epN.",
     "note": "Parts split by tools/assemble.py: part1 = scenes 1-3 (55.3 s), part2 = 4-6 (55.1 s), part3 = 7-9 (55.8 s). Description already links back to ep5 (Analyst rule); ep5's full video needs a forward line to ep6 once ep6 is up. Altered content: answer No (animated blocky fiction). TikTok parts already staged on the PC (part3 re-encoded at 3 Mbit/s to fit the transfer limit; YouTube gets the original)."
   },
-  "tiktok": "staged on the PC: Videos/Stranded Stories/TikTok queue/ep6 (part1-3.mp4, captions.txt)"
+  "tiktok": "staged on the PC: Videos/Stranded Stories/TikTok queue/ep6 (part1-3.mp4, captions.txt)",
+  "altered_content": {
+    "answer": "no",
+    "reason": "Clearly animated blocky fiction: no realistic people, real places or real events (answer when uploading). Filled by the Supervisor 2026-12-22 08:30 UTC; field was missing."
+  }
 }

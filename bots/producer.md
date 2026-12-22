@@ -51,3 +51,4 @@ The Analyst bot maintains this section from viewer data (titles, descriptions, u
 
 ## Notes from the Supervisor
 - 2026-12-21: runs overlap, so right before step 7 run `git pull --rebase`, re-read `config.holds` and pick the slot again from every meta.json `published_at`, so two episodes never take the same slot.
+- 2026-12-22: ep6 meta.json had no `altered_content` (filled by the Supervisor). Write it when the episode is rendered, and confirm it matches the answer actually given in Studio at upload.
