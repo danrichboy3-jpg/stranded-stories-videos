@@ -7,8 +7,11 @@ every Part under 60 s) a Part is its scenes plus the 2.5 s end card, with no pad
 From ep8 (strategy v3, 4-5 minute episodes) the 3 Shorts are highlights: meta.json parts[k].scenes lists the
 scene ids of Short k (in order, not necessarily next to each other). Each highlight's narration must be at most
 HIGHLIGHT_MAX seconds; a longer one stops the build with a message saying which scenes to drop.
+Opt-in (Editor, 2026-12-22, prepared for E2, not a default): a highlight part with "open_on_hook": true starts
+at the caption of its first scene that begins with the part's "hook" text, so the Short's first frame is the
+hook line instead of the scene's lead-in; "start": seconds sets the cut by hand. Without either, nothing changes.
 """
-import json, os, subprocess, sys
+import json, math, os, re, subprocess, sys
 
 EP = sys.argv[1]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,6 +42,20 @@ D = {s["id"]: s["duration"] for s in T}
 M = json.load(open(f"{ROOT}/episodes/{EP}/meta.json"))
 HIGHLIGHT_MAX = 55.5  # + 2.5 s end card = 58 s, under the 60 s of experiment X2
 HIGHLIGHTS = EP_NUM >= 8
+CAPS = {s["id"]: s.get("captions", []) for s in T}
+def norm(x): return re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
+def part_start(part, first):
+    """Seconds to cut from the start of a highlight's first scene (0 unless the part opts in)."""
+    if "start" in part: return max(0.0, min(float(part["start"]), D[first] - 1.0))
+    if not part.get("open_on_hook"): return 0.0
+    h = norm(part.get("hook", ""))[:24]
+    for c in CAPS[first]:
+        n = norm(c["text"])
+        # first whole frame at or after the voice: scenes cut their shots on caption starts, so cutting earlier shows one frame of the old shot
+        if h and (n.startswith(h) or h.startswith(n[:24])): return math.ceil(c["start"] * 24 - 1e-6) / 24
+    print(f"WARNING open_on_hook: hook {part.get('hook')!r} is not a caption of scene {first}; the Short starts at the scene start", file=sys.stderr)
+    return 0.0
+starts = [0.0, 0.0, 0.0]
 if HIGHLIGHTS:
     # 3 highlight Shorts chosen by the Story Writer (meta.json parts[k].scenes)
     groups = [list(p["scenes"]) for p in M["parts"]]
@@ -46,7 +63,8 @@ if HIGHLIGHTS:
     for k, g in enumerate(groups, 1):
         bad = [i for i in g if i not in D]
         assert not bad, f"part {k}: scenes {bad} are not in timing.json"
-        L = sum(D[i] for i in g)
+        starts[k - 1] = part_start(M["parts"][k - 1], g[0])
+        L = sum(D[i] for i in g) - starts[k - 1]
         if L > HIGHLIGHT_MAX:
             sys.exit(f"part {k}: scenes {g} run {L:.1f} s, over {HIGHLIGHT_MAX} s. Drop or swap a scene in meta.json "
                      f"parts[{k-1}].scenes (durations: {[(i, round(D[i], 1)) for i in g]}), then re-run produce.sh.")
@@ -61,18 +79,24 @@ else:
     label = lambda p: f"PART {p}/3"
 meta = []
 for p, g in enumerate(groups, 1):
-    L = sum(D[i] for i in g)
+    S0 = starts[p - 1]
+    L = sum(D[i] for i in g) - S0
     pad = max(0.0, MIN_PART - (L + 2.5))
-    concat([f"{B}/v_scene{i:02d}.mp4" for i in g] + [f"{B}/end_p{p}.mp4"], f"{B}/part{p}_video.mp4")
+    clips = [f"{B}/v_scene{i:02d}.mp4" for i in g]
+    if S0 > 0:  # open_on_hook / start: re-encode the first scene from the cut (exact frame, not the nearest keyframe)
+        run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{S0:.3f}", "-i", clips[0], "-an", "-c:v", "libx264", "-preset", "veryfast",
+             "-crf", "18", "-pix_fmt", "yuv420p", "-r", "24", f"{B}/part{p}_head.mp4"])
+        clips[0] = f"{B}/part{p}_head.mp4"
+    concat(clips + [f"{B}/end_p{p}.mp4"], f"{B}/part{p}_video.mp4")
     vf = (f"tpad=stop_mode=clone:stop_duration={pad:.2f},fps=24,scale=1080:1920:flags=lanczos"
           + (f",drawtext=fontfile={FONT}:text='{label(p)}':fontsize=96:fontcolor=white:borderw=8:bordercolor=black:x=(w-text_w)/2:y=h*0.08:enable='lt(t,3.5)'" if label(p) else ""))
     # narration audio: one trimmed segment per scene (scenes may be apart in highlight Shorts)
-    segs = "".join(f"[1:a]atrim=start={t0[i]}:end={t0[i] + D[i]},asetpts=PTS-STARTPTS[s{j}];" for j, i in enumerate(g))
+    segs = "".join(f"[1:a]atrim=start={t0[i] + (S0 if j == 0 else 0)}:end={t0[i] + D[i]},asetpts=PTS-STARTPTS[s{j}];" for j, i in enumerate(g))
     af = (segs + "".join(f"[s{j}]" for j in range(len(g))) + f"concat=n={len(g)}:v=0:a=1,afade=t=out:st={L - 0.15:.2f}:d=0.15[m];"
           f"anoisesrc=color=brown:amplitude=0.02:r=48000:d={2.5 + pad:.2f}[n];[m][n]concat=n=2:v=0:a=1,aformat=channel_layouts=stereo[a]")
     out = f"{O}/part{p}.mp4"
     run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{B}/part{p}_video.mp4", "-i", f"{B}/mix.wav", "-filter_complex", f"[0:v]{vf}[v];{af}",
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
-    meta.append({"part": p, "scenes": g, "seconds": round(dur(out), 1)})
+    meta.append({"part": p, "scenes": g, "seconds": round(dur(out), 1), **({"start": round(S0, 2)} if S0 else {})})
 json.dump({"full_seconds": round(dur(f"{O}/full.mp4"), 1), "parts": meta}, open(f"{O}/files.json", "w"), indent=1)
 print(json.dumps(meta))

@@ -1,17 +1,17 @@
 # Graph Report - stranded-stories-videos  (2026-12-21)
 
 ## Corpus Check
-- 70 files · ~100,955 words
+- 88 files · ~167,309 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 892 nodes · 1407 edges · 60 communities (41 shown, 19 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 36 edges (avg confidence: 0.94)
+- 1372 nodes · 2126 edges · 88 communities (63 shown, 25 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 39 edges (avg confidence: 0.94)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `258a49cc`
+- Built from commit: `9aaec5d4`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,13 +22,13 @@
 - sfx.py
 - engine.js
 - ep1/scenes.js
-- clamp
+- captions.js
 - render.js
 - box
 - Analyst report: 2026-12-20
 - lerp
 - Stranded Stories: series bible
-- face
+- ep7/scenes.js
 - Episode 2: I Was Stranded on Ice That Was Breaking Apart
 - Episode 3: I Was Stranded in a Desert With One Bottle of Water
 - Episode 4: I Was Trapped in a Cave That Was Flooding
@@ -36,7 +36,7 @@
 - Episode 6: My Cable Car Stopped 300 Feet Above a Frozen River
 - Episode 7: I Was Trapped Below Deck on a Sinking Ship
 - Supervisor daily audit: 2026-12-20 (run 21:23 PT, Sunday)
-- assemble.py
+- ep6/scenes.js
 - Video notes: what is doing well, what is doing badly, and why
 - groundH
 - groundH
@@ -49,7 +49,7 @@
 - colH
 - Owner's notes: the human fingerprint
 - frameAt
-- Bot 1: Producer
+- ep8/scenes.js
 - Bot 2: Story Writer
 - makeArrow
 - Lessons from viewer data
@@ -76,35 +76,63 @@
 - setup.sh
 - drawFrost
 - helpSet
+- clamp
+- Episode 8: I Was Stranded on an Island Missing From Every Map (Day 1)
+- cam
+- Analyst report: 2026-12-21 (daily deep run, 18:50 PT = 02:50 UTC Dec 22)
+- Supervisor daily audit: 2026-12-21 (run 18:23 PT, Monday)
+- pose
+- camG
+- TikTok playbook (kept by the TikTok Coach, `bots/tiktok.md`)
+- setFlash
+- frameAt
+- frameAt
+- ruleCard
+- putI
+- fit
+- phoneCard
+- Bot 6: TikTok Coach
+- TikTok research raid
+- cam
+- colTop
+- look
+- station
+- rnd
+- makeBottle
+- makeTower
+- footageFX
+- sitLeo
+- rnd
+- coatOn
 
 ## God Nodes (most connected - your core abstractions)
-1. `box()` - 30 edges
-2. `mat()` - 29 edges
-3. `t_()` - 27 edges
-4. `clamp()` - 27 edges
-5. `norm()` - 25 edges
-6. `ease()` - 23 edges
-7. `prog()` - 21 edges
-8. `lerp()` - 20 edges
-9. `drawCaption()` - 15 edges
-10. `face()` - 14 edges
+1. `clamp()` - 41 edges
+2. `box()` - 38 edges
+3. `mat()` - 35 edges
+4. `lerp()` - 33 edges
+5. `ease()` - 31 edges
+6. `prog()` - 29 edges
+7. `t_()` - 27 edges
+8. `norm()` - 25 edges
+9. `face()` - 21 edges
+10. `drawCaption()` - 21 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Engine helpers (not rules)` --references--> `drawCaption()`  [INFERRED]
-  bible/editing.md → engine/captions.js
-- `Engine helpers (not rules)` --references--> `hookCam()`  [INFERRED]
-  bible/editing.md → engine/engine.js
+- `Engine helpers (not rules)` --references--> `dur()`  [INFERRED]
+  bible/editing.md → tools/assemble.py
 - `Engine helpers (not rules)` --references--> `pose()`  [INFERRED]
   bible/editing.md → engine/engine.js
 - `Engine helpers (not rules)` --references--> `signature()`  [INFERRED]
   bible/editing.md → tools/sfx.py
 - `Engine helpers (not rules)` --references--> `sting()`  [INFERRED]
   bible/editing.md → tools/sfx.py
+- `Requests from the Analyst` --references--> `signature()`  [INFERRED]
+  bible/editing.md → tools/sfx.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (60 total, 19 thin omitted)
+## Communities (88 total, 25 thin omitted)
 
 ### Community 0 - "ep3/scenes.js"
 Cohesion: 0.02
@@ -116,23 +144,23 @@ Nodes (56): ALL, arrowM, arrowTex, beam, beamGeo, blanket, bootM, boy (+48 more)
 
 ### Community 2 - "ep2/scenes.js"
 Cohesion: 0.03
-Nodes (54): _a, ALL, _b, bag, bagM, bars, beam, beamGeo (+46 more)
+Nodes (53): _a, ALL, _b, bag, bagM, bars, beam, beamGeo (+45 more)
 
 ### Community 3 - "sfx.py"
-Cohesion: 0.09
-Nodes (37): speaker(), bigwave(), bp(), cheer(), creak(), crickets(), dig(), ding() (+29 more)
+Cohesion: 0.06
+Nodes (42): concat(), dur(), norm(), part_start(), run(), speaker(), bigwave(), bp() (+34 more)
 
 ### Community 4 - "engine.js"
 Cohesion: 0.05
-Nodes (41): animFire(), _c, _c2, c3d, camera, clouds, FACES, faceSet() (+33 more)
+Nodes (35): _c, _c2, c3d, clouds, FACES, faceSet(), _faceSets, faceTex() (+27 more)
 
 ### Community 5 - "ep1/scenes.js"
 Cohesion: 0.05
-Nodes (42): setFlash(), ALL, beam, bigWave, boat, bulb, cam(), camLerp() (+34 more)
+Nodes (42): setRain(), ALL, beam, bigWave, boat, bulb, cam(), camLerp() (+34 more)
 
-### Community 6 - "clamp"
+### Community 6 - "captions.js"
 Cohesion: 0.06
-Nodes (56): Active rules, Editing and visual style, Requests from the Analyst, Retired, Closed experiments, Entries, Improvement log, Open experiments (at most 3) (+48 more)
+Nodes (49): Active rules, Editing and visual style, Engine helpers (not rules), Requests from the Analyst, Retired, Editing experiments, Fixes (no new experiment), Closed experiments (+41 more)
 
 ### Community 7 - "render.js"
 Cohesion: 0.08
@@ -148,15 +176,15 @@ Nodes (16): Analyst report: 2026-12-20, Benchmark, Changes made, Daily deep repo
 
 ### Community 10 - "lerp"
 Cohesion: 0.14
-Nodes (16): lerp(), mixHex(), setClouds(), setSky(), ropeLine(), hangTarp(), photoTex, cam() (+8 more)
+Nodes (16): lerp(), mixHex(), setSky(), ropeLine(), hangTarp(), photoTex, cam(), camLerp() (+8 more)
 
 ### Community 11 - "Stranded Stories: series bible"
 Cohesion: 0.14
 Nodes (13): Click-worthy titles (owner's direction, 2026-12-20, from ep8), Format from ep8: one day per episode, 3-day stories (owner's direction, 2026-12-20), Format of one episode (ep1 to ep7), Horror twist episodes (owner's direction, 2026-12-20), Narrator and cast, Our fingerprint (why we are not AI slop), Pace and posting, Settings to rotate (+5 more)
 
-### Community 12 - "face"
-Cohesion: 0.36
-Nodes (9): Engine helpers (not rules), Editing experiments, Fixes (no new experiment), Each run, face(), makeGus(), makeKeeper(), makeLeo() (+1 more)
+### Community 12 - "ep7/scenes.js"
+Cohesion: 0.02
+Nodes (93): _a, ALL, APT, aptLight, _b, beaconLight, beaconM, blanketL (+85 more)
 
 ### Community 13 - "Episode 2: I Was Stranded on Ice That Was Breaking Apart"
 Cohesion: 0.15
@@ -186,13 +214,13 @@ Nodes (11): Episode 7: I Was Trapped Below Deck on a Sinking Ship, Note for the 
 Cohesion: 0.20
 Nodes (9): Budget use per bot (last run), Holds, Open escalations, Other observations, Quality and policy spot-check (ep7, newest script), Result, Safeguards, Supervisor daily audit: 2026-12-20 (run 21:23 PT, Sunday) (+1 more)
 
-### Community 20 - "assemble.py"
-Cohesion: 0.36
-Nodes (3): concat(), dur(), run()
+### Community 20 - "ep6/scenes.js"
+Cohesion: 0.02
+Nodes (86): _a, ALL, _b, benchM, body, botSt, boy, cable (+78 more)
 
 ### Community 21 - "Video notes: what is doing well, what is doing badly, and why"
-Cohesion: 0.25
-Nodes (7): 2026-12-21 08:05 UTC (live Data API counts; YouTube Analytics has only reported up to Dec 18, so no retention, average %, traffic sources or viewed-vs-swiped exist yet for any of our videos), Current standings (newest first), Next look, Patterns and why (facts first, then hypotheses), Settled, Video notes: what is doing well, what is doing badly, and why, What was changed because of these notes
+Cohesion: 0.22
+Nodes (8): 2026-12-21 08:05 UTC (live Data API counts; YouTube Analytics has only reported up to Dec 18, so no retention, average %, traffic sources or viewed-vs-swiped exist yet for any of our videos), 2026-12-22 02:50 UTC (live counts; analytics refused: read quota used up), Current standings (newest first), Next look, Patterns and why (facts first, then hypotheses), Settled, Video notes: what is doing well, what is doing badly, and why, What was changed because of these notes
 
 ### Community 22 - "groundH"
 Cohesion: 0.29
@@ -223,8 +251,8 @@ Cohesion: 0.02
 Nodes (79): ALL, AWAY, awayPrints, bagBack, bark, blanket, boardM, boards (+71 more)
 
 ### Community 30 - "colH"
-Cohesion: 0.20
-Nodes (11): baseRaw(), colH(), driftK(), fogR(), groundH(), inside(), plantPines(), printIM() (+3 more)
+Cohesion: 0.22
+Nodes (10): baseRaw(), colH(), driftK(), fogR(), groundH(), inside(), plantPines(), printIM() (+2 more)
 
 ### Community 31 - "Owner's notes: the human fingerprint"
 Cohesion: 0.40
@@ -234,9 +262,9 @@ Nodes (4): How the mystery should go, Ideas, jokes and lines, Owner's notes: the
 Cohesion: 0.33
 Nodes (6): frameAt(), heldOff(), openHatch(), smokeSet(), stoveSet(), woodCount()
 
-### Community 33 - "Bot 1: Producer"
-Cohesion: 0.40
-Nodes (4): Bot 1: Producer, Notes from the Supervisor, Rules, Rules from the Analyst
+### Community 33 - "ep8/scenes.js"
+Cohesion: 0.02
+Nodes (79): ALL, APT, aptDoor, aptLight, bag3, bilge, boardM, boil (+71 more)
 
 ### Community 34 - "Bot 2: Story Writer"
 Cohesion: 0.40
@@ -256,11 +284,11 @@ Nodes (3): How this applies in this repository, Operating charter: highest prior
 
 ### Community 38 - "setClouds"
 Cohesion: 0.50
-Nodes (4): setRain(), fogR(), frameAt(), heldOff()
+Nodes (4): setClouds(), fogR(), frameAt(), heldOff()
 
 ### Community 39 - "pose"
 Cohesion: 0.40
-Nodes (5): pose(), cam(), camLerp(), face2(), woodShot()
+Nodes (5): cam(), camLerp(), face2(), stand(), woodShot()
 
 ### Community 40 - "crackX"
 Cohesion: 0.50
@@ -270,23 +298,111 @@ Nodes (4): crackX(), onB(), setFloe(), showWall()
 Cohesion: 0.50
 Nodes (4): blink(), fogR(), frameAt(), heldOff()
 
+### Community 60 - "clamp"
+Cohesion: 0.08
+Nodes (43): clamp(), ease(), prog(), caption(), fade(), hud(), popItem(), strokeText() (+35 more)
+
+### Community 61 - "Episode 8: I Was Stranded on an Island Missing From Every Map (Day 1)"
+Cohesion: 0.11
+Nodes (18): Cast, Episode 8: I Was Stranded on an Island Missing From Every Map (Day 1), Highlight Shorts (meta.json `parts[k].scenes`), Scene 10: Nobody lit it (day, getting late) — midpoint reversal, Scene 11: The tank (dusk), Scene 12: Kevin (dusk into night), Scene 13: The envelope (night, 3 a.m.), Scene 14: Don't trust (night) — cliffhanger and call to action (+10 more)
+
+### Community 62 - "cam"
+Cohesion: 0.17
+Nodes (12): animFire(), cam(), camI(), camILerp(), camLerp(), camO(), faceCam(), faceFov() (+4 more)
+
+### Community 63 - "Analyst report: 2026-12-21 (daily deep run, 18:50 PT = 02:50 UTC Dec 22)"
+Cohesion: 0.17
+Nodes (11): Analyst report: 2026-12-21 (daily deep run, 18:50 PT = 02:50 UTC Dec 22), Benchmark, Changes made, Comments (all 7 readable), Cycle report (charter), Monetization progress, Per video (live YouTube Data API counts via Windsor, 02:50 UTC Dec 22; no cache age), Summary (+3 more)
+
+### Community 64 - "Supervisor daily audit: 2026-12-21 (run 18:23 PT, Monday)"
+Cohesion: 0.20
+Nodes (9): Budget use per bot (last run), Holds, Open escalations, Other observations, Quality and policy spot-check, Result, Safeguards, Supervisor daily audit: 2026-12-21 (run 18:23 PT, Monday) (+1 more)
+
+### Community 65 - "pose"
+Cohesion: 0.28
+Nodes (9): pose(), circle(), put(), putG(), sbX(), skiffAground(), sleepers(), waders() (+1 more)
+
+### Community 66 - "camG"
+Cohesion: 0.25
+Nodes (8): cam(), camA(), camF(), camG(), camI(), camILerp(), camLerp(), camR()
+
+### Community 67 - "TikTok playbook (kept by the TikTok Coach, `bots/tiktok.md`)"
+Cohesion: 0.29
+Nodes (6): Diagnosis that started this file (2026-12-21), Dropped, Keep, Phase plan, Testing, TikTok playbook (kept by the TikTok Coach, `bots/tiktok.md`)
+
+### Community 68 - "setFlash"
+Cohesion: 0.33
+Nodes (6): setFlash(), setWater(), sea(), fogR(), frameAt(), island_()
+
+### Community 69 - "frameAt"
+Cohesion: 0.33
+Nodes (6): drawCrack(), drawHand(), fogR(), frameAt(), heldOff(), world()
+
+### Community 70 - "frameAt"
+Cohesion: 0.40
+Nodes (6): cabinLights(), fogR(), frameAt(), interior(), setFlood(), setTilt()
+
+### Community 71 - "ruleCard"
+Cohesion: 0.60
+Nodes (5): fit(), hud(), phoneCard(), ruleCard(), strokeText()
+
+### Community 72 - "putI"
+Cohesion: 0.40
+Nodes (5): atDoor(), backToDoor(), put(), putF(), putI()
+
+### Community 73 - "fit"
+Cohesion: 0.50
+Nodes (5): fit(), hud(), phoneCard(), strokeText(), vestIcon()
+
+### Community 74 - "phoneCard"
+Cohesion: 0.40
+Nodes (5): anchorIcon(), boilAnim(), bubble(), phoneCard(), rnd()
+
+### Community 75 - "Bot 6: TikTok Coach"
+Cohesion: 0.50
+Nodes (3): Bot 6: TikTok Coach, Each run (daily, 7:00 PM Pacific), Rules
+
+### Community 76 - "TikTok research raid"
+Cohesion: 0.50
+Nodes (3): Reporting (Project TikTok app), Steps, TikTok research raid
+
+### Community 77 - "cam"
+Cohesion: 0.50
+Nodes (4): cam(), camIn(), camInLerp(), camLerp()
+
+### Community 78 - "colTop"
+Cohesion: 0.50
+Nodes (4): colTop(), groundH(), hRaw(), stand()
+
+### Community 79 - "look"
+Cohesion: 0.50
+Nodes (4): coatOn(), leoWet(), look(), ruthBin()
+
+### Community 80 - "station"
+Cohesion: 0.67
+Nodes (3): cableY(), placeCar(), station()
+
+### Community 81 - "rnd"
+Cohesion: 0.67
+Nodes (3): gushSet(), pipeBurst(), rnd()
+
 ## Knowledge Gaps
-- **19 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **25 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Engine helpers (not rules)` connect `face` to `sfx.py`, `clamp`, `pose`?**
-  _High betweenness centrality (0.084) - this node is a cross-community bridge._
+- **Why does `Engine helpers (not rules)` connect `captions.js` to `sfx.py`, `pose`?**
+  _High betweenness centrality (0.078) - this node is a cross-community bridge._
 - **Should `ep3/scenes.js` be split into smaller, more focused modules?**
   _Cohesion score 0.019801980198019802 - nodes in this community are weakly interconnected._
-- **Why does `signature()` connect `sfx.py` to `clamp`, `face`?**
-  _High betweenness centrality (0.070) - this node is a cross-community bridge._
+- **Why does `signature()` connect `sfx.py` to `captions.js`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
 - **Should `ep4/scenes.js` be split into smaller, more focused modules?**
   _Cohesion score 0.027777777777777776 - nodes in this community are weakly interconnected._
-- **Why does `makeLeo()` connect `face` to `ep3/scenes.js`, `ep4/scenes.js`, `ep2/scenes.js`, `engine.js`, `ep1/scenes.js`, `box`, `ep5/scenes.js`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `face()` connect `captions.js` to `ep3/scenes.js`, `ep4/scenes.js`, `ep2/scenes.js`, `engine.js`, `ep1/scenes.js`, `lerp`, `ep7/scenes.js`, `ep6/scenes.js`, `ep5/scenes.js`, `frameAt`, `ep8/scenes.js`, `setClouds`, `pose`, `frameAt`, `pose`, `setFlash`, `frameAt`, `frameAt`?**
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._
 - **Should `ep2/scenes.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.029850746268656716 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.030303030303030304 - nodes in this community are weakly interconnected._
 - **Should `sfx.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.09126984126984126 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.060784313725490195 - nodes in this community are weakly interconnected._
