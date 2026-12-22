@@ -372,7 +372,7 @@ S[1] = (t, D) => { // hook: the tide sliding over the sandbar; then, on the empt
   else if (t < cs(2)) cam(lx - 1.6, 1.6, z - 3.2, (lx + gx) / 2, 1.3, z, 40);                                                   // front two-shot
   else if (t < cs(2) + 1.6) faceCam(leo, 1.0, 34, 0.2);                                                                         // they stop and stare
   else { const k = ease(prog(t, cs(2) + 1.6, D)); const mx = (lx + gx) / 2; camLerp([mx, 2.6, z + 1.2, FIRE.x, 1.6, FIRE.z, 40], [mx, 2.4, z - 4, FIRE.x, 1.6, FIRE.z, 18], k); }   // push in on the fire
-  return () => { vignette(0.35); hud('DAY 1', t, 0.15, 70, TOPY - 10); hud('HIGH TIDE IN 20 MIN', t, 0.5, 70, TOPY + (VERT ? 60 : 55), 44, '#ff8a3d'); caption(this_caps, t); };
+  return () => { vignette(0.35); if (!VERT) hud('DAY 1', t, 0.15, 70, TOPY - 10); hud('HIGH TIDE IN 20 MIN', t, 0.5, VERT ? W / 2 : 70, VERT ? TOPY + 70 : TOPY + 55, 44, '#ff8a3d', VERT ? 'center' : 'left'); caption(this_caps, t); };   // vertical: the assembler draws DAY 1
 };
 
 S[2] = (t, D) => { // the eighth time; the child's ticket; take me home; Gus in the doorway
