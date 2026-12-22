@@ -645,7 +645,7 @@ S[11] = (t, D) => { // the roof at dusk: roped together; the wind; Leo's boot sl
     if (t < cs(1)) { const k = prog(t, 0, cs(1)); cam(SX - 12 + k * 2, SROOF + 5, SZ + 12, SX, SROOF + 1, SZ, 40); }                                                // two small figures in the white
     else if (t < cs(2)) { cam(L.x - 1.6, SROOF + 2.4, L.z + 2.6, L.x + 4, SROOF + 0.5, L.z + 3, 44); }                                                                 // can't see the edge, only white
     else if (t < cs(3)) { if (t < cs(2) + (cs(3) - cs(2)) * 0.45) cam(L.x - 0.4, SROOF + 1.3, 1.6, L.x, SROOF + 0.6, L.z, 34); else cam(5.6 - 1.8, SROOF + 2.0, -3.0 + 1.6, L.x, SROOF + 1.2, L.z, 40); }   // the boot sliding; the rope tight
-    else { cam(6.5, SROOF + 1.9, -5.4, 7.8, SROOF + 1.5, -3.8, 34); } }
+    else { cam(5.4, SROOF + 2.6, -7.0, 7.6, SROOF + 1.3, -3.6, 40); } }
   return () => { vignette(0.5); caption(this_caps, t); };
 };
 
