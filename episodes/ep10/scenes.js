@@ -927,8 +927,8 @@ S[15] = (t, D) => { // come alone: the envelope in the blanket; the green wax; t
 S[99] = (t, D) => { // thumbnail: ONE LAST FLARE: Gus holding Gloria up, blazing red on the hilltop at dusk, the searchlight on them
   top_('idusk', 'dusk', 0.3, 0.6); look({ pack: true, hat: true, duffel: false, wet: true }); theoJacket(true); hill4(); hillFire(1, 0.5);
   glCap.visible = false; pose(gus, { armR: -2.7, armL: -0.4 }); holdOn('gloria', -2.7); face(gus, 'happy'); flareOn(1, 1.3, 16); [leo, ruth, theo].forEach(p => face(p, 'happy'));
-  pose(leo, { armL: -2.6, armR: -2.2 }); boatAt(-2, -38, -0.1); searchlight(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), 1, 80);
-  if (VERT) cam(HILL.x + 0.6, TOPG + 1.1, HILL.z - 6.4, HILL.x + 0.3, TOPG + 1.2, HILL.z - 2.2, 46); else cam(HILL.x + 2.0, TOPG + 1.0, HILL.z - 6.6, HILL.x - 1.6, TOPG + 1.3, HILL.z - 2.2, 44);
+  pose(leo, { armL: -2.6, armR: -2.2 }); boatAt(-2, -38, -0.1); searchlight(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), 1, 25);
+  if (VERT) cam(HILL.x + 0.6, TOPG + 1.1, HILL.z - 6.4, HILL.x + 0.3, TOPG + 1.2, HILL.z - 2.2, 46); else cam(HILL.x + 0.4, TOPG + 0.9, HILL.z - 8.2, HILL.x + 3.0, TOPG + 1.7, HILL.z - 2.2, 46);
   return () => { vignette(0.5);
     g2.save(); g2.translate(W * (VERT ? 0.5 : 0.27), H * (VERT ? 0.13 : 0.2)); g2.rotate(-0.04); strokeText('ONE LAST', 0, 0, fit('ONE LAST', 130, VERT ? W * 0.9 : W * 0.5), '#fff', 'center', 0.14);
     strokeText('FLARE', 0, VERT ? 130 : 135, fit('FLARE', 160, VERT ? W * 0.8 : W * 0.45), '#ff3b3b', 'center', 0.14); g2.restore(); };
