@@ -94,7 +94,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part2",
       "part1"
     ],
     "why": "Full episode uploaded and scheduled 2026-12-22 22:31 UTC for 7:30 AM PT Dec 24 (15:30 UTC). Parts follow at 8:00/8:30/9:00 AM PT. Rendered 2026-12-22 08:10 UTC. YouTube Studio still enforces the daily upload limit: at 08:18 UTC an ep5 Part 2 upload reached 'Upload complete', then the 'Daily upload limit reached' bar greyed out the form and nothing was saved (no draft). Queue order: ep5 Parts 2 and 1, ep6, ep7, ep8, then ep9. Re-check every meta.json published_at and take the next free slot (5:00 AM / 2:00 PM PT).",
@@ -106,7 +105,8 @@
   "tiktok": "staged on the PC: Videos/Stranded Stories/TikTok queue/ep9 (part1-3.mp4, captions.txt)",
   "youtube": {
     "full": "https://youtu.be/xrkz7y0DU6M",
-    "part3": "https://youtube.com/shorts/olskSQA0Ba8"
+    "part3": "https://youtube.com/shorts/olskSQA0Ba8",
+    "part2": "https://youtube.com/shorts/gaGDVkGnIQc"
   },
   "published_at": "2026-12-24T15:30:00+00:00"
 }
