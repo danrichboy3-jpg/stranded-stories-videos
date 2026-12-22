@@ -41,7 +41,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part2",
       "part1"
     ],
     "why": "Rendered 2026-12-22 04:58 UTC. YouTube Studio still showed 'Daily upload limit reached' at 04:40 UTC (tried ep5 Part 2; no draft was left; the 'Verify' option is an account step for the owner). Queue order: ep5 Parts 2 and 1, then ep6 (full + 3 parts), then ep7. The limit is rolling: it may clear around 03:15 UTC Dec 23 (7:15 PM PT Dec 22), so ep6 likely takes the 5:00 AM PT Dec 23 slot and ep7 the 2:00 PM PT Dec 23 slot (re-check every meta.json published_at first). Upload ep7's Part 3, then 2, then 1, so each Part's description can open with the next Part's link, then 'Full episode: <link>'.",
@@ -52,7 +51,8 @@
   },
   "youtube": {
     "full": "https://youtu.be/0citZ3VULyY",
-    "part3": "https://youtube.com/shorts/sI_sYhANoE4"
+    "part3": "https://youtube.com/shorts/sI_sYhANoE4",
+    "part2": "https://youtube.com/shorts/5r_uBzECiLE"
   },
   "published_at": "2026-12-23T15:30:00+00:00"
 }
