@@ -37,11 +37,10 @@
   },
   "altered_content": {
     "answer": "no",
-    "reason": "Clearly animated blocky fiction: no realistic people, real places or real events (answer when uploading)."
+    "reason": "Clearly animated blocky voxel fiction; no realistic people, real places/events or realistic footage. Answered No to Studio's AI-use question at upload, 2026-12-22 16:30 UTC."
   },
   "pending_uploads": {
     "what": [
-      "full",
       "part3",
       "part2",
       "part1"
@@ -51,5 +50,9 @@
     "note": "Parts split by tools/assemble.py: part1 = scenes 1-3 (57.5 s), part2 = 4-6 (53.7 s), part3 = 7-9 (57.5 s), all under 60 s (X2). Before uploading, add the Analyst-rule line linking ep6 to the description (\"Leo's last story, stuck in a cable car over a frozen gorge: <ep6 youtu.be link>\") above 'Subscribe to follow...'; ep6's full video then needs a forward line to ep7. Thumbnail: out/ep7/thumbnail.jpg ('DON'T LET GO'). Altered content: answer No. TikTok parts already staged on the PC.",
     "upload_after": "2026-12-23T03:15:00+00:00 (rolling 24 h; try earlier, it may clear sooner)",
     "slot_rule": "Owner, 2026-12-22: full episodes go public only at 7:30 AM or 7:00 PM PT, alternating, the next free one in order (config.upload_slots). Any older slot times in these notes (5:00 AM / 2:00 PM) are replaced."
-  }
+  },
+  "youtube": {
+    "full": "https://youtu.be/0citZ3VULyY"
+  },
+  "published_at": "2026-12-23T15:30:00+00:00"
 }
