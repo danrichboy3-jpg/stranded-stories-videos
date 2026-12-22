@@ -59,6 +59,11 @@
       "max_runtime_minutes": 30,
       "max_spend_usd_per_day": 0,
       "max_new_experiments_per_day": 1
+    },
+    "tiktok_raid": {
+      "max_runtime_minutes": 60,
+      "max_spend_usd_per_day": 0,
+      "max_new_experiments_per_day": 0
     }
   },
   "holds": {},
@@ -99,5 +104,6 @@
       "color": "#99e9f2"
     }
   },
-  "windsor_tiktok_account": "_000SZhGyg2igY-A99UzflICEelPSZ0LWFQy"
+  "windsor_tiktok_account": "_000SZhGyg2igY-A99UzflICEelPSZ0LWFQy",
+  "project_tiktok_slug": "c014a67c-710f-4c96-8d3c-cb372a6c3800"
 }
