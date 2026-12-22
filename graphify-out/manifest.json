@@ -1,541 +1,625 @@
 {
   "config.json": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2284632,
-    "ast_hash": "fdf7fab4407f57e724ba3fa3c16ae927",
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.7428794,
+    "ast_hash": "e1cdf402fa618d8e128221b30edb98da",
     "semantic_hash": ""
   },
   "engine/captions.js": {
-    "mtime": 1797895412.8515937,
-    "seen": 1797921875.2284732,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.7428877,
     "ast_hash": "bdcf02d3ce7b585ab94f63505ca46e1e",
     "semantic_hash": ""
   },
   "engine/engine.js": {
-    "mtime": 1797895412.852271,
-    "seen": 1797921875.2284775,
+    "mtime": 1797964284.8699198,
+    "seen": 1797964709.7428913,
     "ast_hash": "b79d712226cd63cc891094d95f61e54c",
     "semantic_hash": ""
   },
   "engine/render.js": {
-    "mtime": 1797895412.852271,
-    "seen": 1797921875.2284799,
+    "mtime": 1797964284.8699198,
+    "seen": 1797964709.7428927,
     "ast_hash": "c860e91aa68e6fc66e67da7de17c5deb",
     "semantic_hash": ""
   },
   "episodes/ep1/cues.py": {
-    "mtime": 1797895412.852481,
-    "seen": 1797921875.2284818,
+    "mtime": 1797964284.8700528,
+    "seen": 1797964709.7428944,
     "ast_hash": "cce862accd1a13d85b38bf8aa1eab54e",
     "semantic_hash": ""
   },
   "episodes/ep1/meta.json": {
-    "mtime": 1797895412.8525639,
-    "seen": 1797921875.2284837,
+    "mtime": 1797964284.870082,
+    "seen": 1797964709.7428956,
     "ast_hash": "f4edde552826950abaedb9cb9bd03cb8",
     "semantic_hash": ""
   },
   "episodes/ep1/scenes.js": {
-    "mtime": 1797895412.8525639,
-    "seen": 1797921875.2284853,
+    "mtime": 1797964284.870082,
+    "seen": 1797964709.742897,
     "ast_hash": "857cf9338e686fb916415c9fb17bf509",
     "semantic_hash": ""
   },
   "episodes/ep1/script.json": {
-    "mtime": 1797895412.8525639,
-    "seen": 1797921875.2284873,
+    "mtime": 1797964284.870082,
+    "seen": 1797964709.742898,
     "ast_hash": "7d549854b6377388d44327b6635b72b0",
     "semantic_hash": ""
   },
   "episodes/ep1/timing.json": {
-    "mtime": 1797895412.8525639,
-    "seen": 1797921875.228489,
+    "mtime": 1797964284.870082,
+    "seen": 1797964709.7428992,
     "ast_hash": "fd6f5d32e216333683e9bacb0c717ca8",
     "semantic_hash": ""
   },
   "episodes/ep2/cues.py": {
-    "mtime": 1797895412.8525639,
-    "seen": 1797921875.2284908,
+    "mtime": 1797964284.8702664,
+    "seen": 1797964709.7429063,
     "ast_hash": "28788354f73b8a3738ce37c9ebda871c",
     "semantic_hash": ""
   },
   "episodes/ep2/meta.json": {
-    "mtime": 1797895412.852879,
-    "seen": 1797921875.2284923,
+    "mtime": 1797964284.8709824,
+    "seen": 1797964709.7429073,
     "ast_hash": "d3f98feb86a8ca96854030853a8b1742",
     "semantic_hash": ""
   },
   "episodes/ep2/scenes.js": {
-    "mtime": 1797895412.852879,
-    "seen": 1797921875.2284942,
+    "mtime": 1797964284.8709824,
+    "seen": 1797964709.7429085,
     "ast_hash": "76b7268968a8a7cf06a3a116df18b825",
     "semantic_hash": ""
   },
   "episodes/ep2/script.json": {
-    "mtime": 1797895412.852879,
-    "seen": 1797921875.2284966,
+    "mtime": 1797964284.8709824,
+    "seen": 1797964709.7429094,
     "ast_hash": "527a2d5b0e67a12d726e45c5b1833c9b",
     "semantic_hash": ""
   },
   "episodes/ep2/timing.json": {
-    "mtime": 1797895412.852879,
-    "seen": 1797921875.2284987,
+    "mtime": 1797964284.8709824,
+    "seen": 1797964709.7429104,
     "ast_hash": "24e9c3a827bdb080b5cd0235fea95878",
     "semantic_hash": ""
   },
   "episodes/ep3/cues.py": {
-    "mtime": 1797895412.852879,
-    "seen": 1797921875.2285004,
+    "mtime": 1797964284.8709824,
+    "seen": 1797964709.7429113,
     "ast_hash": "66ca7668c3dd89b6a9dff656ddaaacc3",
     "semantic_hash": ""
   },
   "episodes/ep3/meta.json": {
-    "mtime": 1797895412.8532195,
-    "seen": 1797921875.2285023,
+    "mtime": 1797964284.8712218,
+    "seen": 1797964709.7429125,
     "ast_hash": "432668eee5c8f61ab87d58dc3d7b4cb0",
     "semantic_hash": ""
   },
   "episodes/ep3/scenes.js": {
-    "mtime": 1797895412.8532195,
-    "seen": 1797921875.2285042,
+    "mtime": 1797964284.8712218,
+    "seen": 1797964709.7429135,
     "ast_hash": "3d1a199d25982253895f467088bfe8bf",
     "semantic_hash": ""
   },
   "episodes/ep3/script.json": {
-    "mtime": 1797895412.8532195,
-    "seen": 1797921875.2285058,
+    "mtime": 1797964284.8712218,
+    "seen": 1797964709.7429142,
     "ast_hash": "03b8d2860876b1240e04d36195465833",
     "semantic_hash": ""
   },
   "episodes/ep3/timing.json": {
-    "mtime": 1797895412.8532195,
-    "seen": 1797921875.2285078,
+    "mtime": 1797964284.8712218,
+    "seen": 1797964709.7429152,
     "ast_hash": "dad76533494cdd2d8e23d2e1c486c8a3",
     "semantic_hash": ""
   },
   "episodes/ep4/cues.py": {
-    "mtime": 1797895412.8532195,
-    "seen": 1797921875.2285092,
+    "mtime": 1797964284.8712218,
+    "seen": 1797964709.7429159,
     "ast_hash": "54fb5b83e743426351935e099b28aa13",
     "semantic_hash": ""
   },
   "episodes/ep4/meta.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285113,
+    "mtime": 1797964284.8715043,
+    "seen": 1797964709.7429168,
     "ast_hash": "69ad4f4ef221471dd3c4211212314c1b",
     "semantic_hash": ""
   },
   "episodes/ep4/scenes.js": {
-    "mtime": 1797895412.8536327,
-    "seen": 1797921875.2285132,
+    "mtime": 1797964284.8715043,
+    "seen": 1797964709.7429175,
     "ast_hash": "e20e0bc55ec553ea059806d606f70bfe",
     "semantic_hash": ""
   },
   "episodes/ep4/script.json": {
-    "mtime": 1797895412.8536327,
-    "seen": 1797921875.228515,
+    "mtime": 1797964284.8715043,
+    "seen": 1797964709.7429187,
     "ast_hash": "defa184d46f1d52d53c86604756e7909",
     "semantic_hash": ""
   },
   "episodes/ep4/timing.json": {
-    "mtime": 1797895412.8536327,
-    "seen": 1797921875.228517,
+    "mtime": 1797964284.8715043,
+    "seen": 1797964709.74292,
     "ast_hash": "db7abeb321b32bd17d21eba86dc8a5d0",
     "semantic_hash": ""
   },
   "episodes/ep5/meta.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.228521,
-    "ast_hash": "416049f2ec653c3afbc9bdb7f1902bea",
+    "mtime": 1797964284.8717887,
+    "seen": 1797964709.7429225,
+    "ast_hash": "0d45be1329b85d66abca7d44b3ebc242",
     "semantic_hash": ""
   },
   "episodes/ep5/script.json": {
-    "mtime": 1797895412.854007,
-    "seen": 1797921875.2285242,
+    "mtime": 1797964284.8717887,
+    "seen": 1797964709.7429247,
     "ast_hash": "28591e683c8f0a8e37531cd462dba5f7",
     "semantic_hash": ""
   },
   "episodes/ep6/meta.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285306,
-    "ast_hash": "6121f290d325ca213824552f1c89f080",
+    "mtime": 1797964284.8720803,
+    "seen": 1797964709.742928,
+    "ast_hash": "16e3d1deb005634c800dbf8386bea23d",
     "semantic_hash": ""
   },
   "episodes/ep6/script.json": {
-    "mtime": 1797895412.8544326,
-    "seen": 1797921875.2285342,
+    "mtime": 1797964284.8720803,
+    "seen": 1797964709.74293,
     "ast_hash": "96406ba1977a4a537bd0ca5e70e3c99b",
     "semantic_hash": ""
   },
   "episodes/ep7/meta.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285385,
-    "ast_hash": "0c5f53584e8db92b2b1e442d31e5ebdf",
+    "mtime": 1797964284.8723412,
+    "seen": 1797964709.742933,
+    "ast_hash": "979aa762b532c749164e13232887da1f",
     "semantic_hash": ""
   },
   "episodes/ep7/script.json": {
-    "mtime": 1797895412.8545284,
-    "seen": 1797921875.2285419,
+    "mtime": 1797964284.8723412,
+    "seen": 1797964709.742935,
     "ast_hash": "cfee8d28954a4092af68e106ea740a92",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1797895412.8547597,
-    "seen": 1797921875.228554,
+    "mtime": 1797964284.87333,
+    "seen": 1797964709.7429461,
     "ast_hash": "57813ab40b72f4a8ccf44034cb5b4a40",
     "semantic_hash": ""
   },
   "pipeline/produce.sh": {
-    "mtime": 1797895412.855276,
-    "seen": 1797921875.2285554,
+    "mtime": 1797964284.87333,
+    "seen": 1797964709.742947,
     "ast_hash": "3088b832f0347f34de11d869b3852319",
     "semantic_hash": ""
   },
   "pipeline/publish_media.sh": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285569,
+    "mtime": 1797964284.874501,
+    "seen": 1797964709.742948,
     "ast_hash": "7ffc9ee44892397c8b8dc7562f663132",
     "semantic_hash": ""
   },
   "tools/assemble.py": {
-    "mtime": 1797921845.145078,
-    "seen": 1797921875.2285597,
-    "ast_hash": "0c9784581a3502a09e2a79a5bfdeb7ca",
+    "mtime": 1797964477.266505,
+    "seen": 1797964709.742952,
+    "ast_hash": "9ec465b8810e99d5544c6c047ce8f1fa",
     "semantic_hash": ""
   },
   "tools/narrate.py": {
-    "mtime": 1797895412.8571014,
-    "seen": 1797921875.2285614,
+    "mtime": 1797964284.8752801,
+    "seen": 1797964709.7429533,
     "ast_hash": "b188261be26d7bb5a838c0ddd57fff13",
     "semantic_hash": ""
   },
   "tools/setup.sh": {
-    "mtime": 1797895412.8571014,
-    "seen": 1797921875.2285638,
+    "mtime": 1797964284.8752801,
+    "seen": 1797964709.7429543,
     "ast_hash": "7e0bdbf472d5d7bd8a8603ebcf6169e5",
     "semantic_hash": ""
   },
   "tools/sfx.py": {
-    "mtime": 1797895412.8571014,
-    "seen": 1797921875.228566,
+    "mtime": 1797964284.8752801,
+    "seen": 1797964709.7429552,
     "ast_hash": "9a0d76ceda65fae28958a0e407f2c466",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797895412.850377,
-    "seen": 1797921875.2285678,
+    "mtime": 1797964284.8680835,
+    "seen": 1797964709.7429564,
     "ast_hash": "bd9c6015effbb1375842275c0517cf01",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797895412.850377,
-    "seen": 1797921875.2285695,
+    "mtime": 1797964284.8680835,
+    "seen": 1797964709.7429576,
     "ast_hash": "dcb697c434686f62d427a76ef3f43895",
     "semantic_hash": ""
   },
   "bible/editing.md": {
-    "mtime": 1797921862.4201188,
-    "seen": 1797921875.2285714,
+    "mtime": 1797964284.8680835,
+    "seen": 1797964709.7429588,
     "ast_hash": "4a9f4019ca158f00da19b45a7219c5c9",
     "semantic_hash": ""
   },
   "bible/episodes.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.228573,
-    "ast_hash": "9c440701355017cc2b03e0de5868efe0",
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.74296,
+    "ast_hash": "d5b3cca1f162db82e1f1866142988f9c",
     "semantic_hash": ""
   },
   "bible/experiments.md": {
-    "mtime": 1797921862.4205177,
-    "seen": 1797921875.228575,
-    "ast_hash": "273244704aff281a7fcc1ed26bbbf43e",
+    "mtime": 1797964666.2265196,
+    "seen": 1797964709.7429614,
+    "ast_hash": "a5ea4bbd881f050752d81d6328367b3b",
     "semantic_hash": ""
   },
   "bible/improvement-log.md": {
-    "mtime": 1797921862.4208088,
-    "seen": 1797921875.2285767,
-    "ast_hash": "09d8f674dfc53e35fe526dd86df9015d",
+    "mtime": 1797964689.5399914,
+    "seen": 1797964709.7429624,
+    "ast_hash": "2ab21f5fc3086978ca77ff00dc876d05",
     "semantic_hash": ""
   },
   "bible/lessons.md": {
-    "mtime": 1797895412.8509898,
-    "seen": 1797921875.2285786,
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.7429636,
     "ast_hash": "639ca789e4fcbbcda79f644931f211dd",
     "semantic_hash": ""
   },
   "bible/owner-notes.md": {
-    "mtime": 1797895412.8509898,
-    "seen": 1797921875.2285802,
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.7429647,
     "ast_hash": "81e4686d9c5023861d4c466f9d081ebe",
     "semantic_hash": ""
   },
   "bible/series.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285826,
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.742966,
     "ast_hash": "83bb37be41241318b5e88ebd5e527a64",
     "semantic_hash": ""
   },
   "bible/strategy-versions.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285848,
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.7429671,
     "ast_hash": "d6bbe4678dfb7151c4501fa4797cab16",
     "semantic_hash": ""
   },
   "bots/analyst.md": {
-    "mtime": 1797895412.8509898,
-    "seen": 1797921875.2285883,
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.7429698,
     "ast_hash": "62a86eabc42ddb78eb9e85ad68f7ed7f",
     "semantic_hash": ""
   },
   "bots/charter.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285903,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.742971,
     "ast_hash": "8044f8aa4c211db7eb17035c322afb97",
     "semantic_hash": ""
   },
   "bots/editor.md": {
-    "mtime": 1797921862.4213269,
-    "seen": 1797921875.2285922,
-    "ast_hash": "f64cdf3f653690e40cce3fa0584862ca",
+    "mtime": 1797964699.9319918,
+    "seen": 1797964709.7429726,
+    "ast_hash": "fc9e01eb101c77dfe8633223d3efcc8e",
     "semantic_hash": ""
   },
   "bots/producer.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.228594,
-    "ast_hash": "b2e43cf8e6e7f8c017e39203097c36d1",
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.7429738,
+    "ast_hash": "f7fcc27904b6e5ad9ebaed3c830b40d9",
     "semantic_hash": ""
   },
   "bots/reporting.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285955,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.7429748,
     "ast_hash": "bef2e396127efac0db795c394c529c92",
     "semantic_hash": ""
   },
   "bots/story-writer.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285972,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.742976,
     "ast_hash": "83b78ec96ea7fe6952d70156f480f0c9",
     "semantic_hash": ""
   },
   "bots/supervisor.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285988,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.7429776,
     "ast_hash": "4127b6c90e9b9fa447b675de4abbc4f8",
     "semantic_hash": ""
   },
   "engine/index.html": {
-    "mtime": 1797895412.852271,
-    "seen": 1797921875.2286065,
+    "mtime": 1797964284.8699198,
+    "seen": 1797964709.7429817,
     "ast_hash": "92a26a9b9793cad604cfe3a50878898d",
     "semantic_hash": ""
   },
   "episodes/ep2/storyboard.md": {
-    "mtime": 1797895412.852879,
-    "seen": 1797921875.2286086,
+    "mtime": 1797964284.8709824,
+    "seen": 1797964709.7429852,
     "ast_hash": "dd98e8d99c72f8fdd183bb73d6500698",
     "semantic_hash": ""
   },
   "episodes/ep3/storyboard.md": {
-    "mtime": 1797895412.8532195,
-    "seen": 1797921875.2286103,
+    "mtime": 1797964284.8712218,
+    "seen": 1797964709.7429864,
     "ast_hash": "c5f7e6d7f524609add1dca767b78e12b",
     "semantic_hash": ""
   },
   "episodes/ep4/storyboard.md": {
-    "mtime": 1797895412.8536327,
-    "seen": 1797921875.228613,
+    "mtime": 1797964284.8715043,
+    "seen": 1797964709.7429883,
     "ast_hash": "82874cb0db4b8c1addb7baa2e216387e",
     "semantic_hash": ""
   },
   "episodes/ep5/storyboard.md": {
-    "mtime": 1797895412.854007,
-    "seen": 1797921875.2286146,
+    "mtime": 1797964284.8717887,
+    "seen": 1797964709.74299,
     "ast_hash": "e066200c703605fa187464e7fb1ee46a",
     "semantic_hash": ""
   },
   "episodes/ep6/storyboard.md": {
-    "mtime": 1797895412.8544326,
-    "seen": 1797921875.2286165,
+    "mtime": 1797964284.8720803,
+    "seen": 1797964709.7429917,
     "ast_hash": "5b781b9a63772fc023056ba004fea120",
     "semantic_hash": ""
   },
   "episodes/ep7/storyboard.md": {
-    "mtime": 1797895412.8545284,
-    "seen": 1797921875.2286189,
+    "mtime": 1797964284.8723412,
+    "seen": 1797964709.742993,
     "ast_hash": "0e305f9ebf0ffd49426fb123741e8035",
     "semantic_hash": ""
   },
   "reports/2026-12-20.md": {
-    "mtime": 1797895412.8566492,
-    "seen": 1797921875.2286224,
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.742997,
     "ast_hash": "f471f5d417d93db1a768deb2bed155b2",
     "semantic_hash": ""
   },
   "reports/audit-2026-12-20.md": {
-    "mtime": 1797895412.8566492,
-    "seen": 1797921875.228626,
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.7429998,
     "ast_hash": "b11e2b2e5f5fe97e1876b08332233b97",
     "semantic_hash": ""
   },
   "reports/baseline.md": {
-    "mtime": 1797895412.8566492,
-    "seen": 1797921875.2286296,
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.743003,
     "ast_hash": "b7ee28a75aa9b9405dbeb7cb0a8f79fa",
     "semantic_hash": ""
   },
   "reports/escalations.md": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2286313,
-    "ast_hash": "4383b292162e820fd04f2a2fbd68b708",
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.7430046,
+    "ast_hash": "e6836256543dc9fb9e59711fb0a411a7",
     "semantic_hash": ""
   },
   "reports/live.md": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2286334,
-    "ast_hash": "c7dde57664acbe6200970b9b06645265",
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.743006,
+    "ast_hash": "b849d69cef84f5d1bcff7e030e6c23c4",
     "semantic_hash": ""
   },
   "reports/scorecard.md": {
-    "mtime": 1797895412.8566492,
-    "seen": 1797921875.2286358,
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.7430074,
     "ast_hash": "fb50435c24ffe06b162ee40fb6c92dd5",
     "semantic_hash": ""
   },
   "reports/video-notes.md": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2286377,
-    "ast_hash": "2f83aa923c1f3d8397e25f5b4db51da5",
+    "mtime": 1797964284.8749466,
+    "seen": 1797964709.7430086,
+    "ast_hash": "ee8440a707d5cb98d78fa3997f3de464",
     "semantic_hash": ""
   },
   "episodes/ep5/cues.py": {
-    "mtime": 1797895412.8536327,
-    "seen": 1797921875.2285194,
+    "mtime": 1797964284.8715043,
+    "seen": 1797964709.742921,
     "ast_hash": "28860fc089e2222005e5ef59cc4c466d",
     "semantic_hash": ""
   },
   "episodes/ep5/scenes.js": {
-    "mtime": 1797895412.854007,
-    "seen": 1797921875.228523,
+    "mtime": 1797964284.8717887,
+    "seen": 1797964709.7429235,
     "ast_hash": "7e866e11cf594528826000234116a4f1",
     "semantic_hash": ""
   },
   "episodes/ep5/timing.json": {
-    "mtime": 1797895412.854007,
-    "seen": 1797921875.2285266,
+    "mtime": 1797964284.8717887,
+    "seen": 1797964709.7429261,
     "ast_hash": "26ed22b0eb0a0d7f09793a2eaa5e7fa4",
     "semantic_hash": ""
   },
   "episodes/ep6/cues.py": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285287,
+    "mtime": 1797964284.8717887,
+    "seen": 1797964709.742927,
     "ast_hash": "ae3ff2d36f1aae944f368bbeaba4f43a",
     "semantic_hash": ""
   },
   "episodes/ep6/scenes.js": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285323,
+    "mtime": 1797964284.8720803,
+    "seen": 1797964709.7429292,
     "ast_hash": "bf4fb4568e18eb00f31405f527470852",
     "semantic_hash": ""
   },
   "episodes/ep6/timing.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285357,
+    "mtime": 1797964284.8720803,
+    "seen": 1797964709.742931,
     "ast_hash": "153dfc74dfa59c4ccd432884c63c853f",
     "semantic_hash": ""
   },
   "episodes/ep7/cues.py": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285368,
+    "mtime": 1797964284.8720803,
+    "seen": 1797964709.742932,
     "ast_hash": "046daedd6cf44779ea490ec0270db192",
     "semantic_hash": ""
   },
   "episodes/ep7/scenes.js": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285404,
+    "mtime": 1797964284.8723412,
+    "seen": 1797964709.742934,
     "ast_hash": "35373e7b436a0286746f5fb277b6e350",
     "semantic_hash": ""
   },
   "episodes/ep7/timing.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285438,
+    "mtime": 1797964284.8723412,
+    "seen": 1797964709.7429364,
     "ast_hash": "7a2fd080929cd3f8bc53e9a80faff769",
     "semantic_hash": ""
   },
   "episodes/ep8/cues.py": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285454,
+    "mtime": 1797964284.8723412,
+    "seen": 1797964709.7429373,
     "ast_hash": "c94a02d6d3540abd3c27b72ef4ab225d",
     "semantic_hash": ""
   },
   "episodes/ep8/meta.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285469,
-    "ast_hash": "1348ace06a71c956ef1ff1e01bc04bad",
+    "mtime": 1797964284.8726902,
+    "seen": 1797964709.7429378,
+    "ast_hash": "98e4fec31dfd1289587efc18db104cdc",
     "semantic_hash": ""
   },
   "episodes/ep8/scenes.js": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285485,
-    "ast_hash": "be74f482b954270eca7049ce81734320",
+    "mtime": 1797964284.8726902,
+    "seen": 1797964709.742939,
+    "ast_hash": "e20badffadfc682bb8efcc8ac4e2f9da",
     "semantic_hash": ""
   },
   "episodes/ep8/script.json": {
-    "mtime": 1797895412.854632,
-    "seen": 1797921875.2285502,
+    "mtime": 1797964284.8726902,
+    "seen": 1797964709.7429397,
     "ast_hash": "f9b75e76ef3f346a369494f440b16fef",
     "semantic_hash": ""
   },
   "episodes/ep8/timing.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285516,
+    "mtime": 1797964284.8726902,
+    "seen": 1797964709.7429407,
     "ast_hash": "7867fe63dc15f13c55593849c84d9cd7",
     "semantic_hash": ""
   },
   "reports/tiktok/raid-2026-12-22.json": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2285578,
+    "mtime": 1797964284.8749466,
+    "seen": 1797964709.7429512,
     "ast_hash": "9dd979b15ae10f69e1763300088efe63",
     "semantic_hash": ""
   },
   "bible/tiktok-playbook.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2285862,
-    "ast_hash": "ab113f06365a952156bd690ee0917c75",
+    "mtime": 1797964284.8686697,
+    "seen": 1797964709.7429683,
+    "ast_hash": "c3b2524b1925fa0e55b178b3a93ca832",
     "semantic_hash": ""
   },
   "bots/tiktok-raid.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2286003,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.7429788,
     "ast_hash": "84e62cc1f2eed2021fbe776c390707be",
     "semantic_hash": ""
   },
   "bots/tiktok.md": {
-    "mtime": 1797921083.8799098,
-    "seen": 1797921875.2286015,
+    "mtime": 1797964284.8694959,
+    "seen": 1797964709.74298,
     "ast_hash": "515d8c373b64d3cab92669c668d92ca8",
     "semantic_hash": ""
   },
   "episodes/ep8/storyboard.md": {
-    "mtime": 1797895412.854632,
-    "seen": 1797921875.22862,
+    "mtime": 1797964284.8726902,
+    "seen": 1797964709.7429948,
     "ast_hash": "12dd9210b779f6f9dbc68019befb5c5e",
     "semantic_hash": ""
   },
   "reports/2026-12-21.md": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2286236,
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.7429986,
     "ast_hash": "6e0e5bc8495b420f9504cec8282bf967",
     "semantic_hash": ""
   },
   "reports/audit-2026-12-21.md": {
-    "mtime": 1797921083.8839097,
-    "seen": 1797921875.2286272,
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.7430015,
     "ast_hash": "f96eedf9b5c85e8ba22a38bc6f32046c",
     "semantic_hash": ""
   },
+  "episodes/ep10/cues.py": {
+    "mtime": 1797964530.0159857,
+    "seen": 1797964709.7429004,
+    "ast_hash": "8c40224b6104b0711c580053ca241328",
+    "semantic_hash": ""
+  },
+  "episodes/ep10/meta.json": {
+    "mtime": 1797964530.0159857,
+    "seen": 1797964709.7429018,
+    "ast_hash": "b6c5814cd7720452d0bb48b5de7d876d",
+    "semantic_hash": ""
+  },
+  "episodes/ep10/scenes.js": {
+    "mtime": 1797964530.0159857,
+    "seen": 1797964709.742903,
+    "ast_hash": "13755637f25b10d320eb071cefb337f9",
+    "semantic_hash": ""
+  },
+  "episodes/ep10/script.json": {
+    "mtime": 1797964530.0159857,
+    "seen": 1797964709.7429037,
+    "ast_hash": "fd76a646da9327f2bf70954a97a4fff6",
+    "semantic_hash": ""
+  },
+  "episodes/ep10/timing.json": {
+    "mtime": 1797964530.0159857,
+    "seen": 1797964709.742905,
+    "ast_hash": "979f4aa0a3024607fb946a235da0928f",
+    "semantic_hash": ""
+  },
+  "episodes/ep9/cues.py": {
+    "mtime": 1797964284.8726902,
+    "seen": 1797964709.7429416,
+    "ast_hash": "40c0ab4eb4b2836ab46d46aa453c6cff",
+    "semantic_hash": ""
+  },
+  "episodes/ep9/meta.json": {
+    "mtime": 1797964284.8730986,
+    "seen": 1797964709.7429426,
+    "ast_hash": "de3b855478bbd5e26761e3d26b0c4ce8",
+    "semantic_hash": ""
+  },
+  "episodes/ep9/scenes.js": {
+    "mtime": 1797964284.8730986,
+    "seen": 1797964709.7429435,
+    "ast_hash": "d0feaf39684e6fe5bb057a110d040748",
+    "semantic_hash": ""
+  },
+  "episodes/ep9/script.json": {
+    "mtime": 1797964284.8730986,
+    "seen": 1797964709.7429442,
+    "ast_hash": "80aa254f36168fe8d1f30029a163a563",
+    "semantic_hash": ""
+  },
+  "episodes/ep9/timing.json": {
+    "mtime": 1797964284.8730986,
+    "seen": 1797964709.742945,
+    "ast_hash": "dfd9da0183a2cc1a010cf82f4d1b0720",
+    "semantic_hash": ""
+  },
+  "reports/tiktok/raid-2026-12-22-b.json": {
+    "mtime": 1797964284.8745391,
+    "seen": 1797964709.742949,
+    "ast_hash": "aa2f798f4097eed3a242441e0acc1197",
+    "semantic_hash": ""
+  },
+  "reports/tiktok/raid-2026-12-22-c.json": {
+    "mtime": 1797964284.8749466,
+    "seen": 1797964709.7429497,
+    "ast_hash": "5fe7e89b210eacc152fd0b464ce3458c",
+    "semantic_hash": ""
+  },
+  "episodes/ep10/storyboard.md": {
+    "mtime": 1797964530.0159857,
+    "seen": 1797964709.742983,
+    "ast_hash": "4ad5eff4ea87f80ceede6da02ff083d3",
+    "semantic_hash": ""
+  },
+  "episodes/ep9/storyboard.md": {
+    "mtime": 1797964284.8730986,
+    "seen": 1797964709.7429957,
+    "ast_hash": "877b75bb02c1e779155634664d6f75ef",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1797921115.5159116,
-    "seen": 1797921875.2286398,
+    "mtime": 1797964348.3319793,
+    "seen": 1797964709.7430098,
     "ast_hash": "52db6275bdc57a8c2b96c631dc2005c7",
     "semantic_hash": ""
   }
