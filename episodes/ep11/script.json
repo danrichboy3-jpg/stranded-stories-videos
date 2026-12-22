@@ -1,0 +1,172 @@
+[
+ {
+  "id": 1,
+  "lines": [
+   "The whole mountainside was sliding toward us, and the station door was locked.",
+   "Gus hammered on it with both fists. Nobody was supposed to be inside.",
+   "Behind us, a white wall of snow was swallowing the road we'd just driven up."
+  ]
+ },
+ {
+  "id": 2,
+  "lines": [
+   "I'm Leo, and this is how I got stranded on a mountain, snowed in at a weather station.",
+   "Last week, I escaped an island that isn't on any map.",
+   "On the rescue boat, someone tucked a cream envelope into my blanket.",
+   "Inside was a photo of a snowy mountain station, and a note: Next time, come alone.",
+   "It was about the barefoot boy with my face, who turns up wherever I get stranded.",
+   "On the back of the photo, someone had written: Station Nine. Saturday."
+  ]
+ },
+ {
+  "id": 3,
+  "lines": [
+   "The note said come alone. Gus read it and said alone was a strong word.",
+   "So I went alone. With Gus.",
+   "I told my mom exactly where I was going this time. I'm learning."
+  ]
+ },
+ {
+  "id": 4,
+  "lines": [
+   "The road ended at a tin hut, where a woman in a red snowsuit leaned on a snowcat.",
+   "Her name was Nadia. She drove people up the mountain, if they paid double.",
+   {
+    "who": "woman_2",
+    "text": "Storm's coming tonight. Three days of it. We go now."
+   },
+   "Gus patted the snowcat's orange cab and named her Big Linda."
+  ]
+ },
+ {
+  "id": 5,
+  "lines": [
+   "Big Linda crawled up the switchbacks while Nadia sang, loud and badly.",
+   "Clouds rolled over the peaks. The first snowflakes hit the glass sideways.",
+   "Then I saw it. A grey building on the edge of a cliff, with one tall aerial.",
+   "Nadia stopped singing. She said Station Nine closed twenty years ago.",
+   "But smoke was rising from its chimney."
+  ]
+ },
+ {
+  "id": 6,
+  "lines": [
+   "We parked below the station and climbed out into the wind.",
+   "Then there was a crack like thunder, right above us.",
+   "High on the slope, a slab of snow broke loose and started to slide.",
+   "We ran for the door. Locked. Gus hammered and shouted.",
+   "Ten seconds before the snow hit, the door flew open from inside."
+  ]
+ },
+ {
+  "id": 7,
+  "lines": [
+   "We fell through in a heap, and the door slammed behind us.",
+   "The whole building shook. Snow hissed over the windows, and they went dark.",
+   "Standing over us was a thin man in a blue jumper, holding a fire extinguisher like a bat.",
+   {
+    "who": "man_2",
+    "text": "Sorry! I thought you were the ghost."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "lines": [
+   "His name was Felix. He said he ran the weather instruments here, alone, for a month.",
+   "Nadia scraped frost off a window. Big Linda was gone. Just smooth, white snow.",
+   "Gus took off his green hat and held it to his chest.",
+   {
+    "who": "gus",
+    "text": "She was eleven tons of love. Eleven."
+   },
+   {
+    "who": "woman_2",
+    "text": "She's insured. Mostly."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "lines": [
+   "Then the lights flickered and died. The avalanche had torn down the power line.",
+   "Felix started the old generator. The fuel gauge said three days, if we were careful.",
+   "My phone had no signal, and the radio only hissed. Ice had snapped the aerial cable.",
+   "Today's goal: fix that aerial before the storm hit, and call for help."
+  ]
+ },
+ {
+  "id": 10,
+  "lines": [
+   "The water pipes had frozen solid. Felix grabbed a bowl of snow and a spoon.",
+   "Gus took the spoon off him and put a pot of snow on the stove.",
+   "Rule number eleven: melt snow before you drink it. Eating it cold steals body heat.",
+   "Gus is a cook. Twenty minutes later we had hot water, and hot soup."
+  ]
+ },
+ {
+  "id": 11,
+  "lines": [
+   "At dusk, Felix and I climbed onto the station roof, roped together.",
+   "The wind hit like a wall. I couldn't see the cliff edge, only white.",
+   "My boot slid on the ice. The rope snapped tight, and Felix held me.",
+   "I found the broken cable, twisted it back together, and taped it with numb fingers.",
+   "Downstairs, the radio crackled into a voice."
+  ]
+ },
+ {
+  "id": 12,
+  "lines": [
+   "It was the rescue base in the valley. They'd come when the storm broke.",
+   {
+    "who": "man_1",
+    "text": "Three days. Maybe more. Who's up there with you?"
+   },
+   "I said Nadia, Gus, and Felix, who runs the station.",
+   "There was a long pause on the line.",
+   {
+    "who": "man_1",
+    "text": "Station Nine closed twenty years ago. Nobody works there."
+   },
+   "Felix went white. He said he was hired by email, and paid every week.",
+   "Then the radio cut out, and everyone turned to look at Felix."
+  ]
+ },
+ {
+  "id": 13,
+  "lines": [
+   "That night, the storm hit, and the station creaked.",
+   "Gus came out of the kitchen holding an empty biscuit tin.",
+   "There were footprints in the flour on the floor. Small. Bare.",
+   "They led straight to the storeroom.",
+   "Felix sighed. He said the ghost takes biscuits every night.",
+   {
+    "who": "gus",
+    "text": "You've been feeding a ghost?"
+   },
+   {
+    "who": "man_2",
+    "text": "He folds the wrappers. He's very polite."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "lines": [
+   "The storeroom was empty. Just shelves, and a vent too small for an adult.",
+   "On a shelf sat the station's old visitor book.",
+   "One page, twenty years old, said take me home in orange crayon.",
+   "The same words, the same crayon, as the boy's old ticket.",
+   "Under it, the crayon was fresh. Today's date, and two words: he's coming."
+  ]
+ },
+ {
+  "id": 15,
+  "lines": [
+   "I wiped the frost off the window.",
+   "Far down the white slope, in the dark, a green light was moving.",
+   "It was climbing toward the station through the storm, slow and steady.",
+   "Day 2 is next. Subscribe so you don't miss it."
+  ]
+ }
+]

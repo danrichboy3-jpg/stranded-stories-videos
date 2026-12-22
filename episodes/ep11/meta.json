@@ -1,0 +1,87 @@
+{
+  "episode": 11,
+  "status": "scripted",
+  "day": 1,
+  "title": "I Was Snowed In at a Station Closed for 20 Years (Day 1)",
+  "title_options": [
+    "I Was Stranded on a Mountain, and Someone Let Us In (Day 1)",
+    "An Avalanche Trapped Us in a Station That Closed (Day 1)",
+    "Snowed In With a Ghost That Steals Our Biscuits (Day 1)",
+    "Trapped on a Mountain in a Station Nobody Runs (Day 1)"
+  ],
+  "title_scores": {
+    "_note": "1-5 each: searchability / curiosity / specificity / honesty",
+    "I Was Snowed In at a Station Closed for 20 Years (Day 1)": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "I Was Stranded on a Mountain, and Someone Let Us In (Day 1)": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "An Avalanche Trapped Us in a Station That Closed (Day 1)": [
+      3,
+      4,
+      4,
+      5
+    ],
+    "Snowed In With a Ghost That Steals Our Biscuits (Day 1)": [
+      3,
+      4,
+      5,
+      4
+    ],
+    "Trapped on a Mountain in a Station Nobody Runs (Day 1)": [
+      4,
+      4,
+      3,
+      4
+    ]
+  },
+  "description": "The whole mountainside was sliding toward us, and the station door was locked.\n\nDay 1 of a new story: Leo follows a photo to Station Nine, a mountain weather station that closed twenty years ago. An avalanche buries the snowcat, a stranger opens the door from inside, and the radio says nobody works there.\n\nDay 1 of 3. Subscribe to follow what happens to Leo next.\n\nThis is a fictional animated story.\n\n#survival #storytime #animation #stranded #snowedin",
+  "tags": [
+    "snowed in",
+    "stranded on a mountain",
+    "avalanche survival",
+    "blizzard survival",
+    "survival story",
+    "animated story",
+    "mountain station mystery",
+    "story time"
+  ],
+  "parts": [
+    {
+      "title": "Trapped by an avalanche. The door was locked 🏔️ #shorts",
+      "hook": "The whole mountainside was sliding toward us, and the station door was locked.",
+      "scenes": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "title": "Snowed in, and the radio said nobody works here #shorts",
+      "hook": "At dusk, Felix and I climbed onto the station roof, roped together.",
+      "scenes": [
+        11,
+        12
+      ]
+    },
+    {
+      "title": "Bare footprints in the flour, then a warning #shorts",
+      "hook": "Gus came out of the kitchen holding an empty biscuit tin.",
+      "scenes": [
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "hashtags": "#shorts #survival #storytime #animation #stranded #snowedin",
+  "tiktok_caption": "Day 1 snowed in at a mountain station that closed 20 years ago. Someone opened the door from inside, and something keeps stealing the biscuits. Who is coming up the mountain? 🏔️ #survival #storytime #animation #stranded #snowedin",
+  "thumbnail_text": "DOOR WAS LOCKED"
+}
