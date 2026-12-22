@@ -12,6 +12,9 @@ Rules move between Keep, Testing and Dropped only with dated evidence (charter s
 3. **Grow.** After a post reaches 200+ views: 1-2 posts a day and experiments.
 4. **Fallback.** Still under 10 views on each of 3 restart posts: the account is likely restricted; the owner decides on a fresh account made on the phone and warmed up before its first post.
 
+## Status log
+- 2026-12-22 (Coach, first run): warm-up day 1. Windsor 14 days: 5 videos, all 0 views / 0 follows, account 0 followers; no new posts since Dec 21 evening PT (warm-up followed). No rule moved: still no distribution.
+
 ## Keep
 (none yet: no post has had any distribution)
 

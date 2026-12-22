@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-22",
+ "source": "Windsor tiktok_organic, account _000SZhGyg2igY-A99UzflICEelPSZ0LWFQy, last_14dT, pulled ~19:06 UTC",
+ "note": "Windsor served cached data (plan has no on-request refresh); cache age not given. Captions shortened; all hashtags were #survival #storytime #animation #stranded #fyp (+#arctic on the ice parts). Audience activity not pulled: 0 followers.",
+ "videos": [
+  {
+   "video_id": "7721437818844761375",
+   "video_create_datetime": "2026-12-20T17:22:32",
+   "caption_start": "I had 7 days before my island disappeared (Part 1)",
+   "video_duration": 67.691,
+   "video_views_count": 0,
+   "video_reach": 0,
+   "video_likes": 0,
+   "video_comments": 0,
+   "video_shares": 0,
+   "video_favorites": 0,
+   "video_average_time_watched": 6.31,
+   "video_full_watched_rate": 0,
+   "video_new_followers": 0,
+   "impression_source_nonzero": "Personal Profile"
+  },
+  {
+   "video_id": "7721438617700273438",
+   "video_create_datetime": "2026-12-20T18:05:00",
+   "caption_start": "Part 2 - Sinking island",
+   "video_duration": 61.526,
+   "video_views_count": 0,
+   "video_reach": 0,
+   "video_likes": 0,
+   "video_comments": 0,
+   "video_shares": 0,
+   "video_favorites": 0,
+   "video_average_time_watched": 6.09,
+   "video_full_watched_rate": 0,
+   "video_new_followers": 0,
+   "impression_source_nonzero": "Personal Profile"
+  },
+  {
+   "video_id": "7721438853072031007",
+   "video_create_datetime": "2026-12-20T19:05:00",
+   "caption_start": "Part 3 - Sinking island",
+   "video_duration": 74.542,
+   "video_views_count": 0,
+   "video_reach": 0,
+   "video_likes": 0,
+   "video_comments": 0,
+   "video_shares": 0,
+   "video_favorites": 0,
+   "video_average_time_watched": 0,
+   "video_full_watched_rate": 0,
+   "video_new_followers": 0,
+   "impression_source_nonzero": "For You (placeholder, 0 views)"
+  },
+  {
+   "video_id": "7721938517969964302",
+   "video_create_datetime": "2026-12-22T01:45:28",
+   "caption_start": "Part 1 - Breaking ice",
+   "video_duration": 64.875,
+   "video_views_count": 0,
+   "video_reach": 0,
+   "video_likes": 0,
+   "video_comments": 0,
+   "video_shares": 0,
+   "video_favorites": 0,
+   "video_average_time_watched": 0,
+   "video_full_watched_rate": 0,
+   "video_new_followers": 0,
+   "impression_source_nonzero": "For You (placeholder, 0 views)"
+  },
+  {
+   "video_id": "7721938773331791135",
+   "video_create_datetime": "2026-12-22T02:05:00",
+   "caption_start": "Part 2 - Breaking ice",
+   "video_duration": 79.873,
+   "video_views_count": 0,
+   "video_reach": 0,
+   "video_likes": 0,
+   "video_comments": 0,
+   "video_shares": 0,
+   "video_favorites": 0,
+   "video_average_time_watched": 0,
+   "video_full_watched_rate": 0,
+   "video_new_followers": 0,
+   "impression_source_nonzero": "For You (placeholder, 0 views)"
+  }
+ ],
+ "account_daily": [
+  {
+   "date": "2026-12-09",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-10",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-11",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-12",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-13",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-14",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-15",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-16",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-17",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-18",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-19",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-20",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-21",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  },
+  {
+   "date": "2026-12-22",
+   "total_followers_count": 0,
+   "profile_views": 0,
+   "video_views": 0
+  }
+ ]
+}
