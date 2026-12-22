@@ -1,6 +1,6 @@
 {
   "episode": 6,
-  "status": "producing",
+  "status": "published",
   "title": "My Cable Car Stopped 300 Feet Above a Frozen River",
   "description": "My cable car stopped dead, three hundred feet above a frozen river, and the station's camera says I'm not alone in here.\n\nLeo goes back to the mountain to find the boy with his face, and a storm leaves him stuck all night in a swinging cable car. By morning, someone has turned the power back on from a locked room.\n\nLeo's last story, snowed in at a cabin something kept circling: https://youtu.be/c5xVebXTeAU\n\nSubscribe to follow what happens to Leo next.\n\nThis is a fictional animated story.\n\n#survival #storytime #animation #stranded #cablecar",
   "tags": [
@@ -35,15 +35,6 @@
     "render_minutes": 27,
     "paid_tools": 0
   },
-  "pending_uploads": {
-    "what": [
-      "part1"
-    ],
-    "why": "Rendered 2026-12-22 04:00 UTC; YouTube Studio showed 'Daily upload limit reached' at 03:13 UTC (after ep4's Shorts and ep5's full + Part 3). ep5's Parts 2 and 1 go first, then ep6: full at the next free slot (2:00 PM PT Dec 22 is free if the limit has cleared by then, otherwise the next one), parts 30/60/90 min after it, uploaded Part 3 then 2 then 1 so each description can open with the next Part's link.",
-    "files": "media branch (published 2026-12-22 04:00 UTC together with ep5): raw.githubusercontent.com/danrichboy3-jpg/stranded-stories-videos/media/ep6/<file>. If you need to run publish_media.sh for another episode before these are up, first restore them into out/: git fetch origin media; git show origin/media:ep6/<file> > out/ep6/<file> (same for ep5), then run publish_media.sh ep5 ep6 epN.",
-    "note": "Parts split by tools/assemble.py: part1 = scenes 1-3 (55.3 s), part2 = 4-6 (55.1 s), part3 = 7-9 (55.8 s). Description already links back to ep5 (Analyst rule); ep5's full video needs a forward line to ep6 once ep6 is up. Altered content: answer No (animated blocky fiction). TikTok parts already staged on the PC (part3 re-encoded at 3 Mbit/s to fit the transfer limit; YouTube gets the original).",
-    "slot_rule": "Owner, 2026-12-22: full episodes go public only at 7:30 AM or 7:00 PM PT, alternating, the next free one in order (config.upload_slots). Any older slot times in these notes (5:00 AM / 2:00 PM) are replaced."
-  },
   "tiktok": "staged on the PC: Videos/Stranded Stories/TikTok queue/ep6 (part1-3.mp4, captions.txt)",
   "altered_content": {
     "answer": "no",
@@ -52,7 +43,8 @@
   "youtube": {
     "full": "https://youtu.be/FytyR1lV26M",
     "part3": "https://youtube.com/shorts/Ai33Lq9YtdA",
-    "part2": "https://youtube.com/shorts/qAW7_Dwk1S0"
+    "part2": "https://youtube.com/shorts/qAW7_Dwk1S0",
+    "part1": "https://youtube.com/shorts/r-4yoREsNIk"
   },
   "published_at": "2026-12-23T03:00:00+00:00",
   "thumbnail_note": "Custom thumbnail upload failed at 16:10 UTC (Studio metadata_update: videoStill success false, 'We had trouble saving' twice); full video kept YouTube's auto frame. Custom thumbnails may need the channel's one-time verification (owner step)."
