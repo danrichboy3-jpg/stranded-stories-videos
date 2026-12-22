@@ -1,0 +1,164 @@
+[
+ {
+  "id": 1,
+  "lines": [
+   "Something was knocking on the lighthouse door, and all four of us were inside.",
+   "A thin green light leaked under it, across the wet stone floor.",
+   "Three slow knocks. Then three more."
+  ]
+ },
+ {
+  "id": 2,
+  "lines": [
+   "I'm Leo, and I was stranded on an island that isn't on any map.",
+   "Yesterday, our boat sank on a sandbar, and someone lit a fire on an empty beach.",
+   "At three in the morning, a boy with my face wrote two words in the sand: don't trust.",
+   "Then Theo, the quiet pilot, vanished from his place by the fire.",
+   "This was day two. It started with Theo walking back out of the trees."
+  ]
+ },
+ {
+  "id": 3,
+  "lines": [
+   "He had an armful of firewood and a smile that didn't fit his face. Theo said,",
+   {
+    "who": "man_1",
+    "text": "Couldn't sleep. Went for wood."
+   },
+   "Ruth looked at the wood, then at him, and wrote something in her logbook.",
+   "I've heard better excuses. I once told the coast guard my raft was mostly fine.",
+   "Then Ruth tapped a page. Every night she'd been here, a light had flashed on the north point.",
+   "An old lighthouse. If it still stood, we could signal from it. That was today's goal."
+  ]
+ },
+ {
+  "id": 4,
+  "lines": [
+   "We walked the shore north in thick fog, bags on our backs.",
+   "Halfway there, Gus stopped. Wet footprints crossed the sand in front of us.",
+   "Big boots, long strides. They came straight up out of the sea.",
+   "No boat, no tracks leading in. They simply started at the waterline.",
+   "Far out in the fog, a green light swung slowly, like someone walking with a lantern."
+  ]
+ },
+ {
+  "id": 5,
+  "lines": [
+   "Gus took off his hat and held it to his chest.",
+   {
+    "who": "gus",
+    "text": "I'm naming those footprints Gary. Gary is not invited."
+   },
+   "Ruth said Gary was a stupid name. Then she walked a lot faster."
+  ]
+ },
+ {
+  "id": 6,
+  "lines": [
+   "The lighthouse stood on a point of black rock, white paint peeling, door hanging open.",
+   "Inside, iron stairs spiralled up to a dead lamp and a dusty old radio.",
+   "No power and no batteries. But we had the point, and we had wood.",
+   "So Gus built three fires in a triangle on the rocks, a few strides apart.",
+   "Rule number nine: three of anything means help. Three fires, three whistles, three flashes.",
+   "Any pilot or ship who saw it would know we weren't just camping."
+  ]
+ },
+ {
+  "id": 7,
+  "lines": [
+   "Then Gus went to his duffel bag for Gloria, his one flare.",
+   "The bag was unzipped. Gloria was gone.",
+   "Beside it, in the dust, was one wet boot print. Gary's.",
+   "Gus sat down on the step like someone had let the air out of him.",
+   {
+    "who": "gus",
+    "text": "She never even got to shine."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "lines": [
+   "Theo had hung his jacket on the rail to dry. Something cream stuck out of the pocket.",
+   "An envelope, sealed with green wax, just like mine.",
+   "Inside, in the same perfect handwriting: fly her in, wait, don't ask about the child.",
+   "Don't trust. The boy had been warning me about Theo.",
+   "I held the note up. Theo went white."
+  ]
+ },
+ {
+  "id": 9,
+  "lines": [
+   {
+    "who": "man_1",
+    "text": "An old man paid me. Cream suit, white gloves."
+   },
+   "He'd been told to fly Ruth here and wait until we came.",
+   {
+    "who": "man_1",
+    "text": "Nobody said anything about a boy. I swear."
+   },
+   "Ruth stared at him for a long time. Then she asked why he'd come back.",
+   {
+    "who": "man_1",
+    "text": "Because last night, something followed me through the trees."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "lines": [
+   "At dusk, Ruth lifted her binoculars to the cliffs across the bay, and froze.",
+   "She handed them to me without a word.",
+   "The boy was running along the cliff edge, barefoot and fast.",
+   "Behind him walked a very tall man in a long grey coat and a wide hat.",
+   "He wasn't running. He didn't need to. His lantern burned green.",
+   "The boy dropped into a crack in the rocks and was gone.",
+   "The tall man stopped. Then he turned and looked straight across the bay at us."
+  ]
+ },
+ {
+  "id": 11,
+  "lines": [
+   "Then the fog rolled in, and cold rain came with it.",
+   "Our three fires hissed and died, one by one.",
+   "We dragged the bags inside, shut the door and wedged it with driftwood.",
+   "Nobody talked about the tall man. Nobody slept, either."
+  ]
+ },
+ {
+  "id": 12,
+  "lines": [
+   "Around midnight, I heard ticking. Slow and loud, like an old pocket watch.",
+   "I asked whose watch it was. Theo held up his wrist. His was silent.",
+   "The ticking was coming from the other side of the door.",
+   "Then the knocks. Three slow knocks, and green light spilling under the door."
+  ]
+ },
+ {
+  "id": 13,
+  "lines": [
+   "Nobody breathed. Heavy footsteps circled the tower once, then faded.",
+   "Through the slit window, I watched a green glow walk back into the sea.",
+   "Gus put his hat back on, very slowly, and whispered,",
+   {
+    "who": "gus",
+    "text": "New plan. Nobody opens that door. Ever. That's the plan."
+   },
+   "For the first time since we met, Ruth agreed with him."
+  ]
+ },
+ {
+  "id": 14,
+  "lines": [
+   "Then, at the top of the stairs, the dead radio crackled.",
+   "Its dial was glowing green. It had no batteries.",
+   "A calm, polite old voice came through the static.",
+   {
+    "who": "vale",
+    "text": "Good evening, Leo. Tomorrow is Thursday."
+   },
+   "Day three is next. Subscribe so you don't miss it."
+  ]
+ }
+]
