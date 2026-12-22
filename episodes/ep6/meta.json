@@ -37,7 +37,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part3",
       "part2",
       "part1"
     ],
@@ -52,7 +51,8 @@
     "reason": "Clearly animated blocky voxel fiction; no realistic people, real places/events or realistic footage. Answered 'No, AI wasn't used' to Studio's AI-use question (none of its four realistic-content cases apply) at upload, 2026-12-22 16:10 UTC."
   },
   "youtube": {
-    "full": "https://youtu.be/FytyR1lV26M"
+    "full": "https://youtu.be/FytyR1lV26M",
+    "part3": "https://youtube.com/shorts/Ai33Lq9YtdA"
   },
   "published_at": "2026-12-23T03:00:00+00:00",
   "thumbnail_note": "Custom thumbnail upload failed at 16:10 UTC (Studio metadata_update: videoStill success false, 'We had trouble saving' twice); full video kept YouTube's auto frame. Custom thumbnails may need the channel's one-time verification (owner step)."
