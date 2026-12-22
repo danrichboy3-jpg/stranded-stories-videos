@@ -1,0 +1,256 @@
+[
+ {
+  "id": 1,
+  "duration": 13.955,
+  "captions": [
+   {
+    "text": "My cable car stopped dead, three hundred feet above a frozen river.",
+    "start": 0.4,
+    "end": 4.411
+   },
+   {
+    "text": "The lights went out, the heater died, and freezing rain hammered the roof.",
+    "start": 4.761,
+    "end": 8.494
+   },
+   {
+    "text": "Then, in the dark, the car swayed, like someone had just sat down beside me.",
+    "start": 8.844,
+    "end": 12.705
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 19.242,
+  "captions": [
+   {
+    "text": "This was the sixth time I got stranded, and I chose to go back.",
+    "start": 0.4,
+    "end": 3.941
+   },
+   {
+    "text": "Back to the mountain where a boy with my face had saved my life.",
+    "start": 4.291,
+    "end": 7.918
+   },
+   {
+    "text": "I caught the last cable car of the day, alone.",
+    "start": 8.268,
+    "end": 10.764
+   },
+   {
+    "text": "Halfway across the gorge, a storm rolled over the ridge.",
+    "start": 11.114,
+    "end": 14.378
+   },
+   {
+    "text": "The wind gusted, the motor groaned, and everything went silent.",
+    "start": 14.728,
+    "end": 17.992
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 19.635,
+  "captions": [
+   {
+    "text": "My phone showed one bar, so I called the station at the bottom.",
+    "start": 0.4,
+    "end": 3.835
+   },
+   {
+    "text": "A tired voice said a tree was down on the power line.",
+    "start": 4.185,
+    "end": 6.979
+   },
+   {
+    "text": "Stay in the car, he said. We'll reach you at first light.",
+    "start": 7.329,
+    "end": 10.081
+   },
+   {
+    "text": "First light was eleven hours away.",
+    "start": 10.431,
+    "end": 12.543
+   },
+   {
+    "text": "Then he called back, sounding confused.",
+    "start": 12.893,
+    "end": 14.941
+   },
+   {
+    "text": "Who's that with you? Our camera shows two people in your car.",
+    "start": 15.291,
+    "end": 18.385
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 16.652,
+  "captions": [
+   {
+    "text": "I spun around with my flashlight. The seat across from me was empty.",
+    "start": 0.4,
+    "end": 4.219
+   },
+   {
+    "text": "But the window beside it was fogged, and a small handprint was fading.",
+    "start": 4.569,
+    "end": 8.238
+   },
+   {
+    "text": "Before I could think, a gust slammed the car, and the glass cracked.",
+    "start": 8.588,
+    "end": 11.959
+   },
+   {
+    "text": "Icy rain started spraying through the crack onto my jacket.",
+    "start": 12.309,
+    "end": 15.402
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 17.548,
+  "captions": [
+   {
+    "text": "Rule number six: in the cold, stay dry.",
+    "start": 0.4,
+    "end": 2.96
+   },
+   {
+    "text": "Wet clothes pull heat from your body many times faster than dry ones.",
+    "start": 3.31,
+    "end": 7.001
+   },
+   {
+    "text": "I zipped on my rain shell and wedged my backpack against the crack.",
+    "start": 7.351,
+    "end": 10.956
+   },
+   {
+    "text": "I wrapped myself in my emergency blanket and kept my gloves dry inside my coat.",
+    "start": 11.306,
+    "end": 16.298
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 18.41,
+  "captions": [
+   {
+    "text": "Around midnight, the cable car jolted and slid backwards a few feet.",
+    "start": 0.4,
+    "end": 4.325
+   },
+   {
+    "text": "Something on the cable above me was scraping, slow and steady.",
+    "start": 4.675,
+    "end": 8.025
+   },
+   {
+    "text": "I pointed my flashlight up through the roof window.",
+    "start": 8.375,
+    "end": 10.935
+   },
+   {
+    "text": "Small bare footprints were pressed into the ice on the roof.",
+    "start": 11.285,
+    "end": 14.079
+   },
+   {
+    "text": "And they were walking along the cable, toward the mountain.",
+    "start": 14.429,
+    "end": 17.16
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 17.121,
+  "captions": [
+   {
+    "text": "I didn't sleep. I counted the hours and kept moving my fingers and toes.",
+    "start": 0.4,
+    "end": 4.496
+   },
+   {
+    "text": "The rain turned to snow, and the snow stopped just before dawn.",
+    "start": 4.846,
+    "end": 8.366
+   },
+   {
+    "text": "Then the motor hummed back to life, and the lights blinked on.",
+    "start": 8.716,
+    "end": 11.873
+   },
+   {
+    "text": "But the car wasn't going back down. It was climbing up the mountain.",
+    "start": 12.223,
+    "end": 15.871
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 16.14,
+  "captions": [
+   {
+    "text": "At the top station, a rescue crew was already waiting on the platform.",
+    "start": 0.4,
+    "end": 4.219
+   },
+   {
+    "text": "They said a breaker up here had been switched back on by hand.",
+    "start": 4.569,
+    "end": 7.534
+   },
+   {
+    "text": "Nobody had touched it. The station was locked all night.",
+    "start": 7.884,
+    "end": 10.913
+   },
+   {
+    "text": "In the fresh snow by the switch, there was one set of small footprints.",
+    "start": 11.263,
+    "end": 14.89
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 20.074,
+  "captions": [
+   {
+    "text": "The crew chief pulled up the camera video from my cable car.",
+    "start": 0.4,
+    "end": 3.408
+   },
+   {
+    "text": "There I was, shivering in my silver blanket.",
+    "start": 3.758,
+    "end": 6.339
+   },
+   {
+    "text": "And beside me, holding my hand all night, sat a small boy in an orange shirt.",
+    "start": 6.689,
+    "end": 10.999
+   },
+   {
+    "text": "He looked straight into the camera, and mouthed two words: find me.",
+    "start": 11.349,
+    "end": 14.591
+   },
+   {
+    "text": "Subscribe for the seventh time I got stranded, when I finally did.",
+    "start": 14.941,
+    "end": 18.824
+   }
+  ]
+ }
+]
