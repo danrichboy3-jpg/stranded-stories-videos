@@ -94,7 +94,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part2",
       "part1"
     ],
     "why": "Full episode uploaded and scheduled 2026-12-22 22:12 UTC for 7:00 PM PT Dec 23 (03:00 UTC Dec 24); daily limit had cleared. Parts follow at +30/60/90 min. YouTube Studio showed 'Daily upload limit reached' at 16:38 UTC Dec 22 on ep8's full upload, after 8 uploads that run (ep6 and ep7 complete); nothing was saved, no draft left. Last time the limit hit at 03:13 UTC and had cleared by ~15:50 UTC. Queue order: ep8, ep9, ep10. Slots: ep8 takes 7:00 PM PT Dec 23 (03:00 UTC Dec 24) if uploaded at least 20 min before it, otherwise the next free slot; re-check every meta.json published_at first. Retried 17:08 UTC Dec 22 (run 17:01): limit still on, the dialog greyed out after the file went in; closed without saving. Retried 20:52 UTC Dec 22 (run 20:01): the file went in, then 'Daily upload limit reached' greyed out the form; closed, no draft saved.",
@@ -105,7 +104,8 @@
   },
   "youtube": {
     "full": "https://youtu.be/1zcVahZC7Gw",
-    "part3": "https://youtube.com/shorts/FXeLMDEsdRA"
+    "part3": "https://youtube.com/shorts/FXeLMDEsdRA",
+    "part2": "https://youtube.com/shorts/P4dJWgjXr5o"
   },
   "published_at": "2026-12-24T03:00:00+00:00"
 }
