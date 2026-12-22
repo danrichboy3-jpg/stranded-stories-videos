@@ -37,7 +37,7 @@ const mtn = new THREE.Group(); scene.add(mtn);
 { const cols = []; for (let x = -44; x <= 15; x++) for (let z = -52; z <= 44; z++) cols.push([x, z, MH(x, z)]);
   const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat(0xffffff, { roughness: 0.95 }), cols.length); im.receiveShadow = true; im.castShadow = false;
   const o = new THREE.Object3D(), col = new THREE.Color(), r = rnd(21);
-  cols.forEach(([x, z, h], i) => { o.position.set(x, (h - 6) / 2, z); o.scale.set(1, h + 6, 1); o.updateMatrix(); im.setMatrixAt(i, o.matrix);
+  cols.forEach(([x, z, h], i) => { const th = x === 15 ? 6 : (z < -9 ? 1.0 : 1.2); o.position.set(x, h - th / 2, z); o.scale.set(1, th, 1); o.updateMatrix(); im.setMatrixAt(i, o.matrix);
     const rock = (z < -14 && r() < 0.07) || x === 15; if (rock) col.setHSL(0.6, 0.05, 0.3 + r() * 0.06); else { const v = 0.88 + r() * 0.07; col.setRGB(v * 0.95, v * 0.97, v); }
     im.setColorAt(i, col); });
   mtn.add(im);
