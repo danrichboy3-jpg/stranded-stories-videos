@@ -2,7 +2,7 @@
   "episode": 5,
   "status": "producing",
   "title": "I Was Snowed In at a Cabin Something Kept Circling",
-  "description": "Snow buried my cabin to the roof, my firewood was almost gone, and every night something small walked circles around me in the snow.\n\nLeo's snowmobile dies in a blizzard and he's trapped in a mountain cabin with one night of wood left. The boy with his face is back, and this time he writes a message on the window.\n\nSubscribe to follow what happens to Leo next.\n\nThis is a fictional animated story.\n\n#survival #storytime #animation #stranded #blizzard",
+  "description": "Snow buried my cabin to the roof, my firewood was almost gone, and every night something small walked circles around me in the snow.\n\nLeo's snowmobile dies in a blizzard and he's trapped in a mountain cabin with one night of wood left. The boy with his face is back, and this time he writes a message on the window.\n\nLeo's last story, trapped in a flooding cave with one hour of light: https://youtu.be/HxFLFWFW2F4\n\nSubscribe to follow what happens to Leo next.\n\nThis is a fictional animated story.\n\n#survival #storytime #animation #stranded #blizzard",
   "tags": [
     "survival story",
     "snowed in",
@@ -30,5 +30,21 @@
   "hashtags": "#shorts #survival #storytime #animation #stranded #blizzard",
   "tiktok_caption": "Day 3. Snowed in, one night of firewood left... and something keeps walking circles around my cabin. ❄️ #survival #storytime #animation #stranded #blizzard #fyp",
   "thumbnail_text": "1 NIGHT LEFT",
-  "claimed_at": "2026-12-22T02:06:36+00:00"
+  "claimed_at": "2026-12-22T02:06:36+00:00",
+  "cost": {
+    "render_minutes": 52,
+    "paid_tools": 0
+  },
+  "pending_uploads": {
+    "what": [
+      "full",
+      "part1",
+      "part2",
+      "part3",
+      "tiktok_staging"
+    ],
+    "why": "Rendered 2026-12-22 by the 02:05 UTC cloud run, which could not reach the PC/browser; the one Windsor upload a day was used for ep4 (owner: publish now). Schedule the full episode for the next free slot (2026-12-22 5:00 AM PT if still free) and the parts 30, 60, 90 min after it.",
+    "files": "media branch: raw.githubusercontent.com/danrichboy3-jpg/stranded-stories-videos/media/ep5/<file> (published 2026-12-22 03:10 UTC together with ep4, whose Shorts are also still pending; publish_media.sh now takes several episodes, so keep both until their uploads are done).",
+    "note": "Parts split by tools/assemble.py: part1 = scenes 1-3 (65.6 s), part2 = 4-7 (80.4 s), part3 = 8-10 (64.3 s). Description already links forward with \"Subscribe to follow what happens to Leo next.\"; previous-episode line to ep4 already added (Analyst rule); ep4's full video needs a forward line to ep5 once it is up. Altered content: answer No (animated blocky fiction)."
+  }
 }

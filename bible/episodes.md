@@ -8,7 +8,7 @@ One line per episode: number, title, setting, narrator, status. The Story Writer
 | 2 | I Was Stranded on Ice That Was Breaking Apart | Arctic sea ice, drifting floe | Leo | published |
 | 3 | I Was Stranded in a Desert With One Bottle of Water | Desert, sandstorm-stuck truck, walk to mining camp | Leo | published |
 | 4 | I Was Trapped in a Cave That Was Flooding | Flooding jungle cave, climb out through a chimney | Leo | full episode public 2026-12-22 https://youtu.be/HxFLFWFW2F4; Shorts and TikTok staging pending |
-| 5 | I Was Snowed In at a Cabin Something Kept Circling | Blizzard, snowed-in mountain ranger cabin, helicopter rescue | Leo | scripted |
+| 5 | I Was Snowed In at a Cabin Something Kept Circling | Blizzard, snowed-in mountain ranger cabin, helicopter rescue | Leo | rendered 2026-12-22; uploads pending (PC unreachable) |
 | 6 | My Cable Car Stopped 300 Feet Above a Frozen River | Stuck cable car over a mountain gorge in a storm, top-station rescue | Leo | scripted |
 | 7 | I Was Trapped Below Deck on a Sinking Ship | Sinking night ferry in fog, cabin below deck, lifeboat rescue | Leo | scripted |
 | 8 | I Was Stranded on an Island Missing From Every Map (Day 1) | Island not on any map: sandbar at rising tide, empty beach, water tank (story ep8-10, Day 1) | Leo (with Gus, Ruth, Theo) | scripted |
