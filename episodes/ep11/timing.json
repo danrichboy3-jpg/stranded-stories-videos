@@ -1,0 +1,463 @@
+[
+ {
+  "id": 1,
+  "duration": 14.787,
+  "captions": [
+   {
+    "text": "The whole mountainside was sliding toward us, and the station door was locked.",
+    "start": 0.4,
+    "end": 4.667
+   },
+   {
+    "text": "Gus hammered on it with both fists. Nobody was supposed to be inside.",
+    "start": 5.017,
+    "end": 9.049
+   },
+   {
+    "text": "Behind us, a white wall of snow was swallowing the road we'd just driven up.",
+    "start": 9.399,
+    "end": 13.537
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 27.763,
+  "captions": [
+   {
+    "text": "I'm Leo, and this is how I got stranded on a mountain, snowed in at a weather station.",
+    "start": 0.4,
+    "end": 5.221
+   },
+   {
+    "text": "Last week, I escaped an island that isn't on any map.",
+    "start": 5.571,
+    "end": 8.366
+   },
+   {
+    "text": "On the rescue boat, someone tucked a cream envelope into my blanket.",
+    "start": 8.716,
+    "end": 12.492
+   },
+   {
+    "text": "Inside was a photo of a snowy mountain station, and a note: Next time, come alone.",
+    "start": 12.842,
+    "end": 17.813
+   },
+   {
+    "text": "It was about the barefoot boy with my face, who turns up wherever I get stranded.",
+    "start": 18.163,
+    "end": 22.515
+   },
+   {
+    "text": "On the back of the photo, someone had written: Station Nine. Saturday.",
+    "start": 22.865,
+    "end": 26.513
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 11.865,
+  "captions": [
+   {
+    "text": "The note said come alone. Gus read it and said alone was a strong word.",
+    "start": 0.4,
+    "end": 4.645
+   },
+   {
+    "text": "So I went alone. With Gus.",
+    "start": 4.995,
+    "end": 6.553
+   },
+   {
+    "text": "I told my mom exactly where I was going this time. I'm learning.",
+    "start": 6.903,
+    "end": 10.615
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 17.548,
+  "captions": [
+   {
+    "text": "The road ended at a tin hut, where a woman in a red snowsuit leaned on a snowcat.",
+    "start": 0.4,
+    "end": 4.965
+   },
+   {
+    "text": "Her name was Nadia. She drove people up the mountain, if they paid double.",
+    "start": 5.315,
+    "end": 9.326
+   },
+   {
+    "text": "Storm's coming tonight. Three days of it. We go now.",
+    "start": 9.676,
+    "end": 12.471,
+    "who": "woman_2",
+    "color": "#e599f7"
+   },
+   {
+    "text": "Gus patted the snowcat's orange cab and named her Big Linda.",
+    "start": 12.821,
+    "end": 16.298
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 21.482,
+  "captions": [
+   {
+    "text": "Big Linda crawled up the switchbacks while Nadia sang, loud and badly.",
+    "start": 0.4,
+    "end": 4.411
+   },
+   {
+    "text": "Clouds rolled over the peaks. The first snowflakes hit the glass sideways.",
+    "start": 4.761,
+    "end": 8.985
+   },
+   {
+    "text": "Then I saw it. A grey building on the edge of a cliff, with one tall aerial.",
+    "start": 9.335,
+    "end": 13.473
+   },
+   {
+    "text": "Nadia stopped singing. She said Station Nine closed twenty years ago.",
+    "start": 13.823,
+    "end": 17.855
+   },
+   {
+    "text": "But smoke was rising from its chimney.",
+    "start": 18.205,
+    "end": 20.232
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 18.986,
+  "captions": [
+   {
+    "text": "We parked below the station and climbed out into the wind.",
+    "start": 0.4,
+    "end": 3.451
+   },
+   {
+    "text": "Then there was a crack like thunder, right above us.",
+    "start": 3.801,
+    "end": 6.147
+   },
+   {
+    "text": "High on the slope, a slab of snow broke loose and started to slide.",
+    "start": 6.497,
+    "end": 10.38
+   },
+   {
+    "text": "We ran for the door. Locked. Gus hammered and shouted.",
+    "start": 10.73,
+    "end": 13.589
+   },
+   {
+    "text": "Ten seconds before the snow hit, the door flew open from inside.",
+    "start": 13.939,
+    "end": 17.736
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 16.759,
+  "captions": [
+   {
+    "text": "We fell through in a heap, and the door slammed behind us.",
+    "start": 0.4,
+    "end": 3.451
+   },
+   {
+    "text": "The whole building shook. Snow hissed over the windows, and they went dark.",
+    "start": 3.801,
+    "end": 7.598
+   },
+   {
+    "text": "Standing over us was a thin man in a blue jumper, holding a fire extinguisher like a bat.",
+    "start": 7.948,
+    "end": 12.983
+   },
+   {
+    "text": "Sorry! I thought you were the ghost.",
+    "start": 13.333,
+    "end": 15.509,
+    "who": "man_2",
+    "color": "#99e9f2"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 18.943,
+  "captions": [
+   {
+    "text": "His name was Felix. He said he ran the weather instruments here, alone, for a month.",
+    "start": 0.4,
+    "end": 4.88
+   },
+   {
+    "text": "Nadia scraped frost off a window. Big Linda was gone. Just smooth, white snow.",
+    "start": 5.23,
+    "end": 10.03
+   },
+   {
+    "text": "Gus took off his green hat and held it to his chest.",
+    "start": 10.38,
+    "end": 13.303
+   },
+   {
+    "text": "She was eleven tons of love. Eleven.",
+    "start": 13.653,
+    "end": 15.765,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "She's insured. Mostly.",
+    "start": 16.115,
+    "end": 17.693,
+    "who": "woman_2",
+    "color": "#e599f7"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 20.087,
+  "captions": [
+   {
+    "text": "Then the lights flickered and died. The avalanche had torn down the power line.",
+    "start": 0.4,
+    "end": 4.347
+   },
+   {
+    "text": "Felix started the old generator. The fuel gauge said three days, if we were careful.",
+    "start": 4.697,
+    "end": 9.433
+   },
+   {
+    "text": "My phone had no signal, and the radio only hissed. Ice had snapped the aerial cable.",
+    "start": 9.783,
+    "end": 14.668
+   },
+   {
+    "text": "Today's goal: fix that aerial before the storm hit, and call for help.",
+    "start": 15.018,
+    "end": 18.837
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "duration": 19.127,
+  "captions": [
+   {
+    "text": "The water pipes had frozen solid. Felix grabbed a bowl of snow and a spoon.",
+    "start": 0.4,
+    "end": 4.859
+   },
+   {
+    "text": "Gus took the spoon off him and put a pot of snow on the stove.",
+    "start": 5.209,
+    "end": 8.579
+   },
+   {
+    "text": "Rule number eleven: melt snow before you drink it. Eating it cold steals body heat.",
+    "start": 8.929,
+    "end": 13.836
+   },
+   {
+    "text": "Gus is a cook. Twenty minutes later we had hot water, and hot soup.",
+    "start": 14.186,
+    "end": 17.877
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "duration": 21.034,
+  "captions": [
+   {
+    "text": "At dusk, Felix and I climbed onto the station roof, roped together.",
+    "start": 0.4,
+    "end": 4.091
+   },
+   {
+    "text": "The wind hit like a wall. I couldn't see the cliff edge, only white.",
+    "start": 4.441,
+    "end": 8.003
+   },
+   {
+    "text": "My boot slid on the ice. The rope snapped tight, and Felix held me.",
+    "start": 8.353,
+    "end": 12.172
+   },
+   {
+    "text": "I found the broken cable, twisted it back together, and taped it with numb fingers.",
+    "start": 12.522,
+    "end": 16.895
+   },
+   {
+    "text": "Downstairs, the radio crackled into a voice.",
+    "start": 17.245,
+    "end": 19.784
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "duration": 25.489,
+  "captions": [
+   {
+    "text": "It was the rescue base in the valley. They'd come when the storm broke.",
+    "start": 0.4,
+    "end": 4.005
+   },
+   {
+    "text": "Three days. Maybe more. Who's up there with you?",
+    "start": 4.355,
+    "end": 6.745,
+    "who": "man_1",
+    "color": "#ffc078"
+   },
+   {
+    "text": "I said Nadia, Gus, and Felix, who runs the station.",
+    "start": 7.095,
+    "end": 10.188
+   },
+   {
+    "text": "There was a long pause on the line.",
+    "start": 10.538,
+    "end": 12.309
+   },
+   {
+    "text": "Station Nine closed twenty years ago. Nobody works there.",
+    "start": 12.659,
+    "end": 16.221,
+    "who": "man_1",
+    "color": "#ffc078"
+   },
+   {
+    "text": "Felix went white. He said he was hired by email, and paid every week.",
+    "start": 16.571,
+    "end": 20.539
+   },
+   {
+    "text": "Then the radio cut out, and everyone turned to look at Felix.",
+    "start": 20.889,
+    "end": 24.239
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "duration": 21.265,
+  "captions": [
+   {
+    "text": "That night, the storm hit, and the station creaked.",
+    "start": 0.4,
+    "end": 2.896
+   },
+   {
+    "text": "Gus came out of the kitchen holding an empty biscuit tin.",
+    "start": 3.246,
+    "end": 6.318
+   },
+   {
+    "text": "There were footprints in the flour on the floor. Small. Bare.",
+    "start": 6.668,
+    "end": 9.847
+   },
+   {
+    "text": "They led straight to the storeroom.",
+    "start": 10.197,
+    "end": 11.733
+   },
+   {
+    "text": "Felix sighed. He said the ghost takes biscuits every night.",
+    "start": 12.083,
+    "end": 15.197
+   },
+   {
+    "text": "You've been feeding a ghost?",
+    "start": 15.547,
+    "end": 16.849,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "He folds the wrappers. He's very polite.",
+    "start": 17.199,
+    "end": 20.015,
+    "who": "man_2",
+    "color": "#99e9f2"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "duration": 20.629,
+  "captions": [
+   {
+    "text": "The storeroom was empty. Just shelves, and a vent too small for an adult.",
+    "start": 0.4,
+    "end": 4.389
+   },
+   {
+    "text": "On a shelf sat the station's old visitor book.",
+    "start": 4.739,
+    "end": 7.193
+   },
+   {
+    "text": "One page, twenty years old, said take me home in orange crayon.",
+    "start": 7.543,
+    "end": 11.233
+   },
+   {
+    "text": "The same words, the same crayon, as the boy's old ticket.",
+    "start": 11.583,
+    "end": 15.061
+   },
+   {
+    "text": "Under it, the crayon was fresh. Today's date, and two words: he's coming.",
+    "start": 15.411,
+    "end": 19.379
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "duration": 14.433,
+  "captions": [
+   {
+    "text": "I wiped the frost off the window.",
+    "start": 0.4,
+    "end": 2.213
+   },
+   {
+    "text": "Far down the white slope, in the dark, a green light was moving.",
+    "start": 2.563,
+    "end": 6.019
+   },
+   {
+    "text": "It was climbing toward the station through the storm, slow and steady.",
+    "start": 6.369,
+    "end": 9.932
+   },
+   {
+    "text": "Day 2 is next. Subscribe so you don't miss it.",
+    "start": 10.282,
+    "end": 13.183
+   }
+  ]
+ }
+]
