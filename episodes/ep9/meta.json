@@ -102,7 +102,8 @@
     "why": "Rendered 2026-12-22 08:10 UTC. YouTube Studio still enforces the daily upload limit: at 08:18 UTC an ep5 Part 2 upload reached 'Upload complete', then the 'Daily upload limit reached' bar greyed out the form and nothing was saved (no draft). Queue order: ep5 Parts 2 and 1, ep6, ep7, ep8, then ep9. Re-check every meta.json published_at and take the next free slot (5:00 AM / 2:00 PM PT).",
     "files": "media branch (published 2026-12-22 08:12 UTC together with ep5-ep8): raw.githubusercontent.com/danrichboy3-jpg/stranded-stories-videos/media/ep9/<file>. If you run publish_media.sh for another episode first, restore pending ones into out/ (git show origin/media:epN/<file> > out/epN/<file>) and pass all pending episodes.",
     "note": "Highlight Shorts: part1 = scenes 1,10 (41.8 s), part2 = 8,9 (40.8 s), part3 = 12,13,14 (56.7 s), all under 60 s (X2 arm, v3); end card 'FULL EPISODE ON MY PAGE'. Upload Part 3, then 2, then 1 so Parts 1-2 open with 'Part N+1: <link>' then 'Full episode: <youtu.be link>' (Analyst rule). Before uploading the full episode, add the previous-episode line above 'Day 2 of 3. Subscribe...' (\"Leo's last story, stranded on an island missing from every map: <ep8 youtu.be link>\"); ep8's full video then needs a forward line to ep9. Thumbnail out/ep9/thumbnail.jpg (\"DON'T OPEN IT\"). Altered content: answer No. TikTok clips staged on the PC.",
-    "upload_after": "2026-12-23T03:15:00+00:00 (rolling 24 h; try earlier, it may clear sooner)"
+    "upload_after": "2026-12-23T03:15:00+00:00 (rolling 24 h; try earlier, it may clear sooner)",
+    "slot_rule": "Owner, 2026-12-22: full episodes go public only at 7:30 AM or 7:00 PM PT, alternating, the next free one in order (config.upload_slots). Any older slot times in these notes (5:00 AM / 2:00 PM) are replaced."
   },
   "tiktok": "staged on the PC: Videos/Stranded Stories/TikTok queue/ep9 (part1-3.mp4, captions.txt)"
 }

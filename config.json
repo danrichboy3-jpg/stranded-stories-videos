@@ -24,10 +24,10 @@
   "claim_stale_hours": 3,
   "max_episodes_per_day": 2,
   "upload_slots": [
-    "05:00",
-    "14:00"
+    "07:30",
+    "19:00"
   ],
-  "_upload_slots_note": "Owner, 2026-12-21: up to 2 full episodes a day, going public at 5:00 AM and 2:00 PM Pacific (config.timezone). The Producer uploads as soon as an episode is done and schedules it for the next free slot; its 3 Shorts follow at slot + k x shorts_spacing_minutes.",
+  "_upload_slots_note": "Owner, 2026-12-22: full episodes go public at 7:30 AM and 7:00 PM Pacific (config.timezone), alternating, one per slot, every day: the next episode takes the next free slot (7:30 AM, then 7:00 PM, then 7:30 AM the next day...). Replaces 5:00 AM / 2:00 PM (owner, 2026-12-21). The Producer uploads as soon as an episode is done and schedules it for the next free slot; its 3 Shorts follow at slot + k x shorts_spacing_minutes.",
   "budgets": {
     "_note": "Per bot. max_spend_usd_per_day 0 = any spending needs the owner's approval. Enforced by the Supervisor.",
     "story": {
