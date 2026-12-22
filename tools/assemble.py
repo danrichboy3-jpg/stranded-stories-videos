@@ -80,7 +80,7 @@ else:
 # Top label (PART k/3 or DAY N) for the first 3.5 s. Scenes draw their own top titles at TOPY (200 of 1280,
 # i.e. about 12-16% of the height); at 96 px / 8% the label touched them (ep9-ep10 "DAY 3" over "3 MATCHES").
 # From ep11 it is smaller and higher so the two never meet; ep1-10 keep the old look if re-assembled.
-LABEL_SIZE, LABEL_Y = (96, 0.08) if EP_NUM <= 10 else (76, 0.058)
+LABEL_SIZE, LABEL_Y, LABEL_BORDER = (96, 0.08, 8) if EP_NUM <= 10 else (76, 0.058, 7)
 meta = []
 for p, g in enumerate(groups, 1):
     S0 = starts[p - 1]
@@ -93,7 +93,7 @@ for p, g in enumerate(groups, 1):
         clips[0] = f"{B}/part{p}_head.mp4"
     concat(clips + [f"{B}/end_p{p}.mp4"], f"{B}/part{p}_video.mp4")
     vf = (f"tpad=stop_mode=clone:stop_duration={pad:.2f},fps=24,scale=1080:1920:flags=lanczos"
-          + (f",drawtext=fontfile={FONT}:text='{label(p)}':fontsize={LABEL_SIZE}:fontcolor=white:borderw=7:bordercolor=black:x=(w-text_w)/2:y=h*{LABEL_Y}:enable='lt(t,3.5)'" if label(p) else ""))
+          + (f",drawtext=fontfile={FONT}:text='{label(p)}':fontsize={LABEL_SIZE}:fontcolor=white:borderw={LABEL_BORDER}:bordercolor=black:x=(w-text_w)/2:y=h*{LABEL_Y}:enable='lt(t,3.5)'" if label(p) else ""))
     # narration audio: one trimmed segment per scene (scenes may be apart in highlight Shorts)
     segs = "".join(f"[1:a]atrim=start={t0[i] + (S0 if j == 0 else 0)}:end={t0[i] + D[i]},asetpts=PTS-STARTPTS[s{j}];" for j, i in enumerate(g))
     af = (segs + "".join(f"[s{j}]" for j in range(len(g))) + f"concat=n={len(g)}:v=0:a=1,afade=t=out:st={L - 0.15:.2f}:d=0.15[m];"
