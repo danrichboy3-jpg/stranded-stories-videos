@@ -94,7 +94,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part2",
       "part1"
     ],
     "why": "Full episode uploaded and scheduled 2026-12-22 22:50 UTC for 7:00 PM PT Dec 24 (03:00 UTC Dec 25). Parts follow at 7:30/8:00/8:30 PM PT. Rendered 2026-12-22 15:47 UTC. Queue order: ep6, ep7, ep8, ep9 (all still pending), then ep10. Take the next free slot (config.upload_slots 7:30 AM / 7:00 PM PT) after checking every meta.json published_at; parts at slot + 30/60/90 min.",
@@ -104,7 +103,8 @@
   },
   "youtube": {
     "full": "https://youtu.be/9os69FWKDQY",
-    "part3": "https://youtube.com/shorts/2ql5NDZybnE"
+    "part3": "https://youtube.com/shorts/2ql5NDZybnE",
+    "part2": "https://youtube.com/shorts/uFqrWPHc0uM"
   },
   "published_at": "2026-12-25T03:00:00+00:00"
 }
