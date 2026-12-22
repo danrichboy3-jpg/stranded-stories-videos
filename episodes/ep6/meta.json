@@ -37,7 +37,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part2",
       "part1"
     ],
     "why": "Rendered 2026-12-22 04:00 UTC; YouTube Studio showed 'Daily upload limit reached' at 03:13 UTC (after ep4's Shorts and ep5's full + Part 3). ep5's Parts 2 and 1 go first, then ep6: full at the next free slot (2:00 PM PT Dec 22 is free if the limit has cleared by then, otherwise the next one), parts 30/60/90 min after it, uploaded Part 3 then 2 then 1 so each description can open with the next Part's link.",
@@ -52,7 +51,8 @@
   },
   "youtube": {
     "full": "https://youtu.be/FytyR1lV26M",
-    "part3": "https://youtube.com/shorts/Ai33Lq9YtdA"
+    "part3": "https://youtube.com/shorts/Ai33Lq9YtdA",
+    "part2": "https://youtube.com/shorts/qAW7_Dwk1S0"
   },
   "published_at": "2026-12-23T03:00:00+00:00",
   "thumbnail_note": "Custom thumbnail upload failed at 16:10 UTC (Studio metadata_update: videoStill success false, 'We had trouble saving' twice); full video kept YouTube's auto frame. Custom thumbnails may need the channel's one-time verification (owner step)."
