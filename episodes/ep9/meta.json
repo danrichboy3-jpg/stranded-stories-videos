@@ -94,7 +94,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part3",
       "part2",
       "part1"
     ],
@@ -106,7 +105,8 @@
   },
   "tiktok": "staged on the PC: Videos/Stranded Stories/TikTok queue/ep9 (part1-3.mp4, captions.txt)",
   "youtube": {
-    "full": "https://youtu.be/xrkz7y0DU6M"
+    "full": "https://youtu.be/xrkz7y0DU6M",
+    "part3": "https://youtube.com/shorts/olskSQA0Ba8"
   },
   "published_at": "2026-12-24T15:30:00+00:00"
 }
