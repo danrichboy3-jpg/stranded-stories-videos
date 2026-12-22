@@ -4,6 +4,12 @@ Kept by the Analyst at the owner's request (2026-12-21): every run looks at the 
 
 ## Current standings (newest first)
 
+### 2026-12-22 02:50 UTC (live counts; analytics refused: read quota used up)
+Best: ep1 Part 3 **422** (+400 in 12 h, first feed push about 1.5 days after upload); ep3 Part 1 **179** in 11 h; ep1 full 181. Worst: ep3 full 4 (its Shorts 259), ep2 Shorts 6/6/12. Channel 1,032 views, Shorts 77%. 16 likes, 9 comments, 4 subs.
+- Fact: 2 of 7 comments ask for the next part ("Part three please we need it", "Part four maybe"). Shorts viewers don't find the next Part or the full episode. Fix: links moved to the top of the ep2/ep3 Short descriptions; Producer rule; Studio "Related video" escalated.
+- Hypothesis A (length) weakened: the 75 s ep1 P3 is the breakout (1 data point). Hypothesis C (too early) supported: distribution came at about 36-45 h. Hypothesis D (Part 3 titles) broken: ep3 P1 leads.
+- Hypothesis G (new): ep3 P1 was pushed within 11 h, much faster than the ep1/ep2 Part 1s (0-3). Possible causes: slower pace, the search-word title, the channel's history. Can't be separated.
+
 ### 2026-12-21 08:05 UTC (live Data API counts; YouTube Analytics has only reported up to Dec 18, so no retention, average %, traffic sources or viewed-vs-swiped exist yet for any of our videos)
 
 | Video | Type | Age | Views | Since 02:50 UTC | Likes / comments / subs | Verdict |
