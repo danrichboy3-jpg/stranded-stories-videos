@@ -720,9 +720,10 @@ S[14] = (t, D) => { // the dead radio crackles at the top of the stairs; its dia
 S[99] = (t, D) => { // thumbnail: DON'T OPEN IT: the four pressed to the wall, green light under the door
   inside(true); look({ pack: false, hat: false, duffel: false }); theoJacket(true); in4(false); doorGlow(1.0, 1.0); INP.forEach(([p]) => face(p, 'scared'));
   pose(leo, { armL: -0.4, armR: -0.4 }); pose(gus, { armL: -1.2, armR: -1.3 }); holdOn('hat', -1.3);
-  if (VERT) camIn(1.3, 1.2, 1.5, -1.2, 0.9, -1.2, 46); else camIn(1.9, 1.15, 0.9, -1.0, 0.9, -0.6, 46);
+  doorG.distance = 10; doorG.intensity = 7;
+  if (VERT) camIn(1.5, 0.9, 2.2, -1.2, 1.0, -1.3, 50); else camIn(1.7, 0.85, 2.3, -2.2, 1.0, -0.9, 50);
   return () => { vignette(0.5);
-    g2.save(); g2.translate(W * (VERT ? 0.5 : 0.3), H * (VERT ? 0.14 : 0.2)); g2.rotate(-0.04); strokeText("DON'T", 0, 0, fit("DON'T", VERT ? 130 : 130, VERT ? W * 0.9 : W * 0.5), '#fff', 'center', 0.14);
+    g2.save(); g2.translate(W * (VERT ? 0.5 : 0.25), H * (VERT ? 0.14 : 0.2)); g2.rotate(-0.04); strokeText("DON'T", 0, 0, fit("DON'T", VERT ? 130 : 130, VERT ? W * 0.9 : W * 0.5), '#fff', 'center', 0.14);
     strokeText('OPEN IT', 0, VERT ? 125 : 130, fit('OPEN IT', VERT ? 140 : 150, VERT ? W * 0.9 : W * 0.55), '#ff3b3b', 'center', 0.14); g2.restore(); };
 };
 
