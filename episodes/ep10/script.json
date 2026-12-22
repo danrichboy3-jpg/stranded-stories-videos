@@ -1,0 +1,170 @@
+[
+ {
+  "id": 1,
+  "lines": [
+   "The coast guard boat was turning away, and our only flare was soaking wet.",
+   "Four of us stood on a bare hilltop, waving and shouting into the wind.",
+   "Gus held Gloria out at arm's length, and his hand was shaking."
+  ]
+ },
+ {
+  "id": 2,
+  "lines": [
+   "I'm Leo, and I was stranded on an island that isn't on any map.",
+   "Yesterday, something walked out of the sea and stole Gus's flare.",
+   "Our pilot, Theo, admitted a man in a cream suit paid him to bring us.",
+   "At midnight, a radio with no batteries said my name, and that tomorrow was Thursday.",
+   "Thursday was the day my mom would call the coast guard.",
+   "This was day three."
+  ]
+ },
+ {
+  "id": 3,
+  "lines": [
+   "Day three started with a storm trying to tear the lighthouse door off.",
+   "Upstairs, the radio was a dead, empty box again.",
+   "Outside, the rock path to the island was gone, under breaking white water.",
+   "Shipwrecked, haunted and cut off, all in one week. My mom was going to have notes.",
+   "Today's goal: reach the high hill before dark, where the coast guard could see us."
+  ]
+ },
+ {
+  "id": 4,
+  "lines": [
+   "Theo pulled a folded paper out of his jacket. A tide table. Theo said,",
+   {
+    "who": "man_1",
+    "text": "He made me learn the tides. Low water is at noon."
+   },
+   "For fifteen minutes, a spine of rock would rise from the sea.",
+   "Ruth asked why we should trust him now. Theo looked at the floor.",
+   {
+    "who": "man_1",
+    "text": "Because I want to go home too."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "lines": [
+   "Gus found forty feet of old rope under the stairs.",
+   "He's a cook, but he ties knots like a sailor. He looped it round all four of us.",
+   "At noon, the water pulled back. A black ridge of rock came up, slick with weed."
+  ]
+ },
+ {
+  "id": 6,
+  "lines": [
+   "We crossed in a line, the rope tight between us.",
+   "Halfway, a wave hit the ridge and swept Ruth off her feet.",
+   "Theo was closest. He dropped flat, grabbed her fleece and held on.",
+   "Gus dug in his boots and hauled them both back up.",
+   "We reached the far side. Behind us, the ridge disappeared under foam."
+  ]
+ },
+ {
+  "id": 7,
+  "lines": [
+   "Gus patted the rope like a good dog.",
+   {
+    "who": "gus",
+    "text": "This is Steve. Steve saved two lives today."
+   },
+   "Ruth opened her logbook, crossed something out and wrote: Theo, slightly less useless.",
+   "From Ruth, that was a medal."
+  ]
+ },
+ {
+  "id": 8,
+  "lines": [
+   "Gus had three matches left in a plastic bag, and every stick we had was wet.",
+   "By afternoon the rain stopped. We climbed past the water tank to the bald hill.",
+   "We piled up driftwood and dead brush.",
+   "Gus struck the first match. It hissed and died.",
+   "The second lit, and the wind blew it out before it touched anything."
+  ]
+ },
+ {
+  "id": 9,
+  "lines": [
+   "Ruth raised her binoculars to the far side of the island, then opened her logbook.",
+   "Every light she'd logged, four nights in a row, came from the same spot.",
+   "I looked. A white house on the far hill, with a long balcony.",
+   "Smoke rose from its chimney. Every window was lit.",
+   "For three days we'd begged someone to see us. Someone had been watching all along."
+  ]
+ },
+ {
+  "id": 10,
+  "lines": [
+   "Gus struck the last match inside his hat, out of the wind.",
+   "The brush smoked, caught, and a small orange fire crawled up through the wood.",
+   "Then, far out past the reef, an engine.",
+   "A grey coast guard boat rounded the headland, its searchlight sweeping the water.",
+   "It was Thursday. My mom had made the call.",
+   "In daylight, our fire was just a thin grey line. The boat kept going."
+  ]
+ },
+ {
+  "id": 11,
+  "lines": [
+   "I ran down to wave from the rocks, and stopped.",
+   "On a flat stone, standing upright like someone had placed it there, was Gloria.",
+   "Wet and scratched, but whole. Small bare footprints circled the stone and led into the trees.",
+   "The boy had stolen her back for us."
+  ]
+ },
+ {
+  "id": 12,
+  "lines": [
+   "Gus looked at her like she'd come back from the dead.",
+   "The boat was already turning away, its searchlight sliding off our shore.",
+   "Rule number ten: save your flare until rescuers can see or hear you.",
+   "Gus held her out at arm's length, pointed away from us, and said,",
+   {
+    "who": "gus",
+    "text": "This is the bigger emergency."
+   },
+   "He pulled the cap. Nothing. Then a hiss, and Gloria blazed bright red against the dusk.",
+   "The searchlight stopped, swung back and found us. Three blasts of the horn."
+  ]
+ },
+ {
+  "id": 13,
+  "lines": [
+   "Gus cried like a man at a wedding.",
+   {
+    "who": "gus",
+    "text": "She shone! Did everybody see? She finally shone!"
+   },
+   "Ruth said she'd seen. Then she wrote it down, so it was official.",
+   "Then I saw the boy at the edge of the trees, watching me.",
+   "I held out my hand. He stepped back, just out of reach.",
+   "Then he pointed across the island, at the white house.",
+   "And he was gone into the trees."
+  ]
+ },
+ {
+  "id": 14,
+  "lines": [
+   "An hour later, we were on the coast guard boat, wrapped in grey blankets.",
+   "Ruth told the crew about the white house. A crewman checked the chart and frowned.",
+   {
+    "who": "man_2",
+    "text": "Ma'am, there's no island here. Not on any chart."
+   },
+   "Theo handed the captain his envelope. He'd tell them everything."
+  ]
+ },
+ {
+  "id": 15,
+  "lines": [
+   "Then I felt something stiff, folded inside my blanket.",
+   "A cream envelope, sealed with green wax.",
+   "Inside: a photo of a snowy mountain station, and one line in perfect handwriting.",
+   "You came for him, Leo. Next time, come alone.",
+   "Behind us, on the far hill, the lights of the white house went out, one by one.",
+   "Subscribe for the ninth time I got stranded."
+  ]
+ }
+]
