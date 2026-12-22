@@ -2,6 +2,8 @@
 
 Live counts are YouTube Data API view counts via Windsor (`video_view_count`). Times UTC.
 
+Every check also pulls `subscriber_count` (channel, live) and writes it at the start of the Note as "subs N", so a gain or loss can be dated (owner's question, 2026-12-21). First reading: 4 subs on 2026-12-21, after the 14:50 check.
+
 | Check (UTC) | ep1 full | ep1 P1 | ep1 P2 | ep1 P3 | ep2 full | ep2 P1 | ep2 P2 | ep2 P3 | Total | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-20 16:15 | 32 | 0 | 0 | 6 | 4 | 0 | 0 | 0 | 42 | from daily report |
