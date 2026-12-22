@@ -581,9 +581,9 @@ const gloriaStone = new THREE.Group(); scene.add(gloriaStone);
 gloriaStone.scale.setScalar(0.36);
 const STONE = { x: HILL.x + 1.4, z: HILL.z - 5.6 };
 // small bare footprints circling the stone and leading into the trees (-x)
-const bareM = new THREE.MeshStandardMaterial({ color: 0x3a3226, roughness: 0.6, transparent: true, opacity: 0.8 });
+const bareM = new THREE.MeshStandardMaterial({ color: 0x1e1a14, roughness: 0.6, transparent: true, opacity: 0.9 });
 const bare = new THREE.Group(); scene.add(bare);
-{ const add = (x, z, ry) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(0.09, 0.17), bareM); p.rotation.set(-Math.PI / 2, 0, ry); p.position.set(x, gs(x, z) + 0.03, z); bare.add(p); };
+{ const add = (x, z, ry) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(0.13, 0.24), bareM); p.rotation.set(-Math.PI / 2, 0, ry); p.position.set(x, gs(x, z) + 0.03, z); bare.add(p); };
   for (let i = 0; i < 12; i++) { const a = i / 12 * 6.28, r = 0.75 + (i % 2) * 0.1; add(STONE.x + Math.cos(a) * r, STONE.z + Math.sin(a) * r, -a); }
   for (let i = 0; i < 16; i++) { const x = STONE.x - 0.9 - i * 0.42, z = STONE.z + 0.3 + i * 0.22 + (i % 2) * 0.12; add(x, z, Math.PI / 2 - 0.45); } }
 // the lit flare: red light, a white-hot core, red smoke
@@ -591,7 +591,7 @@ const flareL = new THREE.PointLight(0xff2a1a, 0, 30, 1.1); scene.add(flareL);
 const flareCore = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.16, 0.1), new THREE.MeshBasicMaterial({ color: 0xffe0d8, fog: false })); scene.add(flareCore);
 const flareHalo = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.5, 0.5), new THREE.MeshBasicMaterial({ color: 0xff3020, transparent: true, opacity: 0.4, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })); scene.add(flareHalo);
 const fsmoke = new THREE.InstancedMesh(new THREE.BoxGeometry(0.25, 0.25, 0.25), new THREE.MeshBasicMaterial({ color: 0xe07a70, transparent: true, opacity: 0.45, depthWrite: false }), 40); fsmoke.castShadow = false; scene.add(fsmoke);
-function flareOn(k, t, I = 28) { const p = glTip(); const fl = 0.85 + Math.sin(t * 37) * 0.1 + Math.sin(t * 23) * 0.06; flareL.position.copy(p); flareL.position.y += 0.3; flareL.intensity = k * I * fl;
+function flareOn(k, t, I = 12) { const p = glTip(); const fl = 0.85 + Math.sin(t * 37) * 0.1 + Math.sin(t * 23) * 0.06; flareL.position.copy(p); flareL.position.y += 0.3; flareL.intensity = k * I * fl;
   flareCore.visible = flareHalo.visible = fsmoke.visible = k > 0.02; if (k <= 0.02) return; flareCore.position.copy(p); flareCore.scale.setScalar(0.6 + k * 0.6 * fl); flareHalo.position.copy(p); flareHalo.scale.setScalar(k * (0.9 + fl * 0.5));
   const o = new THREE.Object3D(), r = rnd(17); for (let i = 0; i < 40; i++) { const ph = (t * 0.5 + r()) % 1; o.position.set(p.x + ph * 1.8 + Math.sin(ph * 6 + i) * 0.15, p.y + ph * 3.2, p.z + ph * 0.5); o.scale.setScalar(k * (0.3 + ph * 2.0)); o.updateMatrix(); fsmoke.setMatrixAt(i, o.matrix); }
   fsmoke.instanceMatrix.needsUpdate = true; }
@@ -615,8 +615,8 @@ function boatNight() { setSky('inight'); fogR(40, 260); water.visible = true; se
 const EXTRA = [pboat, beam, spotHalo, coil, gloriaStone, bare, hsmoke, spray, flareCore, flareHalo, fsmoke, crew, capt, ...ropeSeg];
 
 // ---------- ep10 overlays ----------
-function paper(k, rot, draw, o = {}) { if (k <= 0) return; const wf = o.w ?? (VERT ? 0.86 : 0.56), asp = o.a ?? 0.66;
-  g2.save(); g2.globalAlpha = k; const pw = W * wf, ph = pw * asp, x = (W - pw) / 2, y = (VERT ? H * 0.3 : H * 0.44) - ph / 2, u = pw / 100;
+function paper(k, rot, draw, o = {}) { if (k <= 0) return; const wf = o.w ? (VERT ? o.w : o.w * 0.8) : (VERT ? 0.86 : 0.42), asp = o.a ?? 0.66;
+  g2.save(); g2.globalAlpha = k; const pw = W * wf, ph = pw * asp, x = (W - pw) / 2, y = (VERT ? H * 0.3 : H * 0.5) - ph / 2, u = pw / 100;
   g2.translate(W / 2, y + ph / 2); g2.rotate(rot); g2.scale(0.92 + 0.08 * k, 0.92 + 0.08 * k); g2.translate(-W / 2, -(y + ph / 2));
   g2.fillStyle = 'rgba(0,0,0,0.35)'; g2.fillRect(x + 10, y + 12, pw, ph); g2.fillStyle = o.bg || '#efe8d4'; g2.fillRect(x, y, pw, ph);
   if (o.lined) { g2.strokeStyle = 'rgba(80,120,190,0.35)'; g2.lineWidth = 0.3 * u; for (let i = 1; i < 9; i++) { g2.beginPath(); g2.moveTo(x, y + i * ph / 9); g2.lineTo(x + pw, y + i * ph / 9); g2.stroke(); }
@@ -666,6 +666,11 @@ function hudStack(t, items) { items.forEach(([txt, t0, t1, y, size, color]) => {
 // =====================================================================
 // SCENES
 // =====================================================================
+// a camera in front of person p (along their facing), looking at a point (a prop in their hands)
+function frontCam(p, tg, d = 0.9, side = 0.3, up = 0.2, fov = 32) { const ry = p.rotation.y; cam(tg.x + Math.sin(ry) * d + Math.cos(ry) * side, tg.y + up, tg.z + Math.cos(ry) * d - Math.sin(ry) * side, tg.x, tg.y, tg.z, fov); }
+// a camera behind person p, over their shoulder, looking at a world point
+function behindCam(p, tg, back = 2.0, side = 0.7, up = 2.1, fov = 30) { const dx = tg.x - p.position.x, dz = tg.z - p.position.z, L = Math.hypot(dx, dz) || 1, fx = dx / L, fz = dz / L;
+  cam(p.position.x - fx * back - fz * side, p.position.y + up, p.position.z - fz * back + fx * side, tg.x, tg.y, tg.z, fov); }
 function top_(preset, b = preset, k = 0, rough = 0.7) { island_(preset, b, k, 30, 220, -0.3, rough); }
 const shoreT = (k) => new THREE.Vector3(lerp(-14, 10, k), 0.6, lerp(-15.5, -17, k));
 
@@ -690,8 +695,8 @@ S[2] = (t, D) => { // recap: the island in fog; the boot prints; Theo's envelope
   else if (t < cs(4)) { inside(true); radioOn(t, 1); const dw = dialW(); const k = prog(t, cs(3), cs(4)); cam(dw.x - Math.cos(RTH) * (0.9 - k * 0.3), dw.y + 0.15, dw.z - Math.sin(RTH) * (0.9 - k * 0.3), dw.x, dw.y, dw.z, 34); }
   else { inside(false); slitPl.userData.m.color.set(0xffd2a0); dayDoorL.intensity = 1.2; roomLight.intensity = 1.6; const th = thetaK(5); const lx = Math.cos(th) * (R - 0.75), lz = Math.sin(th) * (R - 0.75);
     putI(leo, lx, lz, Math.atan2(Math.cos(th), Math.sin(th))); pose(leo, { armL: -0.2, armR: -0.2 }); face(leo, t > cs(5) ? 'determined' : 'worried'); roomLight.position.set(lx * 0.6, 2.4, lz * 0.6);
-    if (t < cs(5)) camIn(lx * 0.15 - 0.6, 1.9, lz * 0.15, lx, 1.4, lz, 44); else faceCam(leo, 0.95, 32, 0.2); }
-  return () => { vignette(0.4); if (t > cs(1) && t < cs(4)) { flashback(0.6); hud('YESTERDAY', t, cs(1) + 0.05, W / 2, TOPY - 10, 62, '#ffd43b', 'center'); }
+    if (t < cs(5)) camIn(lx * 0.25 + 1.0, 1.5, lz * 0.25 + 0.6, lx, 1.35, lz, 40); else { leo.rotation.y += Math.PI; faceCam(leo, 0.95, 32, 0.2); } }
+  return () => { vignette(0.4); if (t > cs(1) && t < cs(4)) flashback(0.6); if (t > cs(1) && t < cs(2) + 0.4) { hud('YESTERDAY', t, cs(1) + 0.05, W / 2, TOPY - 10, 62, '#ffd43b', 'center'); }
     if (t > cs(2) + 0.4 && t < cs(3)) { g2.fillStyle = 'rgba(0,0,0,0.3)'; g2.fillRect(0, 0, W, H); paperCard(ease(prog(t, cs(2) + 0.4, cs(2) + 0.7)), t - cs(2), 'env'); }
     if (t > cs(4)) hud('THURSDAY', t, cs(4) + 0.6, W / 2, TOPY - 10, 76, '#ffd43b', 'center'); caption(this_caps, t); };
 };
@@ -717,10 +722,10 @@ S[4] = (t, D) => { // the tide table; Ruth arms crossed; Theo looks at the floor
   const tx = 0.3, tz = -0.9; putI(theo, tx, tz, faceTo(tx, tz, -1.2, -1.5)); const rx = -0.95, rz = -1.6; putI(ruth, rx, rz, faceTo(rx, rz, tx, tz));
   pose(theo, { armR: -1.3, armL: -1.3, headX: t > cs(3) && t < cs(4) ? 0.45 : 0.1 }); holdOn('tide', -1.3); face(theo, t > cs(4) ? 'determined' : 'worried');
   pose(ruth, { armL: -1.4, armR: -1.4, armLz: 0.75, armRz: -0.75 }); face(ruth, 'determined'); face(leo, 'neutral'); face(gus, 'neutral');
-  if (t < cs(1)) { const k = prog(t, 0, cs(1)); camIn(tx - 1.6 - k * 0.2, 1.4, tz + 1.8, (tx + rx) / 2, 1.1, (tz + rz) / 2, 44); }
+  if (t < cs(1)) camIn(1.4, 1.5, 1.8, -0.6, 0.9, -1.3, 46);
   else if (t < cs(2)) faceCam(theo, 1.0, 32, 0.2);
   else if (t < cs(3)) faceCam(theo, 1.5, 40, -0.4, 0.1);
-  else if (t < cs(4)) { if (t < cs(3) + 1.6) faceCam(ruth, 1.0, 32, 0.2); else camIn(tx - 1.4, 1.3, tz + 1.3, (tx + rx) / 2, 1.0, (tz + rz) / 2, 40); }
+  else if (t < cs(4)) { if (t < cs(3) + 1.6) faceCam(ruth, 1.0, 32, 0.2); else camIn(1.2, 1.4, 1.6, -0.4, 0.9, -1.3, 42); }
   else faceCam(theo, 0.9, 30, -0.15);
   return () => { vignette(0.35); if (t > cs(2) && t < cs(3)) { g2.fillStyle = 'rgba(0,0,0,0.3)'; g2.fillRect(0, 0, W, H); tideCard(ease(prog(t, cs(2), cs(2) + 0.3)), t - cs(2)); }
     hudStack(t, [['LOW TIDE 12:00', cs(1) + 0.6, cs(2), TOPY - 10, 62, '#ffd43b'], ['15 MIN', cs(2) + 0.4, cs(3), TOPY - 10, 70, '#ffd43b']]); caption(this_caps, t); };
@@ -760,7 +765,7 @@ S[6] = (t, D) => { // the crossing: a wave takes Ruth off her feet; Theo drops f
   shake = t > hit && t < hit + 0.5 ? 0.04 : 0;
   if (t < cs(1)) { const k = prog(t, 0, cs(1)); camN(lead - 3.5, 1.6, RZ - 7 + k, lead - 2.5, 0.8, RZ, 44); }                                   // side tracking shot of the line on the ridge
   else if (t < hit + 0.6) camN(lead - 6.5, 1.3, RZ - 4.5, lead - 3.0, 0.5, RZ, 44);                                                           // the wave hits
-  else if (t < cs(3)) { const r = ruth.position; cam(r.x + 1.3, 1.2, r.z - 2.0, r.x, 0.2, r.z - 0.3, 34); }                                     // Theo's hand on her fleece
+  else if (t < cs(3)) { const r = ruth.position; cam(r.x + 2.4, 1.5, r.z - 3.0, r.x, 0.2, r.z - 0.4, 36); }                                     // Theo's hand on her fleece
   else if (t < cs(4)) { if (t < cs(3) + 1.6) faceCam(gus, 1.3, 36, 0.4); else camN(lead + 3, 1.4, RZ - 4, lead - 3, 0.4, RZ, 46); }          // Gus digging in, the rope taut
   else { const k = prog(t, cs(4), D); camN(52 + k, 3.0, RZ - 6, 34, 0.0, RZ, 44); }                                                         // the ridge going under behind them
   return () => { vignette(0.35); caption(this_caps, t); };
@@ -773,7 +778,7 @@ S[7] = (t, D) => { // soaked on the island rocks: Gus pats Steve; Ruth's logbook
   putR(ruth, 50.6, 0.6, Math.PI * 0.75); pose(ruth, { armR: -1.3, armL: -1.05, headX: 0.35 }); holdOn('logbook', -1.3); face(ruth, 'determined');
   putR(theo, 49.6, -2.6, Math.PI * 0.2); pose(theo, { armL: -0.2, armR: -0.2 }); face(theo, t > cs(3) ? 'happy' : 'neutral');
   putR(leo, 50.2, -0.8, Math.PI / 2 + 0.4); pose(leo, { armL: -0.2, armR: -0.2 }); face(leo, 'happy');
-  if (t < cs(1)) { const c = coil.position; cam(c.x - 1.6, c.y + 0.9, c.z + 1.3, c.x + 0.3, c.y + 0.3, c.z, 40); }
+  if (t < cs(1)) frontCam(gus, coil.position.clone().add(new THREE.Vector3(0, 0.4, 0)), 1.8, 0.6, 0.9, 40);
   else if (t < cs(2)) faceCam(gus, 1.05, 32, 0.2);
   else if (t < cs(3)) faceCam(ruth, 1.2, 36, -0.3);
   else faceCam(theo, 0.95, 30, 0.2);
@@ -787,12 +792,12 @@ S[8] = (t, D) => { // three matches; the climb past the tank to the bald hill; t
     return () => { vignette(0.3); caption(this_caps, t); }; }
   hillFire(t, 0); hill4(); const gx = FP.x + 0.75, gz = FP.z - 0.25; putG(gus, gx, gz, faceTo(gx, gz, FP.x, FP.z)); pose(gus, { sit: true, lean: 0.55, armL: -1.2, armR: -1.3 }); gus.position.y -= 0.25; face(gus, 'worried');
   [leo, ruth, theo].forEach(p => { p.rotation.y = faceTo(p.position.x, p.position.z, FP.x, FP.z); face(p, 'worried'); });
-  if (t < cs(1)) { pose(gus, { armR: -1.4, armL: -0.3, headX: 0.35 }); holdOn('bag', -1.4); const hp = held.bag.getWorldPosition(new THREE.Vector3()); if (t < 2.2) cam(hp.x - 0.55, hp.y + 0.45, hp.z + 0.4, hp.x, hp.y, hp.z, 30); else faceCam(gus, 1.1, 34, -0.25); }
+  if (t < cs(1)) { pose(gus, { armR: -1.4, armL: -0.3, headX: 0.35 }); holdOn('bag', -1.4); const hp = held.bag.getWorldPosition(new THREE.Vector3()); if (t < 2.2) frontCam(gus, hp, 0.8, 0.25, 0.25, 30); else faceCam(gus, 1.1, 34, -0.25); }
   else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); [leo, theo].forEach((p, i) => { pose(p, { lean: 0.5 + Math.sin(t * 5 + i) * 0.1, armL: -1.2, armR: -1.2 }); }); camI(FP.x + 2.8 - k * 0.4, 1.7, FP.z + 2.4, FP.x, 0.4, FP.z, 42); }
   else { const m1 = t < cs(4); const t0 = m1 ? cs(3) + 0.4 : cs(4) + 0.5; const life = m1 ? 1.1 : 1.6; const fk = t < t0 ? 0 : (t < t0 + life ? (m1 ? 0.6 - (t - t0) * 0.5 : 1.0) : 0);
     holdOn('match', -1.15); pose(gus, { sit: true, lean: 0.55, armL: -1.2, armR: -1.15 }); matchOn(fk, t);
-    const mp = held.match.getWorldPosition(new THREE.Vector3()); if (m1) { if (t < t0 + 1.6) cam(mp.x + 0.45, mp.y + 0.15, mp.z + 0.35, mp.x, mp.y, mp.z, 30); else faceCam(gus, 1.0, 32, 0.25); }
-    else { if (t < t0 + 1.4) cam(mp.x - 0.4, mp.y + 0.12, mp.z + 0.4, mp.x, mp.y, mp.z, 30); else { const k = prog(t, t0 + 1.4, D); camI(FP.x - 2.6, 1.4 + k * 0.4, FP.z + 1.8, FP.x, 0.6, FP.z, 42); } } }
+    const mp = held.match.getWorldPosition(new THREE.Vector3()); if (m1) { if (t < t0 + 1.6) frontCam(gus, mp, 0.7, 0.25, -0.1, 34); else faceCam(gus, 1.0, 32, 0.25); }
+    else { if (t < t0 + 1.4) frontCam(gus, mp, 0.7, -0.25, -0.1, 34); else { const k = prog(t, t0 + 1.4, D); camI(FP.x - 2.6, 1.4 + k * 0.4, FP.z + 1.8, FP.x, 0.6, FP.z, 42); } } }
   smokes(t, false, 0);
   return () => { vignette(0.3); const m1d = cs(3) + 0.4 + 1.1, m2d = cs(4) + 0.5 + 1.6;
     hudStack(t, [['3 MATCHES', 0.3, m1d, TOPY - 10, 66, '#ffd43b'], ['2', m1d, m2d, TOPY - 10, 96, '#ffd43b'], ['1', m2d, D + 1, TOPY - 10, 96, '#ff6b6b']]); if (t < cs(1) || t > cs(2)) caption(this_caps, t); else caption(this_caps, t); };
@@ -801,16 +806,17 @@ S[8] = (t, D) => { // three matches; the climb past the tank to the bald hill; t
 const eyeW = () => { const p = hw('leo'); return new THREE.Vector3(p.x + 0.1, p.y + 1.9, p.z + 0.3); };
 const HOUSEW = () => new THREE.Vector3(FH.x - 0.4, HY + 2.0, FH.z);
 S[9] = (t, D) => { // binoculars to the far hill; the logbook (every light from the same spot); the white house, smoke, every window lit; Leo lowers the binoculars
-  top_('late', 'idusk', prog(t, 0, D) * 0.25); look({ pack: true, hat: true, duffel: false, wet: true, bin: t > 0.6 && t < cs(1) }); theoJacket(true); hillFire(t, 0); hill4(-Math.PI / 2 + 0.25);
+  top_('late', 'idusk', prog(t, 0, D) * 0.25); look({ pack: true, hat: true, duffel: false, wet: true, bin: t > 0.6 && t < cs(1) }); theoJacket(true); hillFire(t, 0); hill4();
+  [[leo, 1.3, -1.9], [ruth, 1.3, 0.6], [theo, -0.1, -2.7], [gus, -0.2, 0.2]].forEach(([p, dx, dz]) => putG(p, FP.x + dx, FP.z + dz, Math.PI / 2 + 0.12));
   houseLights(7); smokes(t, true, 0); gus.rotation.y = faceTo(gus.position.x, gus.position.z, FP.x, FP.z); pose(gus, { armL: -0.2, armR: -0.2 });
   const binUp = t > 0.6 && t < cs(1); pose(ruth, binUp ? { armL: -2.1, armR: -2.1, armLz: 0.3, armRz: -0.3 } : { armR: -1.3, armL: -1.05, headX: 0.3 }); if (!binUp) holdOn('logbook', -1.3); face(ruth, 'determined');
   const lb = t > cs(2) - 0.2 && t < cs(4) + 0.6; pose(leo, lb ? { armL: -2.1, armR: -2.1, armLz: 0.3, armRz: -0.3 } : { armL: -0.2, armR: -0.2 }); face(leo, t > cs(4) ? 'scared' : 'worried');
   [theo].forEach(p => face(p, 'worried'));
-  const e = eyeW(), hwp = HOUSEW();
-  if (t < cs(1)) { if (t < 0.9) faceCam(ruth, 1.5, 38, 0.4); else faceCam(ruth, 1.4, 36, -0.7, 0.1); }
-  else if (t < cs(2)) faceCam(ruth, 1.6, 40, 0.5, 0.2);
-  else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); cam(e.x, e.y, e.z, hwp.x, hwp.y - 0.4, hwp.z, lerp(10, 8, k)); }                                    // binocular view: a white house, a long balcony
-  else if (t < cs(4)) { const k = prog(t, cs(3), cs(4)); cam(e.x, e.y, e.z, hwp.x, hwp.y + 0.8, hwp.z, lerp(7, 5.5, k)); }                                // the smoke, every window lit
+  const e = new THREE.Vector3(FP.x + 2.0, TOPG + 1.9, FP.z - 1.9), hwp = HOUSEW(); if (t > cs(2) && t < cs(4)) leo.visible = false;
+  if (t < cs(1)) { if (t < 0.9) faceCam(ruth, 1.5, 38, 0.3); else faceCam(ruth, 1.6, 38, 0.1, 0.1); }
+  else if (t < cs(2)) faceCam(ruth, 1.6, 40, 0.2, 0.2);
+  else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); cam(e.x, e.y, e.z, hwp.x, hwp.y - 0.2, hwp.z, lerp(24, 19, k)); }                                    // binocular view: a white house, a long balcony
+  else if (t < cs(4)) { const k = prog(t, cs(3), cs(4)); cam(e.x, e.y, e.z, hwp.x, hwp.y + 0.9, hwp.z, lerp(17, 14, k)); }                                // the smoke, every window lit
   else { if (t < cs(4) + 1.2) faceCam(leo, 1.4, 36, 0.4); else faceCam(leo, 0.95, 30, -0.2); }
   return () => { vignette(0.35); if (t > cs(1) && t < cs(2)) logCard(ease(prog(t, cs(1), cs(1) + 0.3)), t - cs(1), 'far'); if (t > cs(2) && t < cs(4)) binoMask(); caption(this_caps, t); };
 };
@@ -819,16 +825,16 @@ S[10] = (t, D) => { // the last match inside the hat; the fire catches; an engin
   top_('late', 'idusk', 0.45 + prog(t, 0, D) * 0.35); look({ pack: true, hat: t > cs(1) + 1, duffel: false, wet: true }); theoJacket(true); hill4();
   const fk = ease(prog(t, cs(0) + 0.5 + 1.2, cs(2))) * 0.75; hillFire(t, t < cs(1) ? 0 : fk); smokes(t, false, t > cs(1) ? 0.3 + fk * 0.3 : 0);
   const gx = FP.x + 0.75, gz = FP.z - 0.25;
-  if (t < cs(2)) { putG(gus, gx, gz, faceTo(gx, gz, FP.x, FP.z)); pose(gus, { sit: true, lean: 0.55, armL: -1.25, armR: -1.15 }); gus.position.y -= 0.25; face(gus, 'determined'); }
+  if (t < cs(2)) { putG(gus, gx, gz, faceTo(gx, gz, FP.x, FP.z)); pose(gus, t < cs(1) ? { sit: true, lean: 0.55, armL: -1.25, armR: -1.15 } : { sit: true, lean: 0.1, armL: -0.6, armR: -0.6 }); gus.position.y -= 0.25; face(gus, 'determined'); }
   if (t < cs(1)) { holdOn('match', -1.15); holdOn('hat', -1.25); matchOn(ease(prog(t, 0.6, 0.9)), t); }
   [leo, ruth, theo].forEach(p => { p.rotation.y = faceTo(p.position.x, p.position.z, FP.x, FP.z); face(p, 'worried'); });
   const bk = prog(t, cs(2) + 0.5, D + 2); boatAt(lerp(-46, -8, bk), lerp(-30, -38, bk), lerp(-0.1, 0.2, bk)); const sk = prog(t, cs(3), D); searchlight(new THREE.Vector3(lerp(-30, -6, sk) + Math.sin(t * 0.9) * 4, 0.3, lerp(-22, -17, sk)), t > cs(3) ? 1 : 0);
   if (t > cs(2)) { [leo, ruth, theo, gus].forEach(p => { p.rotation.y = Math.PI - 0.3; }); if (t > cs(4)) { face(leo, 'happy'); face(ruth, 'happy'); } }
   if (t > cs(3)) [leo, ruth, theo].forEach((p, i) => pose(p, { armL: -2.6 + Math.sin(t * 7 + i) * 0.5, armR: -2.6 + Math.sin(t * 7 + i + 1.6) * 0.5 }));
   const mp = held.match.getWorldPosition(new THREE.Vector3());
-  if (t < cs(1)) cam(mp.x - 0.45, mp.y + 0.25, mp.z + 0.4, mp.x, mp.y, mp.z, 30);                                                                   // the match inside the hat
-  else if (t < cs(2)) { const k = prog(t, cs(1), cs(2)); camI(FP.x + 1.2, 0.6 + k * 0.4, FP.z + 1.4, FP.x, 0.5, FP.z, 38); }                            // small flames climbing
-  else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); const g = hw('ruth'); cam(g.x + 0.3, g.y + 1.8, g.z + 1.0, lerp(-40, -30, k), 1.0, -32, 30); }   // whip to the sea
+  if (t < cs(1)) frontCam(gus, mp, 0.7, 0.25, -0.1, 34);                                                                   // the match inside the hat
+  else if (t < cs(2)) { const k = prog(t, cs(1), cs(2)); camI(FP.x - 2.4, 1.3 + k * 0.2, FP.z + 1.8, FP.x, 0.4, FP.z, 40); }                            // small flames climbing
+  else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); cam(HILL.x - 0.4, TOPG + 2.7, HILL.z + 0.4, lerp(-40, -30, k), 1.0, -32, 30); }   // whip to the sea
   else if (t < cs(4)) { const p = pboat.position; cam(HILL.x - 1, TOPG + 1.8, HILL.z - 2.6, p.x + 2, 1.0, p.z, 22); }                                   // the grey boat rounding the headland
   else if (t < cs(5)) faceCam(leo, 1.0, 32, 0.2);
   else { const p = pboat.position; cam(p.x - 6, 3.0, p.z - 5, HILL.x, TOPG + 1.5, HILL.z, 26); }                                                     // from the boat's side: the thin smoke on the hill
@@ -844,7 +850,7 @@ S[11] = (t, D) => { // Leo runs down to the rocks and stops; Gloria upright on a
   const s = gloriaStone.position;
   if (t < cs(1)) { if (t < cs(1) * 0.55) camI(lx + 2.0, 1.4, lz - 2.8, lx, 0.9, lz, 44); else faceCam(leo, 1.2, 34, 0.3); }
   else if (t < cs(2)) { const kk = ease(prog(t, cs(1), cs(2))); cam(s.x + lerp(1.4, 0.6, kk), s.y + 0.55, s.z - lerp(1.6, 0.8, kk), s.x, s.y + 0.35, s.z, 34); }             // slow push in on the flare
-  else if (t < cs(3)) { camera.up.set(0, 0, -1); const kk = prog(t, cs(2), cs(3)); cam(s.x - 1.2 - kk * 1.5, s.y + 4.5, s.z + 0.6 + kk * 0.5, s.x - 1.2 - kk * 1.5, s.y, s.z + 0.6 + kk * 0.5, 44); }   // top-down: the footprints
+  else if (t < cs(3)) { camera.up.set(0, 0, -1); const kk = prog(t, cs(2), cs(3)); cam(s.x - 0.8 - kk * 1.8, s.y + 3.0, s.z + 0.5 + kk * 0.6, s.x - 0.8 - kk * 1.8, s.y, s.z + 0.5 + kk * 0.6, 44); }   // top-down: the footprints
   else { if (t < cs(3) + 1.2) faceCam(leo, 1.0, 32, 0.25); else camI(lx + 1.6, 1.6, lz + 1.0, B13.x, 1.5, B13.z, 40); }
   return () => { vignette(0.4); caption(this_caps, t); };
 };
@@ -857,7 +863,7 @@ S[12] = (t, D) => { // the bigger emergency: Gus's face; the boat turning away; 
   [leo, ruth, theo].forEach(p => face(p, t > lit ? 'happy' : 'worried'));
   const turn = t < cs(6) ? prog(t, 0, cs(6)) : 1; const back = ease(prog(t, cs(6), cs(6) + 1.6));
   boatAt(lerp(-6, 10, turn), lerp(-38, -44, turn), 0.3 + turn * 0.5 - back * 0.6);
-  const st = shoreT(clamp(0.4 + turn * 0.8)); const tg = st.clone().lerp(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), back); searchlight(tg, 1, t > cs(6) ? 90 : 60);
+  const st = shoreT(clamp(0.4 + turn * 0.8)); const tg = st.clone().lerp(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), back); searchlight(tg, 1, t > cs(6) + 2 ? 70 : 45);
   if (t < cs(1)) faceCam(gus, 1.05, 32, 0.2);
   else if (t < cs(2)) { const p = pboat.position; cam(HILL.x + 0.4, TOPG + 1.9, HILL.z - 2.4, p.x, 1.0, p.z + 4, 26); }                                     // the light sliding off the shore
   else if (t < cs(3)) { const k = prog(t, cs(2), cs(3)); faceCam(gus, 1.6 + k * 0.3, 40, -0.5, 0.15); }
@@ -872,19 +878,19 @@ S[12] = (t, D) => { // the bigger emergency: Gus's face; the boat turning away; 
 S[13] = (t, D) => { // Gus cries like a man at a wedding; Ruth writes it down; the boy at the edge of the trees; Leo's hand; the boy points at the white house and is gone
   top_('dusk', 'night', prog(t, 0, D) * 0.35, 0.6); look({ pack: true, hat: true, duffel: false, wet: true }); theoJacket(true); hill4(); hillFire(t, 0.6); smokes(t, false, 0.5); houseLights(7);
   glCap.visible = false; pose(gus, { armR: -2.9, armL: -0.4 + Math.sin(t * 6) * 0.2, headX: -0.15 }); holdOn('gloria', -2.9); face(gus, 'happy'); flareOn(1, t);
-  boatAt(2, -36, -0.2); searchlight(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), 1, 90);
+  boatAt(2, -36, -0.2); searchlight(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), 1, 30);
   pose(ruth, { armR: -1.3, armL: -1.05, headX: 0.35 }); holdOn('logbook', -1.3); face(ruth, 'happy'); face(theo, 'happy');
   const tr = t > cs(3); const bx = B13.x + (t > cs(4) + 0.5 ? -0.5 : 0) * ease(prog(t, cs(4) + 0.5, cs(4) + 1.0)); const gone = t > cs(6) + 0.6;
-  if (tr && !gone) { putG(boy, bx, B13.z, faceTo(bx, B13.z, HILL.x - 1.7, HILL.z - 2.3)); const pt = t > cs(5); pose(boy, pt ? { armR: -1.6, armRz: 0, headY: 0 } : { armL: -0.1, armR: -0.1 }); if (pt) boy.rotation.y = faceTo(bx, B13.z, FH.x, FH.z) - 0.2; face(boy, 'neutral'); boyGlow.intensity = 0.4; }
+  if (tr && !gone) { putG(boy, bx, B13.z, faceTo(bx, B13.z, HILL.x - 1.7, HILL.z - 2.3)); const pt = t > cs(5); pose(boy, pt ? { armR: -1.6, armRz: 0, headY: 0 } : { armL: -0.1, armR: -0.1 }); if (pt) boy.rotation.y = faceTo(bx, B13.z, FH.x, FH.z) - 0.2; face(boy, 'neutral'); boyGlow.intensity = 1.0; }
   if (tr) { const lx = HILL.x - 2.6, lz = HILL.z - 1.4; putG(leo, lx, lz, faceTo(lx, lz, B13.x, B13.z)); pose(leo, t > cs(4) ? { armR: -1.5, armL: -0.2 } : { armL: -0.2, armR: -0.2 }); face(leo, 'worried'); }
   else face(leo, 'happy');
   if (t < cs(1)) { if (t < cs(1) * 0.5) camI(HILL.x + 0.8, 1.7, HILL.z - 4.9, HILL.x + 1.2, 1.7, HILL.z - 2.1, 40); else faceCam(gus, 1.2, 34, -0.25); }
   else if (t < cs(2)) faceCam(gus, 1.0, 32, 0.25, 0.1);
   else if (t < cs(3)) faceCam(ruth, 1.3, 36, -0.3);
-  else if (t < cs(4)) { const l = leo.position; cam(l.x + 0.7, l.y + 1.9, l.z - 1.0, B13.x, gy(B13.x, B13.z) + 0.6, B13.z, 26); }                          // the boy small and alone at the treeline
-  else if (t < cs(5)) { const l = leo.position; cam(l.x + 0.55, l.y + 1.35, l.z - 0.45, bx, gy(bx, B13.z) + 0.55, B13.z, 30); }                           // Leo's hand in the foreground, the boy one step back
-  else if (t < cs(6)) { if (t < cs(5) + 1.5) cam(bx + 1.4, gy(bx, B13.z) + 0.8, B13.z - 1.8, bx, gy(bx, B13.z) + 0.6, B13.z, 30); else camI(HILL.x - 3.0, 2.2, HILL.z - 0.4, FH.x, HY - gy(FH.x, FH.z) + 2.0, FH.z, 16); }   // the boy's arm; the white house
-  else { const l = leo.position; cam(l.x + 0.7, l.y + 1.8, l.z - 0.9, B13.x, gy(B13.x, B13.z) + 0.6, B13.z, 28); }                                         // the empty trees
+  else if (t < cs(4)) behindCam(leo, new THREE.Vector3(B13.x, gy(B13.x, B13.z) + 0.6, B13.z), 3.0, 1.5, 2.6, 26);                          // the boy small and alone at the treeline
+  else if (t < cs(5)) behindCam(leo, new THREE.Vector3(bx, gy(bx, B13.z) + 0.55, B13.z), 1.6, 1.3, 1.7, 30);                           // Leo's hand in the foreground, the boy one step back
+  else if (t < cs(6)) { if (t < cs(5) + 1.5) camI(bx + 2.0, 1.8, B13.z + 0.3, bx, 0.7, B13.z, 30); else camI(HILL.x - 3.0, 2.2, HILL.z - 0.4, FH.x, HY - gy(FH.x, FH.z) + 2.0, FH.z, 16); }   // the boy's arm; the white house
+  else behindCam(leo, new THREE.Vector3(B13.x, gy(B13.x, B13.z) + 0.6, B13.z), 3.0, 1.5, 2.6, 28);                                         // the empty trees
   return () => { vignette(0.4); if (t > cs(2) + 0.6 && t < cs(3)) logCard(ease(prog(t, cs(2) + 0.6, cs(2) + 0.9)), t - cs(2) - 0.6, 'shone'); caption(this_caps, t); };
 };
 
@@ -909,7 +915,7 @@ S[15] = (t, D) => { // come alone: the envelope in the blanket; the green wax; t
   if (t > cs(4)) leo.rotation.y = pboat.rotation.y + Math.PI / 2 + 0.3;
   if (t < cs(1)) { const e = held.envelope.getWorldPosition(new THREE.Vector3()); if (t < cs(1) * 0.5) faceCam(leo, 1.2, 34, 0.3); else cam(e.x + 0.35, e.y + 0.5, e.z + 0.45, e.x, e.y, e.z, 32); }
   else if (t < cs(4)) { if (t < cs(2)) faceCam(leo, 1.3, 38, 0.3); else faceCam(leo, 1.45, 40, -0.35); }
-  else if (t < cs(5)) { const s = bw_(-5.4, 2.4, 0.0); const hwp = HOUSEW(); const k = prog(t, cs(4), cs(5)); cam(s.x, s.y, s.z, hwp.x, hwp.y + 0.5, hwp.z, lerp(9, 7, k)); }      // from the stern: the far hill, windows going dark
+  else if (t < cs(5)) { const s = bw_(-5.4, 2.4, 0.0); const hwp = HOUSEW(); const k = prog(t, cs(4), cs(5)); cam(s.x, s.y, s.z, hwp.x, hwp.y + 0.5, hwp.z, lerp(15, 12, k)); }      // from the stern: the far hill, windows going dark
   else { const k = prog(t, cs(5), D); camB(-9 - k * 2, 3.0 + k, 0.0, -3.0, 1.6, 0, 46); }
   return () => { vignette(0.45);
     if (t > cs(1) && t < cs(2)) { g2.fillStyle = 'rgba(0,0,0,0.35)'; g2.fillRect(0, 0, W, H); paperCard(ease(prog(t, cs(1), cs(1) + 0.3)), t - cs(1), 'env'); }
@@ -920,9 +926,9 @@ S[15] = (t, D) => { // come alone: the envelope in the blanket; the green wax; t
 
 S[99] = (t, D) => { // thumbnail: ONE LAST FLARE: Gus holding Gloria up, blazing red on the hilltop at dusk, the searchlight on them
   top_('idusk', 'dusk', 0.3, 0.6); look({ pack: true, hat: true, duffel: false, wet: true }); theoJacket(true); hill4(); hillFire(1, 0.5);
-  glCap.visible = false; pose(gus, { armR: -2.7, armL: -0.4 }); holdOn('gloria', -2.7); face(gus, 'happy'); flareOn(1, 1.3, 34); [leo, ruth, theo].forEach(p => face(p, 'happy'));
+  glCap.visible = false; pose(gus, { armR: -2.7, armL: -0.4 }); holdOn('gloria', -2.7); face(gus, 'happy'); flareOn(1, 1.3, 16); [leo, ruth, theo].forEach(p => face(p, 'happy'));
   pose(leo, { armL: -2.6, armR: -2.2 }); boatAt(-2, -38, -0.1); searchlight(new THREE.Vector3(HILL.x + 0.5, TOPG + 1.0, HILL.z - 2.3), 1, 80);
-  if (VERT) camI(HILL.x + 0.9, 1.6, HILL.z - 6.2, HILL.x + 0.6, 1.6, HILL.z - 2.2, 46); else camI(HILL.x + 2.2, 1.5, HILL.z - 5.8, HILL.x - 0.3, 1.5, HILL.z - 2.2, 46);
+  if (VERT) cam(HILL.x + 0.6, TOPG + 1.1, HILL.z - 6.4, HILL.x + 0.3, TOPG + 1.2, HILL.z - 2.2, 46); else cam(HILL.x + 2.0, TOPG + 1.0, HILL.z - 6.6, HILL.x - 1.6, TOPG + 1.3, HILL.z - 2.2, 44);
   return () => { vignette(0.5);
     g2.save(); g2.translate(W * (VERT ? 0.5 : 0.27), H * (VERT ? 0.13 : 0.2)); g2.rotate(-0.04); strokeText('ONE LAST', 0, 0, fit('ONE LAST', 130, VERT ? W * 0.9 : W * 0.5), '#fff', 'center', 0.14);
     strokeText('FLARE', 0, VERT ? 130 : 135, fit('FLARE', 160, VERT ? W * 0.8 : W * 0.45), '#ff3b3b', 'center', 0.14); g2.restore(); };
