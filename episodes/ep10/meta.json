@@ -86,7 +86,7 @@
   "claimed_at": "2026-12-22T22:45:00+00:00",
   "altered_content": {
     "answer": "no",
-    "reason": "Clearly animated blocky fiction: original voxel characters, invented island, no realistic people, places or footage."
+    "reason": "Clearly animated blocky voxel fiction; no realistic people, real places/events or realistic footage. Answered No to Studio's altered-content question at upload, 2026-12-22 22:50 UTC."
   },
   "cost": {
     "render_minutes": 87,
@@ -94,14 +94,17 @@
   },
   "pending_uploads": {
     "what": [
-      "full",
       "part3",
       "part2",
       "part1"
     ],
-    "why": "Rendered 2026-12-22 15:47 UTC. Queue order: ep6, ep7, ep8, ep9 (all still pending), then ep10. Take the next free slot (config.upload_slots 7:30 AM / 7:00 PM PT) after checking every meta.json published_at; parts at slot + 30/60/90 min.",
+    "why": "Full episode uploaded and scheduled 2026-12-22 22:50 UTC for 7:00 PM PT Dec 24 (03:00 UTC Dec 25). Parts follow at 7:30/8:00/8:30 PM PT. Rendered 2026-12-22 15:47 UTC. Queue order: ep6, ep7, ep8, ep9 (all still pending), then ep10. Take the next free slot (config.upload_slots 7:30 AM / 7:00 PM PT) after checking every meta.json published_at; parts at slot + 30/60/90 min.",
     "files": "media branch (published 2026-12-22 15:50 UTC together with ep5-ep9): raw.githubusercontent.com/danrichboy3-jpg/stranded-stories-videos/media/ep10/<file>. ep5 is now fully uploaded and may be dropped from the next publish_media.sh call; restore ep6-ep9 into out/ first (git show origin/media:epN/<file> > out/epN/<file>) and pass all pending episodes.",
     "note": "Highlight Shorts: part1 = scenes 1,10,11 (55.9 s with end card), part2 = 8,9 (44.2 s), part3 = 14,15 (42.9 s), end card 'FULL EPISODE ON MY PAGE'. Upload Part 3, then 2, then 1 so Parts 1-2 open with 'Part N+1: <link>' then 'Full episode: <youtu.be link>' (Analyst rule). Before uploading the full episode, add the previous-episode line above 'Day 3 of 3. Subscribe...' (\"Leo's last story, a knock on the lighthouse door at night: <ep9 youtu.be link>\"); ep9's full video then needs a forward line to ep10. Thumbnail out/ep10/thumbnail.jpg ('ONE LAST FLARE'). Altered content: answer No. TikTok clips staged on the PC.",
     "slot_rule": "Owner, 2026-12-22: full episodes go public only at 7:30 AM or 7:00 PM PT, alternating, the next free one in order (config.upload_slots)."
-  }
+  },
+  "youtube": {
+    "full": "https://youtu.be/9os69FWKDQY"
+  },
+  "published_at": "2026-12-25T03:00:00+00:00"
 }
