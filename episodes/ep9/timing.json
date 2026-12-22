@@ -1,0 +1,442 @@
+[
+ {
+  "id": 1,
+  "duration": 12.014,
+  "captions": [
+   {
+    "text": "Something was knocking on the lighthouse door, and all four of us were inside.",
+    "start": 0.4,
+    "end": 4.539
+   },
+   {
+    "text": "A thin green light leaked under it, across the wet stone floor.",
+    "start": 4.889,
+    "end": 8.345
+   },
+   {
+    "text": "Three slow knocks. Then three more.",
+    "start": 8.695,
+    "end": 10.764
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 22.591,
+  "captions": [
+   {
+    "text": "I'm Leo, and I was stranded on an island that isn't on any map.",
+    "start": 0.4,
+    "end": 3.664
+   },
+   {
+    "text": "Yesterday, our boat sank on a sandbar, and someone lit a fire on an empty beach.",
+    "start": 4.014,
+    "end": 8.537
+   },
+   {
+    "text": "At three in the morning, a boy with my face wrote two words in the sand: don't trust.",
+    "start": 8.887,
+    "end": 13.217
+   },
+   {
+    "text": "Then Theo, the quiet pilot, vanished from his place by the fire.",
+    "start": 13.567,
+    "end": 17.237
+   },
+   {
+    "text": "This was day two. It started with Theo walking back out of the trees.",
+    "start": 17.587,
+    "end": 21.341
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 26.931,
+  "captions": [
+   {
+    "text": "He had an armful of firewood and a smile that didn't fit his face. Theo said,",
+    "start": 0.4,
+    "end": 4.667
+   },
+   {
+    "text": "Couldn't sleep. Went for wood.",
+    "start": 5.017,
+    "end": 6.766,
+    "who": "man_1",
+    "color": "#ffc078"
+   },
+   {
+    "text": "Ruth looked at the wood, then at him, and wrote something in her logbook.",
+    "start": 7.116,
+    "end": 10.679
+   },
+   {
+    "text": "I've heard better excuses. I once told the coast guard my raft was mostly fine.",
+    "start": 11.029,
+    "end": 15.722
+   },
+   {
+    "text": "Then Ruth tapped a page. Every night she'd been here, a light had flashed on the north point.",
+    "start": 16.072,
+    "end": 20.787
+   },
+   {
+    "text": "An old lighthouse. If it still stood, we could signal from it. That was today's goal.",
+    "start": 21.137,
+    "end": 25.681
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 21.951,
+  "captions": [
+   {
+    "text": "We walked the shore north in thick fog, bags on our backs.",
+    "start": 0.4,
+    "end": 3.643
+   },
+   {
+    "text": "Halfway there, Gus stopped. Wet footprints crossed the sand in front of us.",
+    "start": 3.993,
+    "end": 7.939
+   },
+   {
+    "text": "Big boots, long strides. They came straight up out of the sea.",
+    "start": 8.289,
+    "end": 11.489
+   },
+   {
+    "text": "No boat, no tracks leading in. They simply started at the waterline.",
+    "start": 11.839,
+    "end": 15.722
+   },
+   {
+    "text": "Far out in the fog, a green light swung slowly, like someone walking with a lantern.",
+    "start": 16.072,
+    "end": 20.701
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 11.715,
+  "captions": [
+   {
+    "text": "Gus took off his hat and held it to his chest.",
+    "start": 0.4,
+    "end": 2.725
+   },
+   {
+    "text": "I'm naming those footprints Gary. Gary is not invited.",
+    "start": 3.075,
+    "end": 6.403,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "Ruth said Gary was a stupid name. Then she walked a lot faster.",
+    "start": 6.753,
+    "end": 10.465
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 28.595,
+  "captions": [
+   {
+    "text": "The lighthouse stood on a point of black rock, white paint peeling, door hanging open.",
+    "start": 0.4,
+    "end": 5.051
+   },
+   {
+    "text": "Inside, iron stairs spiralled up to a dead lamp and a dusty old radio.",
+    "start": 5.401,
+    "end": 9.987
+   },
+   {
+    "text": "No power and no batteries. But we had the point, and we had wood.",
+    "start": 10.337,
+    "end": 13.793
+   },
+   {
+    "text": "So Gus built three fires in a triangle on the rocks, a few strides apart.",
+    "start": 14.143,
+    "end": 18.538
+   },
+   {
+    "text": "Rule number nine: three of anything means help. Three fires, three whistles, three flashes.",
+    "start": 18.888,
+    "end": 23.816
+   },
+   {
+    "text": "Any pilot or ship who saw it would know we weren't just camping.",
+    "start": 24.166,
+    "end": 27.345
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 17.237,
+  "captions": [
+   {
+    "text": "Then Gus went to his duffel bag for Gloria, his one flare.",
+    "start": 0.4,
+    "end": 3.856
+   },
+   {
+    "text": "The bag was unzipped. Gloria was gone.",
+    "start": 4.206,
+    "end": 6.617
+   },
+   {
+    "text": "Beside it, in the dust, was one wet boot print. Gary's.",
+    "start": 6.967,
+    "end": 10.209
+   },
+   {
+    "text": "Gus sat down on the step like someone had let the air out of him.",
+    "start": 10.559,
+    "end": 14.079
+   },
+   {
+    "text": "She never even got to shine.",
+    "start": 14.429,
+    "end": 15.987,
+    "who": "gus",
+    "color": "#74c0fc"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 20.693,
+  "captions": [
+   {
+    "text": "Theo had hung his jacket on the rail to dry. Something cream stuck out of the pocket.",
+    "start": 0.4,
+    "end": 5.115
+   },
+   {
+    "text": "An envelope, sealed with green wax, just like mine.",
+    "start": 5.465,
+    "end": 8.43
+   },
+   {
+    "text": "Inside, in the same perfect handwriting: fly her in, wait, don't ask about the child.",
+    "start": 8.78,
+    "end": 13.772
+   },
+   {
+    "text": "Don't trust. The boy had been warning me about Theo.",
+    "start": 14.122,
+    "end": 16.895
+   },
+   {
+    "text": "I held the note up. Theo went white.",
+    "start": 17.245,
+    "end": 19.443
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 17.599,
+  "captions": [
+   {
+    "text": "An old man paid me. Cream suit, white gloves.",
+    "start": 0.4,
+    "end": 2.96,
+    "who": "man_1",
+    "color": "#ffc078"
+   },
+   {
+    "text": "He'd been told to fly Ruth here and wait until we came.",
+    "start": 3.31,
+    "end": 6.254
+   },
+   {
+    "text": "Nobody said anything about a boy. I swear.",
+    "start": 6.604,
+    "end": 9.143,
+    "who": "man_1",
+    "color": "#ffc078"
+   },
+   {
+    "text": "Ruth stared at him for a long time. Then she asked why he'd come back.",
+    "start": 9.493,
+    "end": 13.247
+   },
+   {
+    "text": "Because last night, something followed me through the trees.",
+    "start": 13.597,
+    "end": 16.349,
+    "who": "man_1",
+    "color": "#ffc078"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "duration": 27.323,
+  "captions": [
+   {
+    "text": "At dusk, Ruth lifted her binoculars to the cliffs across the bay, and froze.",
+    "start": 0.4,
+    "end": 4.795
+   },
+   {
+    "text": "She handed them to me without a word.",
+    "start": 5.145,
+    "end": 7.129
+   },
+   {
+    "text": "The boy was running along the cliff edge, barefoot and fast.",
+    "start": 7.479,
+    "end": 10.444
+   },
+   {
+    "text": "Behind him walked a very tall man in a long grey coat and a wide hat.",
+    "start": 10.794,
+    "end": 14.954
+   },
+   {
+    "text": "He wasn't running. He didn't need to. His lantern burned green.",
+    "start": 15.304,
+    "end": 18.888
+   },
+   {
+    "text": "The boy dropped into a crack in the rocks and was gone.",
+    "start": 19.238,
+    "end": 21.905
+   },
+   {
+    "text": "The tall man stopped. Then he turned and looked straight across the bay at us.",
+    "start": 22.255,
+    "end": 26.073
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "duration": 15.265,
+  "captions": [
+   {
+    "text": "Then the fog rolled in, and cold rain came with it.",
+    "start": 0.4,
+    "end": 3.408
+   },
+   {
+    "text": "Our three fires hissed and died, one by one.",
+    "start": 3.758,
+    "end": 6.361
+   },
+   {
+    "text": "We dragged the bags inside, shut the door and wedged it with driftwood.",
+    "start": 6.711,
+    "end": 10.401
+   },
+   {
+    "text": "Nobody talked about the tall man. Nobody slept, either.",
+    "start": 10.751,
+    "end": 14.015
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "duration": 17.164,
+  "captions": [
+   {
+    "text": "Around midnight, I heard ticking. Slow and loud, like an old pocket watch.",
+    "start": 0.4,
+    "end": 4.624
+   },
+   {
+    "text": "I asked whose watch it was. Theo held up his wrist. His was silent.",
+    "start": 4.974,
+    "end": 8.857
+   },
+   {
+    "text": "The ticking was coming from the other side of the door.",
+    "start": 9.207,
+    "end": 11.788
+   },
+   {
+    "text": "Then the knocks. Three slow knocks, and green light spilling under the door.",
+    "start": 12.138,
+    "end": 15.914
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "duration": 19.519,
+  "captions": [
+   {
+    "text": "Nobody breathed. Heavy footsteps circled the tower once, then faded.",
+    "start": 0.4,
+    "end": 4.24
+   },
+   {
+    "text": "Through the slit window, I watched a green glow walk back into the sea.",
+    "start": 4.59,
+    "end": 8.238
+   },
+   {
+    "text": "Gus put his hat back on, very slowly, and whispered,",
+    "start": 8.588,
+    "end": 11.489
+   },
+   {
+    "text": "New plan. Nobody opens that door. Ever. That's the plan.",
+    "start": 11.839,
+    "end": 15.061,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "For the first time since we met, Ruth agreed with him.",
+    "start": 15.411,
+    "end": 18.269
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "duration": 17.471,
+  "captions": [
+   {
+    "text": "Then, at the top of the stairs, the dead radio crackled.",
+    "start": 0.4,
+    "end": 3.493
+   },
+   {
+    "text": "Its dial was glowing green. It had no batteries.",
+    "start": 3.843,
+    "end": 6.787
+   },
+   {
+    "text": "A calm, polite old voice came through the static.",
+    "start": 7.137,
+    "end": 9.74
+   },
+   {
+    "text": "Good evening, Leo. Tomorrow is Thursday.",
+    "start": 10.09,
+    "end": 12.97,
+    "who": "vale",
+    "color": "#69db7c"
+   },
+   {
+    "text": "Day three is next. Subscribe so you don't miss it.",
+    "start": 13.32,
+    "end": 16.221
+   }
+  ]
+ }
+]
