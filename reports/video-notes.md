@@ -4,6 +4,12 @@ Kept by the Analyst at the owner's request (2026-12-21): every run looks at the 
 
 ## Current standings (newest first)
 
+### 2026-12-22 14:50 UTC (quick check, live counts)
+Channel 1,737 views (+705 in 12 h), 8 subs (+4). Best: ep1 Part 3 427; ep4 Part 1 **229 in ~12 h** (fastest start of any Short, 4 comments); ep3 Part 1 197; ep2 Part 2 **155** (was 6: its push came ~36 h after upload). Worst: ep3/ep4/ep5 full episodes at 4/4/1.
+- Fact: the two fastest-starting Shorts (ep3 P1, ep4 P1) are both Part 1s whose titles name the setting and the stake in plain search words ("Stranded in the desert with one bottle of water", "Trapped in a flooding cave with 1 hour of light"). Hypothesis G gets a second data point; still under 300 views each and no viewed% yet, so no rule.
+- Fact: a second Short (ep2 P2) took off only ~1.5 days after upload, like ep1 P3. Hypothesis C (judge Shorts at 48-72 h, not 12 h) supported again.
+- Fact: long episodes after ep2 get almost no views (4, 4, 1). Hypothesis: long videos get no browse push yet; viewers arrive through Shorts and do not click through. Needs impressions/CTR (Analytics) before any rule.
+
 ### 2026-12-22 02:50 UTC (live counts; analytics refused: read quota used up)
 Best: ep1 Part 3 **422** (+400 in 12 h, first feed push about 1.5 days after upload); ep3 Part 1 **179** in 11 h; ep1 full 181. Worst: ep3 full 4 (its Shorts 259), ep2 Shorts 6/6/12. Channel 1,032 views, Shorts 77%. 16 likes, 9 comments, 4 subs.
 - Fact: 2 of 7 comments ask for the next part ("Part three please we need it", "Part four maybe"). Shorts viewers don't find the next Part or the full episode. Fix: links moved to the top of the ep2/ep3 Short descriptions; Producer rule; Studio "Related video" escalated.
