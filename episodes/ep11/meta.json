@@ -95,7 +95,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part2",
       "part1"
     ],
     "why": "Full episode uploaded and scheduled 2026-12-22 23:02 UTC for 7:30 AM PT Dec 25 (15:30 UTC). Parts follow at 8:00/8:30/9:00 AM PT. Rendered 2026-12-22 21:32 UTC. YouTube Studio still shows 'Daily upload limit reached' (checked 20:48 UTC on ep8's full upload; nothing saved). Queue order: ep8, ep9, ep10, then ep11. Take the next free slot (config.upload_slots 7:30 AM / 7:00 PM PT) after checking every meta.json published_at; parts at slot + 30/60/90 min.",
@@ -106,7 +105,8 @@
   },
   "youtube": {
     "full": "https://youtu.be/O3fAbCzh2Ck",
-    "part3": "https://youtube.com/shorts/37h-HW3vF2M"
+    "part3": "https://youtube.com/shorts/37h-HW3vF2M",
+    "part2": "https://youtube.com/shorts/3c6h5RspQoY"
   },
   "published_at": "2026-12-25T15:30:00+00:00"
 }
