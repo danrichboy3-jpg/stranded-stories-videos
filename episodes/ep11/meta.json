@@ -95,7 +95,6 @@
   },
   "pending_uploads": {
     "what": [
-      "part3",
       "part2",
       "part1"
     ],
@@ -106,7 +105,8 @@
     "slot_rule": "Owner, 2026-12-22: full episodes go public only at 7:30 AM or 7:00 PM PT, alternating, the next free one in order (config.upload_slots)."
   },
   "youtube": {
-    "full": "https://youtu.be/O3fAbCzh2Ck"
+    "full": "https://youtu.be/O3fAbCzh2Ck",
+    "part3": "https://youtube.com/shorts/37h-HW3vF2M"
   },
   "published_at": "2026-12-25T15:30:00+00:00"
 }
