@@ -85,6 +85,6 @@ The title is the first thing people decide on. From ep8 every title must make a 
 Example (ep8-10 story, for the style, not to copy word for word): "I Was Stranded on an Island That Isn't on Any Map (Day 1)", "Something Was Lighting Fires on Our Empty Island (Day 2)", "We Found Out Who Owns the Island (Day 3)". Short: "This beach was empty. So who lit the fire? #shorts".
 
 ## Pace and posting
-- Quality over quantity. More uploads do not help a video get picked up; a better video does. At most `config.max_episodes_per_day` full episodes per day (each with its 3 Shorts).
+- Quality over quantity. More uploads do not help a video get picked up; a better video does. At most `config.max_episodes_per_day` full episodes per day (each with its 3 Shorts), going public at `config.upload_slots` (owner, 2026-12-21: 2 a day, 5:00 AM and 2:00 PM Pacific, because viewers want more).
 - Posting time does not matter (except for news); do not optimise it.
 - One weak video does not hurt the channel; each video is judged on its own. Never delete and re-upload a video that underperformed: it looks like spam.

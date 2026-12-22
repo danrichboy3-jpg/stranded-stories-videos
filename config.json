@@ -15,7 +15,12 @@
   "pc_videos_folder": "C:\\Users\\PC\\Videos\\Stranded Stories",
   "producer_runs": "every hour; several runs can work on different episodes at once",
   "claim_stale_hours": 3,
-  "max_episodes_per_day": 1,
+  "max_episodes_per_day": 2,
+  "upload_slots": [
+    "05:00",
+    "14:00"
+  ],
+  "_upload_slots_note": "Owner, 2026-12-21: up to 2 full episodes a day, going public at 5:00 AM and 2:00 PM Pacific (config.timezone). The Producer uploads as soon as an episode is done and schedules it for the next free slot; its 3 Shorts follow at slot + k x shorts_spacing_minutes.",
   "budgets": {
     "_note": "Per bot. max_spend_usd_per_day 0 = any spending needs the owner's approval. Enforced by the Supervisor.",
     "story": {
@@ -44,9 +49,7 @@
       "max_new_experiments_per_day": 0
     }
   },
-  "holds": {
-    "episode_ep4": "UPLOAD ONLY (Supervisor 2026-12-21 14:30 UTC): two Producer runs claimed ep3 and ep4 in the same window, and the pace check runs only at claim time, so both could publish within 24 h (max_episodes_per_day = 1). Rendering, stills and committing ep4 are fine. Do not upload ep4 while ep3 is uploaded or uploading; keep status producing with pending_uploads. Supervisor clears this once ep3 has been public 24 h, or if ep3 fails."
-  },
+  "holds": {},
   "voices": {
     "_note": "Voice per speaker (tools/narrate.py). script.json lines are strings (Leo) or {\"who\": key, \"text\": ...}. Owner picked gus = am_puck (option A) and vale = bm_lewis (option B) from the audition, 2026-12-20. The Keeper and the boy never speak. One-off survivors use woman_1/woman_2/man_1/man_2; the storyboard's Cast list says who is who.",
     "leo": {
