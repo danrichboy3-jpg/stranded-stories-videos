@@ -66,7 +66,15 @@
       "max_new_experiments_per_day": 0
     }
   },
-  "holds": {},
+  "holds": {
+    "producer_uploads": true,
+    "producer": "Owner paused all bots 2026-12-22 after the 7:00 PM PT post, until the owner says otherwise. Do no work; set HQ status idle and stop.",
+    "story": "Owner paused all bots 2026-12-22 after the 7:00 PM PT post, until the owner says otherwise. Do no work; set HQ status idle and stop.",
+    "editor": "Owner paused all bots 2026-12-22 after the 7:00 PM PT post, until the owner says otherwise. Do no work; set HQ status idle and stop.",
+    "analyst": "Owner paused all bots 2026-12-22 after the 7:00 PM PT post, until the owner says otherwise. Do no work; set HQ status idle and stop.",
+    "tiktok": "Owner paused all bots 2026-12-22 after the 7:00 PM PT post, until the owner says otherwise. Do no work; set HQ status idle and stop.",
+    "tiktok_raid": "Owner paused all bots 2026-12-22 after the 7:00 PM PT post, until the owner says otherwise. Do no work; set HQ status idle and stop."
+  },
   "voices": {
     "_note": "Voice per speaker (tools/narrate.py). script.json lines are strings (Leo) or {\"who\": key, \"text\": ...}. Owner picked gus = am_puck (option A) and vale = bm_lewis (option B) from the audition, 2026-12-20. The Keeper and the boy never speak. One-off survivors use woman_1/woman_2/man_1/man_2; the storyboard's Cast list says who is who.",
     "leo": {
