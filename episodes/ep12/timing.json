@@ -1,0 +1,420 @@
+[
+ {
+  "id": 1,
+  "duration": 12.953,
+  "captions": [
+   {
+    "text": "Something knocked three times on the station door, in the middle of a blizzard.",
+    "start": 0.4,
+    "end": 4.304
+   },
+   {
+    "text": "Green light leaked under it, across the concrete floor.",
+    "start": 4.654,
+    "end": 7.619
+   },
+   {
+    "text": "Felix dove into a cupboard. Nadia grabbed the fire extinguisher.",
+    "start": 7.969,
+    "end": 11.703
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "duration": 20.108,
+  "captions": [
+   {
+    "text": "I'm Leo, and I was snowed in at a weather station on a mountain.",
+    "start": 0.4,
+    "end": 3.835
+   },
+   {
+    "text": "Yesterday, an avalanche buried our snowcat, and the radio said nobody works here.",
+    "start": 4.185,
+    "end": 8.878
+   },
+   {
+    "text": "Something small and barefoot was stealing our biscuits, and the old visitor book warned: he's coming.",
+    "start": 9.228,
+    "end": 14.497
+   },
+   {
+    "text": "Last night, a green light climbed the slope toward us. This was day two.",
+    "start": 14.847,
+    "end": 18.858
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "duration": 24.733,
+  "captions": [
+   {
+    "text": "By morning the green light was gone, and the storm was worse.",
+    "start": 0.4,
+    "end": 3.643
+   },
+   {
+    "text": "Most of our generator fuel sat in a shed, forty steps from the door.",
+    "start": 3.993,
+    "end": 7.918
+   },
+   {
+    "text": "Gus tied a rope from the door to the shed, with knots he swore would hold a whale.",
+    "start": 8.268,
+    "end": 12.641
+   },
+   {
+    "text": "Rule number twelve: in a whiteout, never let go of the rope line.",
+    "start": 12.991,
+    "end": 16.725
+   },
+   {
+    "text": "People have been lost a few steps from their own front door.",
+    "start": 17.075,
+    "end": 19.869
+   },
+   {
+    "text": "Today's goal: carry every fuel can inside before dark.",
+    "start": 20.219,
+    "end": 23.483
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "duration": 15.884,
+  "captions": [
+   {
+    "text": "Gus and I went out along the rope. I couldn't see my own boots.",
+    "start": 0.4,
+    "end": 3.835
+   },
+   {
+    "text": "The shed door was open, banging in the wind.",
+    "start": 4.185,
+    "end": 6.467
+   },
+   {
+    "text": "Last night there were six fuel cans on the shelf. Now there were none.",
+    "start": 6.817,
+    "end": 10.423
+   },
+   {
+    "text": "Just a puddle on the floor, and wet boot prints, much bigger than ours.",
+    "start": 10.773,
+    "end": 14.634
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "duration": 18.06,
+  "captions": [
+   {
+    "text": "Gus had named all six cans. He read the names out to the empty shelf.",
+    "start": 0.4,
+    "end": 4.368
+   },
+   {
+    "text": "Barry. Big Sue. The twins. Little Pete. And Kevin.",
+    "start": 4.718,
+    "end": 7.385,
+    "who": "gus",
+    "color": "#74c0fc"
+   },
+   {
+    "text": "Back inside, Felix checked the tank. Without the spare cans, we had about twelve hours of power.",
+    "start": 7.735,
+    "end": 12.833
+   },
+   {
+    "text": "Then the heaters would go cold, with two more days of storm to come.",
+    "start": 13.183,
+    "end": 16.81
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "duration": 18.431,
+  "captions": [
+   {
+    "text": "Nadia said someone from the valley had robbed us. Ghosts don't carry fuel cans.",
+    "start": 0.4,
+    "end": 4.816
+   },
+   {
+    "text": "Ghosts aren't real. Thieves are.",
+    "start": 5.166,
+    "end": 6.979,
+    "who": "woman_2",
+    "color": "#e599f7"
+   },
+   {
+    "text": "Then Felix pointed at the corridor floor.",
+    "start": 7.329,
+    "end": 9.591
+   },
+   {
+    "text": "Wet footprints. Big boots, long strides. They started under a window.",
+    "start": 9.941,
+    "end": 13.695
+   },
+   {
+    "text": "That window was locked from the inside, and frozen shut.",
+    "start": 14.045,
+    "end": 17.181
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "duration": 14.583,
+  "captions": [
+   {
+    "text": "That afternoon, the ticking started.",
+    "start": 0.4,
+    "end": 2.149
+   },
+   {
+    "text": "Slow and loud, like an old pocket watch, somewhere inside the walls.",
+    "start": 2.499,
+    "end": 6.339
+   },
+   {
+    "text": "We followed it down the corridor to a hatch in the ceiling.",
+    "start": 6.689,
+    "end": 9.505
+   },
+   {
+    "text": "Under the hatch, the ticking stopped. Then something above us moved.",
+    "start": 9.855,
+    "end": 13.333
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "duration": 31.428,
+  "captions": [
+   {
+    "text": "Gus boosted me up through the hatch with a flashlight.",
+    "start": 0.4,
+    "end": 2.939
+   },
+   {
+    "text": "In the crawlspace was a nest of blankets, and biscuit wrappers folded into neat squares.",
+    "start": 3.289,
+    "end": 7.982
+   },
+   {
+    "text": "And a pair of eyes. The boy. My face, smaller, in an orange shirt.",
+    "start": 8.332,
+    "end": 11.959
+   },
+   {
+    "text": "He looked like me at eight, if I'd been braver and had better hair.",
+    "start": 12.309,
+    "end": 15.637
+   },
+   {
+    "text": "For one second, we just looked at each other.",
+    "start": 15.987,
+    "end": 18.141
+   },
+   {
+    "text": "Then he scrambled away along the beams, barefoot and fast, and slipped out through a roof vent.",
+    "start": 18.491,
+    "end": 23.334
+   },
+   {
+    "text": "Where he'd been sitting, he'd left a crayon drawing.",
+    "start": 23.684,
+    "end": 26.265
+   },
+   {
+    "text": "Big Linda, under the snow, with an arrow pointing down the mountain.",
+    "start": 26.615,
+    "end": 30.178
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "duration": 26.683,
+  "captions": [
+   {
+    "text": "At dusk, Nadia went to check the window, singing. She stopped mid-word.",
+    "start": 0.4,
+    "end": 4.176
+   },
+   {
+    "text": "Out in the storm, past the end of our rope, stood a very tall man.",
+    "start": 4.526,
+    "end": 8.025
+   },
+   {
+    "text": "Long grey coat. Wide hat. A lantern burning green.",
+    "start": 8.375,
+    "end": 11.66
+   },
+   {
+    "text": "The snow blew all around him, and none of it seemed to touch him.",
+    "start": 12.01,
+    "end": 15.21
+   },
+   {
+    "text": "He wasn't looking at us. He was looking up, at the roof vent where the boy had gone.",
+    "start": 15.56,
+    "end": 19.912
+   },
+   {
+    "text": "Nadia put the extinguisher down, very slowly.",
+    "start": 20.262,
+    "end": 22.801
+   },
+   {
+    "text": "Okay. Ghosts might be a little bit real.",
+    "start": 23.151,
+    "end": 25.433,
+    "who": "woman_2",
+    "color": "#e599f7"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "duration": 17.356,
+  "captions": [
+   {
+    "text": "Night two. We turned off every light but one, to save fuel.",
+    "start": 0.4,
+    "end": 3.451
+   },
+   {
+    "text": "The generator coughed in the side room. The needle sat just above empty.",
+    "start": 3.801,
+    "end": 7.918
+   },
+   {
+    "text": "Felix said if the boy came back, he'd leave the biscuits out. All of them.",
+    "start": 8.268,
+    "end": 12.172
+   },
+   {
+    "text": "Then the ticking came back. This time, it was right outside the door.",
+    "start": 12.522,
+    "end": 16.106
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "duration": 20.33,
+  "captions": [
+   {
+    "text": "Three slow knocks. Green light spilled under the door.",
+    "start": 0.4,
+    "end": 3.472
+   },
+   {
+    "text": "Felix dove into the coat cupboard and pulled it shut behind him.",
+    "start": 3.822,
+    "end": 7.342
+   },
+   {
+    "text": "Nadia grabbed the extinguisher. Gus grabbed the soup pot.",
+    "start": 7.692,
+    "end": 10.935
+   },
+   {
+    "text": "Three more knocks. The door handle turned, slowly, and stopped at the lock.",
+    "start": 11.285,
+    "end": 15.21
+   },
+   {
+    "text": "Then heavy footsteps walked away, around the building, toward the roof.",
+    "start": 15.56,
+    "end": 19.08
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "duration": 21.397,
+  "captions": [
+   {
+    "text": "Above us, something small ran across the roof. Then something heavy followed.",
+    "start": 0.4,
+    "end": 4.496
+   },
+   {
+    "text": "Through the window, I saw the boy drop into a snowdrift and vanish into the dark.",
+    "start": 4.846,
+    "end": 9.177
+   },
+   {
+    "text": "The green light stopped at the roof edge, swung there a long time, then went out.",
+    "start": 9.527,
+    "end": 13.559
+   },
+   {
+    "text": "Gus opened the coat cupboard. Felix was wearing three coats.",
+    "start": 13.909,
+    "end": 17.258
+   },
+   {
+    "text": "Is it gone? I'm asking for a friend.",
+    "start": 17.608,
+    "end": 20.147,
+    "who": "man_2",
+    "color": "#99e9f2"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "duration": 30.779,
+  "captions": [
+   {
+    "text": "Just before dawn, there was one more knock. Polite, this time. Gentle.",
+    "start": 0.4,
+    "end": 4.304
+   },
+   {
+    "text": "Nobody moved. Then the bolt slid back on its own, and the door swung open.",
+    "start": 4.654,
+    "end": 8.857
+   },
+   {
+    "text": "The storm blew in. In the doorway stood an old man in a cream-white suit.",
+    "start": 9.207,
+    "end": 13.239
+   },
+   {
+    "text": "White gloves. A silver cane. Round dark glasses. Not one snowflake on him.",
+    "start": 13.589,
+    "end": 18.367
+   },
+   {
+    "text": "Behind him, the snow was smooth. No footprints. He smiled a small, fixed smile.",
+    "start": 18.717,
+    "end": 23.517
+   },
+   {
+    "text": "Good evening, Leo. May I come in?",
+    "start": 23.867,
+    "end": 26.278,
+    "who": "vale",
+    "color": "#69db7c"
+   },
+   {
+    "text": "Day 3 is next. Subscribe so you don't miss it.",
+    "start": 26.628,
+    "end": 29.529
+   }
+  ]
+ }
+]
