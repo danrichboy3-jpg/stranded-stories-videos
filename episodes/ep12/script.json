@@ -1,0 +1,148 @@
+[
+ {
+  "id": 1,
+  "lines": [
+   "Something knocked three times on the station door, in the middle of a blizzard.",
+   "Green light leaked under it, across the concrete floor.",
+   "Felix dove into a cupboard. Nadia grabbed the fire extinguisher."
+  ]
+ },
+ {
+  "id": 2,
+  "lines": [
+   "I'm Leo, and I was snowed in at a weather station on a mountain.",
+   "Yesterday, an avalanche buried our snowcat, and the radio said nobody works here.",
+   "Something small and barefoot was stealing our biscuits, and the old visitor book warned: he's coming.",
+   "Last night, a green light climbed the slope toward us. This was day two."
+  ]
+ },
+ {
+  "id": 3,
+  "lines": [
+   "By morning the green light was gone, and the storm was worse.",
+   "Most of our generator fuel sat in a shed, forty steps from the door.",
+   "Gus tied a rope from the door to the shed, with knots he swore would hold a whale.",
+   "Rule number twelve: in a whiteout, never let go of the rope line.",
+   "People have been lost a few steps from their own front door.",
+   "Today's goal: carry every fuel can inside before dark."
+  ]
+ },
+ {
+  "id": 4,
+  "lines": [
+   "Gus and I went out along the rope. I couldn't see my own boots.",
+   "The shed door was open, banging in the wind.",
+   "Last night there were six fuel cans on the shelf. Now there were none.",
+   "Just a puddle on the floor, and wet boot prints, much bigger than ours."
+  ]
+ },
+ {
+  "id": 5,
+  "lines": [
+   "Gus had named all six cans. He read the names out to the empty shelf.",
+   {
+    "who": "gus",
+    "text": "Barry. Big Sue. The twins. Little Pete. And Kevin."
+   },
+   "Back inside, Felix checked the tank. Without the spare cans, we had about twelve hours of power.",
+   "Then the heaters would go cold, with two more days of storm to come."
+  ]
+ },
+ {
+  "id": 6,
+  "lines": [
+   "Nadia said someone from the valley had robbed us. Ghosts don't carry fuel cans.",
+   {
+    "who": "woman_2",
+    "text": "Ghosts aren't real. Thieves are."
+   },
+   "Then Felix pointed at the corridor floor.",
+   "Wet footprints. Big boots, long strides. They started under a window.",
+   "That window was locked from the inside, and frozen shut."
+  ]
+ },
+ {
+  "id": 7,
+  "lines": [
+   "That afternoon, the ticking started.",
+   "Slow and loud, like an old pocket watch, somewhere inside the walls.",
+   "We followed it down the corridor to a hatch in the ceiling.",
+   "Under the hatch, the ticking stopped. Then something above us moved."
+  ]
+ },
+ {
+  "id": 8,
+  "lines": [
+   "Gus boosted me up through the hatch with a flashlight.",
+   "In the crawlspace was a nest of blankets, and biscuit wrappers folded into neat squares.",
+   "And a pair of eyes. The boy. My face, smaller, in an orange shirt.",
+   "He looked like me at eight, if I'd been braver and had better hair.",
+   "For one second, we just looked at each other.",
+   "Then he scrambled away along the beams, barefoot and fast, and slipped out through a roof vent.",
+   "Where he'd been sitting, he'd left a crayon drawing.",
+   "Big Linda, under the snow, with an arrow pointing down the mountain."
+  ]
+ },
+ {
+  "id": 9,
+  "lines": [
+   "At dusk, Nadia went to check the window, singing. She stopped mid-word.",
+   "Out in the storm, past the end of our rope, stood a very tall man.",
+   "Long grey coat. Wide hat. A lantern burning green.",
+   "The snow blew all around him, and none of it seemed to touch him.",
+   "He wasn't looking at us. He was looking up, at the roof vent where the boy had gone.",
+   "Nadia put the extinguisher down, very slowly.",
+   {
+    "who": "woman_2",
+    "text": "Okay. Ghosts might be a little bit real."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "lines": [
+   "Night two. We turned off every light but one, to save fuel.",
+   "The generator coughed in the side room. The needle sat just above empty.",
+   "Felix said if the boy came back, he'd leave the biscuits out. All of them.",
+   "Then the ticking came back. This time, it was right outside the door."
+  ]
+ },
+ {
+  "id": 11,
+  "lines": [
+   "Three slow knocks. Green light spilled under the door.",
+   "Felix dove into the coat cupboard and pulled it shut behind him.",
+   "Nadia grabbed the extinguisher. Gus grabbed the soup pot.",
+   "Three more knocks. The door handle turned, slowly, and stopped at the lock.",
+   "Then heavy footsteps walked away, around the building, toward the roof."
+  ]
+ },
+ {
+  "id": 12,
+  "lines": [
+   "Above us, something small ran across the roof. Then something heavy followed.",
+   "Through the window, I saw the boy drop into a snowdrift and vanish into the dark.",
+   "The green light stopped at the roof edge, swung there a long time, then went out.",
+   "Gus opened the coat cupboard. Felix was wearing three coats.",
+   {
+    "who": "man_2",
+    "text": "Is it gone? I'm asking for a friend."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "lines": [
+   "Just before dawn, there was one more knock. Polite, this time. Gentle.",
+   "Nobody moved. Then the bolt slid back on its own, and the door swung open.",
+   "The storm blew in. In the doorway stood an old man in a cream-white suit.",
+   "White gloves. A silver cane. Round dark glasses. Not one snowflake on him.",
+   "Behind him, the snow was smooth. No footprints. He smiled a small, fixed smile.",
+   {
+    "who": "vale",
+    "text": "Good evening, Leo. May I come in?"
+   },
+   "Day 3 is next. Subscribe so you don't miss it."
+  ]
+ }
+]

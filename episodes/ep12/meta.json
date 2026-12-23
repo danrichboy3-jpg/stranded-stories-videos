@@ -1,0 +1,89 @@
+{
+  "episode": 12,
+  "status": "scripted",
+  "day": 2,
+  "title": "I Was Snowed In and Something Knocked Three Times (Day 2)",
+  "title_options": [
+    "Snowed In, and the Man at Our Door Left No Tracks (Day 2)",
+    "I Was Snowed In and Something Took Our Fuel (Day 2)",
+    "I Was Snowed In With My Own Face in the Ceiling (Day 2)",
+    "Snowed In, and Something Ticked Inside the Walls (Day 2)"
+  ],
+  "title_scores": {
+    "_note": "1-5 each: searchability / curiosity / specificity / honesty",
+    "I Was Snowed In and Something Knocked Three Times (Day 2)": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "Snowed In, and the Man at Our Door Left No Tracks (Day 2)": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "I Was Snowed In and Something Took Our Fuel (Day 2)": [
+      5,
+      3,
+      4,
+      5
+    ],
+    "I Was Snowed In With My Own Face in the Ceiling (Day 2)": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "Snowed In, and Something Ticked Inside the Walls (Day 2)": [
+      4,
+      4,
+      4,
+      5
+    ]
+  },
+  "description": "Something knocked three times on the station door, in the middle of a blizzard.\n\nDay 2 snowed in at Station Nine. The spare fuel vanishes from the shed, wet boot prints start under a window that's frozen shut, and Leo finally comes face to face with the barefoot boy. At night, the knocking starts. Just before dawn, someone knocks politely.\n\nDay 1, snowed in at a station closed for 20 years: https://youtu.be/O3fAbCzh2Ck\n\nDay 2 of 3. Subscribe to follow what happens to Leo next.\n\nThis is a fictional animated story.\n\n#survival #storytime #animation #stranded #horrorstory",
+  "tags": [
+    "snowed in",
+    "snowed in horror story",
+    "blizzard survival",
+    "survival horror story",
+    "animated horror story",
+    "mountain station mystery",
+    "survival story",
+    "story time"
+  ],
+  "parts": [
+    {
+      "title": "Snowed in, and something knocked three times 🚪 #shorts",
+      "hook": "Something knocked three times on the station door, in the middle of a blizzard.",
+      "scenes": [
+        1,
+        4,
+        7
+      ],
+      "pointer": "Part two is on my channel."
+    },
+    {
+      "title": "The snow didn't touch the man outside ❄️ #shorts",
+      "hook": "At dusk, Nadia went to check the window, singing. She stopped mid-word.",
+      "scenes": [
+        9,
+        11
+      ],
+      "pointer": "Part three is on my channel."
+    },
+    {
+      "title": "One more knock before dawn. Polite, this time #shorts",
+      "hook": "Night two. We turned off every light but one, to save fuel.",
+      "scenes": [
+        10,
+        13
+      ],
+      "pointer": "The whole story, and the next one, are on my channel."
+    }
+  ],
+  "hashtags": "#shorts #survival #storytime #animation #stranded #horrorstory",
+  "tiktok_caption": "Day 2 snowed in at a mountain station. Our fuel vanished, something ticked inside the walls, and at night it knocked three times. Would you open the door? 🚪 #survival #storytime #animation #stranded #horrorstory",
+  "thumbnail_text": "WHO'S OUT THERE?"
+}
