@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MindofDrich Studio</title>
+<meta name="claude:search" content="A control room for a YouTube channel of funny blocky animated skits. A cartoon set shows whether the skit bot is asleep in bed, driving a laundry basket while it works, or paused. It tracks three channel rules, how many viewers stay to watch each Short, a list of skit ideas to add to or reorder, and has pause and run buttons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:dark;--bg:#22408a;--deep:#182f69;--ink:#fff;--dim:#c9d7fb;--sun:#ffd443;--sky:#5ed0f2;--red:#ff6659;--ok:#86e57f;--night:#0f1f49}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,b.big{font-family:"Luckiest Guy",Nunito,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:32px;margin-bottom:14px}
+.in{max-width:1180px;margin:0 auto;padding:0 16px}
+button,input{font:800 16px Nunito,sans-serif;min-height:46px;border-radius:12px;border:0;padding:0 18px}
+button{background:var(--deep);color:var(--ink);cursor:pointer}
+button.go{background:var(--sun);color:#2a1d00}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.say{color:var(--dim);font-size:15px;min-height:1.5em;margin:6px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding-block:16px}
+.top h1{font-size:clamp(30px,5vw,42px)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.set{position:relative;background:var(--night)}
+.set svg{display:block;width:100%;height:clamp(300px,46vw,470px)}
+.now{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#0f1f4900,#0f1f49e6 45%);padding:56px 0 16px}
+.now b{font-size:clamp(24px,4vw,36px);display:block}
+.now p{margin:2px 0 0;color:var(--dim)}
+.bar{height:8px;border-radius:4px;background:#ffffff33;margin-top:10px;max-width:520px}.bar i{display:block;height:100%;width:0;border-radius:4px;background:var(--sun);transition:width .5s}
+.sc{display:none}.s-idle #bed,.s-error #bed,.s-working #car,.s-paused #sign{display:block}
+@keyframes road{to{transform:translateX(-160px)}}@keyframes bob{50%{transform:translateY(-5px)}}@keyframes zz{0%{opacity:0;transform:translate(0,14px)}40%{opacity:1}100%{opacity:0;transform:translate(16px,-26px)}}@keyframes buzz{25%{transform:translate(2px,-1px)}75%{transform:translate(-2px,1px)}}
+.road{animation:road .7s linear infinite}.bob{animation:bob .5s ease-in-out infinite}.z{animation:zz 3s ease-in-out infinite;transform-box:fill-box}.z:nth-child(2){animation-delay:1s}.z:nth-child(3){animation-delay:2s}.s-error .ring{animation:buzz .12s linear infinite}
+</style>
+<div class="in top">
+  <h1>MindofDrich Studio</h1>
+  <div class="acts">
+    <button id="run" class="go">Make a skit now</button>
+    <button id="pause">Pause the bots</button>
+    <button id="install" hidden>Install as app</button>
+  </div>
+</div>
+<div class="set s-idle" id="set">
+<svg viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cartoon set showing what the skit bot is doing">
+  <defs>
+    <g id="head"><rect x="-34" y="-30" width="68" height="64" rx="16" fill="#8a4a2c"/><g fill="#14161f"><rect x="-44" y="-52" width="88" height="34" rx="14"/><rect x="-48" y="-40" width="16" height="50" rx="8"/><rect x="-33" y="-38" width="14" height="30" rx="7"/><rect x="-16" y="-38" width="14" height="24" rx="7"/><rect x="1" y="-38" width="14" height="26" rx="7"/><rect x="18" y="-38" width="14" height="30" rx="7"/><rect x="33" y="-40" width="16" height="50" rx="8"/><rect x="-26" y="-64" width="18" height="24" rx="8"/><rect x="4" y="-66" width="18" height="26" rx="8"/></g></g>
+  </defs>
+  <g id="bed" class="sc">
+    <rect width="900" height="420" fill="#4f74bd"/><rect y="330" width="900" height="90" fill="#7a4e30"/>
+    <rect x="90" y="56" width="150" height="130" fill="#fff"/><rect x="102" y="68" width="126" height="106" fill="#16244f"/><circle cx="196" cy="98" r="15" fill="#ffeeb0"/><rect x="161" y="68" width="8" height="106" fill="#fff"/>
+    <rect x="680" y="50" width="120" height="150" fill="#1b1d2b"/><text x="740" y="108" text-anchor="middle" font-family="Luckiest Guy" font-size="34" fill="#ffd443">NEVER</text><text x="740" y="144" text-anchor="middle" font-family="Luckiest Guy" font-size="34" fill="#ffd443">LATE</text><text x="740" y="176" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="15" fill="#fff">(sometimes)</text>
+    <rect x="262" y="140" width="30" height="200" rx="6" fill="#5b3820"/><rect x="270" y="262" width="400" height="62" rx="8" fill="#5b3820"/><rect x="284" y="236" width="380" height="44" rx="12" fill="#f3f5ff"/><rect x="292" y="206" width="124" height="44" rx="16" fill="#fff"/>
+    <g transform="translate(356 200) rotate(-82)"><use href="#head"/><path d="M-20 6h14M8 6h14" stroke="#14161f" stroke-width="5" stroke-linecap="round"/><path d="M-10 20q10 9 20 0" stroke="#14161f" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+    <path d="M412 286v-50q0-26 30-28 110-12 200 4 26 6 26 34v40z" fill="#3650c9"/><path d="M412 286v-50q0-26 30-28h22v78z" fill="#dfe5ff"/>
+    <g class="ring"><rect x="700" y="244" width="50" height="86" rx="8" fill="#14161f"/><rect x="705" y="251" width="40" height="72" rx="4" fill="#22a865"/><text x="725" y="280" text-anchor="middle" font-family="Luckiest Guy" font-size="14" fill="#fff">CHRIS</text><circle cx="716" cy="305" r="7" fill="#ff6659"/><circle cx="735" cy="305" r="7" fill="#86e57f"/></g>
+    <g font-family="Luckiest Guy" fill="#fff"><text class="z" x="392" y="150" font-size="30">Z</text><text class="z" x="420" y="124" font-size="38">Z</text><text class="z" x="454" y="92" font-size="48">Z</text></g>
+  </g>
+  <g id="car" class="sc">
+    <rect width="900" height="420" fill="#4f74bd"/><rect y="350" width="900" height="70" fill="#7b1730"/>
+    <rect x="130" y="14" width="640" height="346" fill="#c49664"/><rect x="146" y="28" width="608" height="190" fill="#97cdf4"/><circle cx="670" cy="84" r="34" fill="#ffd443"/><rect x="146" y="200" width="608" height="50" fill="#6dbb5d"/><rect x="146" y="246" width="608" height="112" fill="#6d6f7a"/>
+    <g fill="#7a4e30"><rect x="206" y="160" width="12" height="46"/><rect x="566" y="160" width="12" height="46"/></g><g fill="#3f9a4e"><circle cx="212" cy="146" r="30"/><circle cx="572" cy="146" r="30"/></g>
+    <text x="410" y="86" text-anchor="middle" font-family="Luckiest Guy" font-size="42" fill="#22315f">THE HIGHWAY</text><text x="410" y="116" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="20" fill="#22315f">(real)</text>
+    <svg x="146" y="296" width="608" height="14"><g class="road" fill="#ffd443"><rect x="0" width="90" height="12"/><rect x="160" width="90" height="12"/><rect x="320" width="90" height="12"/><rect x="480" width="90" height="12"/><rect x="640" width="90" height="12"/><rect x="800" width="90" height="12"/></g></svg>
+    <g class="bob"><rect x="400" y="212" width="100" height="100" rx="12" fill="#191b26"/><path d="M430 212h40l-8 90h-24z" fill="#f2f3f8"/>
+      <g transform="translate(450 178)"><use href="#head"/><circle cx="-14" cy="4" r="11" fill="#fff" stroke="#14161f" stroke-width="3"/><circle cx="14" cy="4" r="11" fill="#fff" stroke="#14161f" stroke-width="3"/><circle cx="-13" cy="5" r="4"/><circle cx="15" cy="5" r="4"/><path d="M-14 20h28q-3 13-14 13t-14-13z" fill="#14161f"/><path d="M-10 21h20v4h-20z" fill="#fff"/></g>
+      <path d="M404 232l-16 52 50 8M496 232l16 52-50 8" stroke="#191b26" stroke-width="24" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="450" cy="288" r="36" fill="#fff"/><circle cx="450" cy="288" r="24" fill="none" stroke="#78aae6" stroke-width="5"/><path d="M440 276l26 6-20 18z" fill="#f0b446"/>
+      <path d="M348 306h204l-14 92H362z" fill="#46bedc"/><rect x="338" y="296" width="224" height="18" rx="9" fill="#2f9dbd"/><g fill="#185f77"><rect x="376" y="326" width="10" height="26"/><rect x="396" y="326" width="10" height="26"/><rect x="494" y="326" width="10" height="26"/><rect x="514" y="326" width="10" height="26"/></g><rect x="412" y="326" width="76" height="30" rx="5" fill="#fffbe8"/><text x="450" y="349" text-anchor="middle" font-family="Luckiest Guy" font-size="22" fill="#1e2a5e">DR1CH</text></g>
+  </g>
+  <g id="sign" class="sc">
+    <rect width="900" height="420" fill="#4f74bd"/><rect y="330" width="900" height="90" fill="#7a4e30"/><rect x="436" y="250" width="28" height="120" fill="#5b3820"/><g transform="rotate(-3 450 180)"><rect x="250" y="80" width="400" height="190" fill="#c49664"/><text x="450" y="176" text-anchor="middle" font-family="Luckiest Guy" font-size="76" fill="#22315f">PAUSED</text><text x="450" y="222" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="24" fill="#22315f">gone to get snacks</text></g>
+  </g>
+</svg>
+<div class="now"><div class="in"><b class="big" id="nowT">Checking the studio</b><p id="nowP"></p><div class="bar" id="barW" hidden><i id="bar"></i></div></div></div>
+</div>
+<div class="in"><p class="say" id="msg" role="status"></p></div>
+
+<style>
+.rules{background:var(--sun);color:#2a1d00;margin-top:10px}
+.rules .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 30px;padding-block:24px}
+.rules b.big{font-size:28px;display:block}.rules p{margin:4px 0 0}.rules .st{font-weight:800}
+@media(max-width:720px){.rules .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rules"><div class="in">
+  <div><b class="big">Give each Short a day</b><p>Never two in 24 hours.</p><p class="st" id="r1">No posts loaded yet</p></div>
+  <div><b class="big">20 to 30 seconds</b><p>Tight middle, no filler lines.</p><p class="st" id="r2">No posts loaded yet</p></div>
+  <div><b class="big">Hook in 2 seconds</b><p>Goal: 60% stay to watch.</p><p class="st" id="r3">No posts loaded yet</p></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;padding-block:36px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.post{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 0;border-top:2px solid #ffffff26}
+.post a{color:var(--ink);font-weight:800;text-decoration-color:#ffffff66;text-underline-offset:3px}
+.post .n{font:400 22px "Luckiest Guy",sans-serif;text-align:right}
+.post small{color:var(--dim);font-size:14px}.post small:last-child{text-align:right}
+.track{grid-column:1/-1;position:relative;height:16px;background:var(--deep);border-radius:4px;margin-top:4px}
+.track i{display:block;height:100%;border-radius:4px;background:var(--sky)}.track i.hit{background:var(--ok)}
+.track::after{content:"";position:absolute;left:60%;top:-4px;bottom:-4px;width:3px;background:var(--sun)}
+.key{color:var(--dim);font-size:15px;margin:-8px 0 10px}
+.idea{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:2px solid #ffffff26}
+.idea div{flex:1}.idea strong{display:block}.idea small{color:var(--dim);font-size:14px;display:block}
+.idea button{min-height:44px;padding:0 12px;font-size:14px;flex:none}.idea .up{color:var(--sun);font-weight:800;flex:none}
+#add{display:flex;gap:8px;margin-bottom:12px}#add input{flex:1;background:#fff;color:#14204a;font-weight:700}
+</style>
+<div class="in two">
+  <section><h2>Who stays to watch</h2><p class="key">Bar shows the share of people who stayed instead of swiping. Yellow line is the 60% goal.</p><div id="posts"><p class="say">Loading your Shorts</p></div></section>
+  <section><h2>Skit ideas</h2>
+    <form id="add"><input id="newidea" maxlength="160" placeholder="Type a skit idea" aria-label="Skit idea" autocomplete="off"><button class="go">Add</button></form>
+    <div id="ideas"><p class="say">Loading ideas</p></div></section>
+</div>
+
+<style>
+.low{background:var(--night)}
+.low .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;padding-block:36px 48px}
+@media(max-width:860px){.low .in{grid-template-columns:minmax(0,1fr)}}
+#rh{font-size:22px;font-weight:800;margin:0 0 8px;line-height:1.3}#rt{white-space:pre-wrap;margin:0;color:var(--dim)}
+.crew{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:14px 0;border-top:2px solid #ffffff26;align-items:center}
+.crew strong{font-size:19px}.crew p{margin:0;color:var(--dim);font-size:15px;grid-column:1/-1}
+</style>
+<div class="low"><div class="in">
+  <section><h2>Coach's notes</h2><p id="rh">No notes yet</p><p id="rt">The Coach checks your numbers every evening and writes here what the next skit should do.</p><p class="say" id="rd"></p></section>
+  <section><h2>The crew</h2><div id="crew"></div></section>
+</div></div>
+
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>n==null||isNaN(n)?'–':Number(n).toLocaleString();
+const day=t=>new Date(t).toLocaleString([],{weekday:'short',hour:'numeric',minute:'2-digit'});
+const ago=t=>{const m=(Date.now()-new Date(t))/6e4;return m<1?'just now':m<90?Math.round(m)+' min ago':m<2880?Math.round(m/60)+' hours ago':Math.round(m/1440)+' days ago'};
+const CREW=[{id:'maker',name:'Skit Maker',trig:'MindofDrich - Skit Maker',does:'Writes, films and posts a skit'},{id:'coach',name:'Coach',trig:'MindofDrich - Coach',does:'Reads the numbers every evening'}];
+const B={},T={};let P=[],I=[],paused=false,ctl=null,db=null,mcp=null,trigs=false,loaded=false;
+
+function scene(){
+  const m=B.maker||{},stale=m.updatedAt&&Date.now()-new Date(m.updatedAt)>4*36e5;
+  const s=paused?'paused':m.state==='working'&&!stale?'working':m.state==='error'?'error':'idle';
+  $('set').className='set s-'+s;const nx=T.maker?.enabled!==false&&T.maker?.next_run_at;
+  $('nowT').textContent=s==='paused'?'The bots are paused':s==='working'?(m.task||'Making a skit'):s==='error'?'The Skit Maker needs you':'Asleep until the next skit';
+  $('nowP').textContent=s==='paused'?'Nothing gets made or posted until you press Resume.':s==='working'?(m.step||''):s==='error'?(m.result||''):nx?'Next skit starts '+day(nx)+(m.result?'. Last time: '+m.result:''):trigs?'The Skit Maker is not switched on yet.':(m.result||'');
+  $('barW').hidden=s!=='working';$('bar').style.width=Math.min(100,+m.progress||0)+'%';
+  $('pause').textContent=paused?'Resume the bots':'Pause the bots';$('run').disabled=paused||s==='working';
+}
+function posts(){
+  const L=P.filter(p=>p.status==='live').sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
+  $('posts').innerHTML=L.length?L.map(p=>{const few=!(p.views>=300),s=+p.stayed;const u=/^https:\/\//.test(p.url||'');
+    return `<div class="post"><span>${u?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</span><span class="n">${num(p.views)}</span><small>${p.seconds?esc(p.seconds)+' sec, ':''}posted ${ago(p.publishedAt)}</small><small>views</small><div class="track"><i class="${s>=60?'hit':''}" style="width:${few||!s?0:Math.min(100,s)}%"></i></div><small style="grid-column:1/-1;text-align:left">${few||!s?'Too early to judge':Math.round(s)+'% stayed'}</small></div>`}).join(''):`<p class="say">${loaded?'No Shorts saved yet. The Coach adds them on its next check.':'Loading your Shorts'}</p>`;
+  if(!L.length)return;const f=L[0],h=(Date.now()-new Date(f.publishedAt))/36e5;
+  $('r1').textContent=h>=24?'Clear to post':`Last one went up ${ago(f.publishedAt)}. Clear in ${Math.ceil(24-h)} hours`;
+  $('r2').textContent=f.seconds?`Last one ran ${f.seconds} seconds${f.seconds>30?', too long':f.seconds<20?', a bit short':', on target'}`:'Length not saved yet';
+  const j=L.filter(p=>p.views>=300&&p.stayed).slice(0,5);$('r3').textContent=j.length?`${Math.round(j.reduce((n,p)=>n+ +p.stayed,0)/j.length)}% on average over the last ${j.length}`:'Not enough views yet';
+}
+function ideas(){
+  const o={next:0,making:0,idea:1},L=I.filter(x=>x.status in o).sort((a,b)=>o[a.status]-o[b.status]||String(a.createdAt).localeCompare(String(b.createdAt)));
+  $('ideas').innerHTML=L.length?L.map(x=>`<div class="idea"><div><strong>${esc(x.title)}</strong>${x.hook?`<small>Opens on: ${esc(x.hook)}</small>`:''}${x.by==='you'?'<small>Your idea</small>':x.by==='viewers'?'<small>From your viewers</small>':''}</div>${x.status==='idea'?`<button data-next="${esc(x.id)}">Do next</button><button data-drop="${esc(x.id)}" aria-label="Remove ${esc(x.title)}">Remove</button>`:`<span class="up">${x.status==='making'?'Filming':'Up next'}</span>`}</div>`).join(''):`<p class="say">${loaded?'No ideas waiting. Add one, or the Skit Maker will think of some.':'Loading ideas'}</p>`;
+}
+function crew(){
+  $('crew').innerHTML=CREW.map(c=>{const b=B[c.id]||{},t=T[c.id];return `<div class="crew"><strong>${c.name}</strong><button data-run="${c.id}"${t&&!paused?'':' disabled'}>Run now</button><p>${c.does}. ${t?(t.enabled===false?'Switched off':t.next_run_at?'Next: '+esc(day(t.next_run_at)):''):trigs?'Not switched on yet':''}</p>${b.result?`<p>Last: ${esc(b.result)}</p>`:''}</div>`}).join('');
+}
+const all=()=>{scene();posts();ideas();crew()};all();
+const say=t=>$('msg').textContent=t;
+async function fire(id){const t=T[id];if(!t){say(mcp?'That bot is not switched on yet. Ask Claude to turn it on.':'Open this app on claude.ai to run a bot.');return}
+  say('Starting…');try{await mcp.callTool('Claude Code Remote','fire_trigger',{trigger_id:t.id});say(id==='maker'?'Started. It still waits until 24 hours after your last Short.':'Started. New numbers show up in a few minutes.')}catch(e){say('Could not start it: '+(e?.message||e?.code||'unknown error'))}}
+$('run').onclick=()=>fire('maker');
+$('crew').onclick=e=>{const id=e.target.dataset?.run;if(id)fire(id)};
+$('pause').onclick=async()=>{if(!db||!ctl){say('Open this app on claude.ai to pause the bots.');return}const v=!paused;$('pause').disabled=true;
+  try{await db.doc('control/state').set({paused:v,by:'you',at:new Date().toISOString()});say(v?'Paused. A skit already being filmed may still finish.':'Back on. The next skit runs on schedule.')}catch{say('That did not save. Try again.')}$('pause').disabled=false};
+$('add').onsubmit=async e=>{e.preventDefault();const t=$('newidea').value.trim();if(!t)return;if(!db){say('Open this app on claude.ai to save ideas.');return}
+  try{await db.doc('ideas/y'+Date.now().toString(36)).set({title:t,status:'idea',by:'you',createdAt:new Date().toISOString()});$('newidea').value=''}catch{say('Your idea did not save. Try again.')}};
+$('ideas').onclick=async e=>{const n=e.target.dataset?.next,d=e.target.dataset?.drop;if(!db||!(n||d))return;e.target.disabled=true;
+  try{if(d)await db.doc('ideas/'+d).update({status:'dropped'});else{for(const x of I.filter(x=>x.status==='next'))await db.doc('ideas/'+x.id).update({status:'idea'});await db.doc('ideas/'+n).update({status:'next'})}}catch{say('That did not save. Try again.');e.target.disabled=false}};
+(async()=>{
+  db=await window.claude?.use?.('db')??null;
+  if(db){
+    const t=setTimeout(()=>say('Still waiting for your saved data.'),10000);
+    db.collection('bots').onSnapshot(s=>{s.docs.forEach(d=>B[d.id]=d.data());scene();crew()},()=>{});
+    db.collection('posts').onSnapshot(s=>{clearTimeout(t);loaded=true;if($('msg').textContent.startsWith('Still'))say('');P=s.docs.map(d=>({...d.data(),id:d.id}));posts()},()=>{clearTimeout(t);say('Your Shorts did not load. Reopen the app to try again.')});
+    db.collection('ideas').onSnapshot(s=>{loaded=true;I=s.docs.map(d=>({...d.data(),id:d.id}));ideas()},()=>{});
+    db.doc('control/state').onSnapshot(s=>{ctl=s;paused=!!(s.exists&&s.data().paused);scene();crew()},()=>{});
+    db.doc('reports/latest').onSnapshot(s=>{if(!s.exists)return;const r=s.data();$('rh').textContent=r.headline||'';$('rt').textContent=r.text||'';$('rd').textContent=r.date?'Written '+r.date:''},()=>{});
+  }else say('Open this app on claude.ai to see live updates.');
+  mcp=await window.claude?.use?.('mcp')??null;
+  mcp?.watchTool('Claude Code Remote','list_triggers',{limit:50},ev=>{if(ev.type!=='data')return;let p=ev.result?.payload;if(typeof p==='string')try{p=JSON.parse(p)}catch{}
+    const L=Array.isArray(p)?p:p?.data||p?.triggers||[];trigs=true;CREW.forEach(c=>{const x=L.find(t=>t.name===c.trig);if(x)T[c.id]=x;else delete T[c.id]});scene();crew()},{refetchInterval:120000});
+  try{const d=await window.claude?.use?.('desktop'),st=await d?.install?.state();if(st==='available'){$('install').hidden=false;$('install').onclick=()=>d.install.request()}}catch{}
+})();
+setInterval(()=>{scene();posts()},60000);
+}
+</script>
+</body>
+</html>

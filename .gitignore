@@ -1,0 +1,9 @@
+*.mp3
+*.wav
+!skits/pop/pop.wav
+*.mp4
+*.jpg
+__pycache__/
+c.ass
+s?.txt
+start.txt

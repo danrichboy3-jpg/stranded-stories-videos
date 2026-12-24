@@ -1,0 +1,4 @@
+F="transpose=2,fps=30,scale=1080:1920:flags=lanczos,curves=all='0/0 0.25/0.225 0.5/0.5 0.75/0.79 1/1',hue=s=1.02,unsharp=5:5:0.35"
+ffmpeg -v error -y -ss $(cat s1.txt) -i r1.mp4 -ss $(cat s2.txt) -i r2.mp4 -i mix.wav -framerate 30 -itsoffset 32.36 -i ../pop/f/%03d.png -filter_complex "
+[0:v]$F,trim=end_frame=448,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop=2[a];[1:v]$F,trim=end_frame=516,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=5[b];
+[a][b]concat=n=2:v=1[v0];[v0][3:v]overlay=0:1130:eof_action=repeat:enable='gte(t,32.36)',ass=c.ass:fontsdir=fonts,format=yuv420p[v];[2:a]loudnorm=I=-14:TP=-1.5:LRA=11,volume=1.7dB,alimiter=limit=0.84:level=false[o]" -map "[v]" -map "[o]" -t 34.95 -c:v libx264 -preset medium -crf 15 -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$1" 2>&1 | grep -v sandbox
