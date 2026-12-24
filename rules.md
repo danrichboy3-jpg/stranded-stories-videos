@@ -12,3 +12,5 @@ Target: "Stayed to watch" 60% or more. Baseline (Dec 23, 2026): gym 60.8%, super
 - 2026-12-23: 23-25 s Shorts were watched almost to the end (0:22 of 0:23, 0:20 of 0:25); 1-minute Shorts lost viewers.
 - 2026-12-23: 7 Shorts in about 27 hours; the 6th got 7 views in 2 hours while earlier ones reached about 1,000 in 1-2 hours. Too many at once is the likely cause, not proven.
 - 2026-12-23: Four Shorts past 24 h agree on length. Share of the video watched: 23 s 97%, 25 s 80%, 61 s 64%, 68 s 42% (522-839 engaged views each). "Stayed to watch" did not follow length (58.7%, 60.7%, 43.5%, 59.9%), so the opening likely decides that. Keep 20-30 s and spend the effort on the first picture.
+
+- 2026-12-24: A fifth Short past 24 h fits the length pattern: 36 s, 67% watched (0:24 of 0:36, 585 engaged views), "Stayed to watch" 51.8%. All five: 23 s 96%, 25 s 80%, 36 s 67%, 61 s 64%, 68 s 44% (585-983 engaged views each). Aim for the low end of 20-30 s, about 25 s.
