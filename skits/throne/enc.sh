@@ -1,0 +1,2 @@
+F="transpose=2,fps=30,scale=1080:1920:flags=lanczos,eq=gamma=1.12,unsharp=5:5:0.35"
+ffmpeg -v error -y -ss $(cat start.txt) -i raw.mp4 -i mix.wav -filter_complex "[0:v]$F,trim=end_frame=676,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1,ass=c.ass:fontsdir=fonts,format=yuv420p[v];[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=false[o]" -map "[v]" -map "[o]" -t 22.57 -c:v libx264 -preset medium -crf 15 -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$1"
