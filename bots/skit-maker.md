@@ -7,7 +7,8 @@ App (status + controls): artifact slug in `app.txt`. Use `db_get` then `db_write
 
 ## 0. Gate (stop early = cheap)
 - `control/state`: if `paused` is true, set `bots/maker` idle with result "Paused by you" and stop.
-- Newest `posts/*` document: if `publishedAt` is under 22 h ago, stop ("Letting the last one breathe"). Whatever happens, do not press Publish until 24 h after it; wait or leave the upload private and finish next run.
+- The task runs every day at about 8 AM Pacific (owner, 2026-12-24: one a day). Newest `posts/*` document: if `publishedAt` is under 18 h ago or still in the future, stop ("Letting the last one breathe").
+- Publish time for today's skit: 10:00 AM Pacific, or 24 h after the last `publishedAt` if that is later, or as soon as it is ready if both have passed. Never less than 24 h after the last one and never two on one Pacific day. If the time is still ahead, schedule it in Studio (section 6) and end the run; do not sit and wait.
 - Check the PC answers (`get_device_info`) and Roblox Studio is there (`list_roblox_studios`; if the place isn't open use `open_place` with `C:/Users/PC/Documents/D-Rich Skits.rbxl`). If either fails, set `bots/maker` to state "error" with the plain fix ("Turn on the PC and open Roblox Studio"), notify the owner, stop. Do not write a script first.
 - If a playtest is running or another place is in use, don't take over: the owner may be working. Report and stop.
 - Resume first: a `posts/*` with status "making" from an earlier run is finished before anything new.
@@ -46,7 +47,8 @@ App (status + controls): artifact slug in `app.txt`. Use `db_get` then `db_write
 - Fetch the file inside the page from `api.github.com/repos/danrichboy3-jpg/stranded-stories-videos/contents/mindofdrich/<slug>.mp4?ref=<commit>` with `Accept: application/vnd.github.raw+json` (keep it under 95 MB), check its SHA-256, click `#upload-icon`, put it in `ytcp-uploads-file-picker input[type=file]` with DataTransfer. Keep each JS call under 45 s.
 - Title: 4-8 words + 💀 or 😭 + `#shorts #roblox`. Description: one line that invites a comment or tag, then `#roblox #funny #shorts #robloxanimation #skit`. Set with innerText + InputEvent. `VIDEO_MADE_FOR_KIDS_NOT_MFK`; `#toggle-button`; `VIDEO_HAS_ALTERED_CONTENT_NO` (cartoon, nothing realistic; if a skit ever looks realistic answer truthfully).
 - Next x3, `PUBLIC`, wait for "Checks complete. No issues found." (a few minutes), then Publish at the dialog's `#done-button`. If checks find an issue: leave it private, report, stop.
-- Confirm public with the oembed URL from a youtube.com tab.
+- To schedule instead: on the Visibility step click `#second-container-expand-button`; `#datepicker-trigger`, then the day in `ytcp-scrollable-calendar .calendar-day` FIRST (picking a day resets the time); then select the time box, type the time with real key presses and press Enter. Press Schedule with a real mouse click at its place in a screenshot: a scripted click on `#done-button` does nothing while the time box has focus. Then reload Content: the row must say "Scheduled", not "Draft".
+- Confirm public with the oembed URL from a youtube.com tab. (For a scheduled video, the Content row is the confirmation; write the planned time as `publishedAt`.)
 
 ## 7. Report
 `posts/<slug>`: title, status "live", url, seconds, publishedAt, idea, firstFrame. The idea doc: status "done". Mark the next idea "next". `bots/maker`: idle + one-line result. Commit the skit folder (scripts only, no mp3/wav/mp4) to branch `mindofdrich`. Final message to the owner: title, link, length, two lines at most.
