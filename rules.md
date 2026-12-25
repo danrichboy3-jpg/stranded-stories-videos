@@ -8,6 +8,9 @@ From YouTube's own advice on this channel plus our stats. These beat every other
 
 Target: "Stayed to watch" 60% or more. Baseline (Dec 23, 2026): gym 60.8%, supervillain 60.2%, $10 57.1%, stream 51.7%, $4 drink 43.3%.
 
+## Posting order (owner, 2026-12-24)
+Alternate: one quick relatable skit, then one part of the running story, then a quick skit again. YouTube's own summary: 23-35 s relatable skits kept up to 96% watched, and the two-part story brought the most subscribers (12 net in total, so an early hint, not proof). Story parts follow rules 2 and 3 too: 20-30 s, a hook anyone gets without the earlier parts, and a cliffhanger. Part 3 (62 s) was a one-time exception the owner chose.
+
 ## Learned (Coach adds dated lines here; each needs numbers and a sample size)
 - 2026-12-23: 23-25 s Shorts were watched almost to the end (0:22 of 0:23, 0:20 of 0:25); 1-minute Shorts lost viewers.
 - 2026-12-23: 7 Shorts in about 27 hours; the 6th got 7 views in 2 hours while earlier ones reached about 1,000 in 1-2 hours. Too many at once is the likely cause, not proven.
