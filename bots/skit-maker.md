@@ -10,6 +10,7 @@ App (status + controls): artifact slug in `app.txt`. Use `db_get` then `db_write
 - The task runs every day at about 8 AM Pacific (owner, 2026-12-24: one a day). Newest `posts/*` document: if `publishedAt` is under 18 h ago or still in the future, stop ("Letting the last one breathe").
 - Publish time for today's skit: 10:00 AM Pacific, or 24 h after the last `publishedAt` if that is later, or as soon as it is ready if both have passed. Never less than 24 h after the last one and never two on one Pacific day. If the time is still ahead, schedule it in Studio (section 6) and end the run; do not sit and wait.
 - Check the PC answers (`get_device_info`) and Roblox Studio is there (`list_roblox_studios`; if the place isn't open use `open_place` with `C:/Users/PC/Documents/D-Rich Skits.rbxl`). If either fails, set `bots/maker` to state "error" with the plain fix ("Turn on the PC and open Roblox Studio"), notify the owner, stop. Do not write a script first.
+- White picture in `screen_capture` or the recording means Studio's window is minimised or covered: bring Studio to the front (computer use, `computer_open_application` "Roblox Studio"; ask the owner if access is refused). Take one `screen_capture` in Edit before building anything.
 - If a playtest is running or another place is in use, don't take over: the owner may be working. Report and stop.
 - Resume first: a `posts/*` with status "making" from an earlier run is finished before anything new.
 
@@ -21,7 +22,7 @@ App (status + controls): artifact slug in `app.txt`. Use `db_get` then `db_write
 - Write the first frame down in one sentence. If it could be the thumbnail of any other skit, choose a stranger picture.
 
 ## 2. Voices (ElevenLabs, model `eleven_v4`, flow `bbIfitcOR6tEQb3u9XQN`, 1 take each)
-- D-Rich `N9FUisbATyuTSnJJzDrQ` ("drich", the owner's own voice). Chris `iP95p4xoKVk53GoZ742B` (never add effects to Chris). Narrator Desmond `2cW6cjkWenOhW7QrnJbJ`.
+- D-Rich `N9FUisbATyuTSnJJzDrQ` ("drich", the owner's own voice). Chris `iP95p4xoKVk53GoZ742B` (never add effects to Chris). Narrator Desmond `2cW6cjkWenOhW7QrnJbJ`. Mom `ttT1aKNcSNj2AQl3tOWf` (DEE). Captain Pigeon `laTmoAT4stwoPzthxjZT`. The Rot Father `RO2BvjCY3XHTRsIYByXn`.
 - One call per speaker, all their lines, `[long pause]` between lines, a short direction tag before each. Around 200 credits a clip; stop if `account_get_usage` shows under 2,000 left and tell the owner.
 - Get the clips: `creative_get_flow_run_status` gives `media[].url` and exact word times. In the built-in browser: `preview_start` that `url`, wait 5 s, then run JS: fetch(location.href) -> blob -> `<a download="skit-<slug>-drich.mp3">` click. It lands in `C:\Users\PC\Downloads`; stage it with `device_stage_files`. (The attachment link does not save. The workspace shell cannot reach ElevenLabs.)
 
