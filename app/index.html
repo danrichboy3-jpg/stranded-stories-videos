@@ -88,7 +88,7 @@ button:disabled{opacity:.55;cursor:default}
 @media(max-width:720px){.rules .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="rules"><div class="in">
-  <div><b class="big">Give each Short a day</b><p>Never two in 24 hours.</p><p class="st" id="r1">No posts loaded yet</p></div>
+  <div><b class="big">Two a day</b><p>10 AM and 5:30 PM Pacific, 6 hours apart.</p><p class="st" id="r1">No posts loaded yet</p></div>
   <div><b class="big">20 to 30 seconds</b><p>Tight middle, no filler lines.</p><p class="st" id="r2">No posts loaded yet</p></div>
   <div><b class="big">Hook in 2 seconds</b><p>Goal: 60% stay to watch.</p><p class="st" id="r3">No posts loaded yet</p></div>
 </div></section>
@@ -152,7 +152,7 @@ function posts(){
   $('posts').innerHTML=L.length?L.map(p=>{const few=!(p.views>=300),s=+p.stayed;const u=/^https:\/\//.test(p.url||'');
     return `<div class="post"><span>${u?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</span><span class="n">${num(p.views)}</span><small>${p.seconds?esc(p.seconds)+' sec, ':''}posted ${ago(p.publishedAt)}</small><small>views</small><div class="track"><i class="${s>=60?'hit':''}" style="width:${few||!s?0:Math.min(100,s)}%"></i></div><small style="grid-column:1/-1;text-align:left">${few||!s?'Too early to judge':Math.round(s)+'% stayed'}</small></div>`}).join(''):`<p class="say">${loaded?'No Shorts saved yet. The Coach adds them on its next check.':'Loading your Shorts'}</p>`;
   if(!L.length)return;const f=L[0],h=(Date.now()-new Date(f.publishedAt))/36e5;
-  $('r1').textContent=h>=24?'Clear to post':`Last one went up ${ago(f.publishedAt)}. Clear in ${Math.ceil(24-h)} hours`;
+  $('r1').textContent=h>=6?'Clear to post':`Last one went up ${ago(f.publishedAt)}. Clear in ${Math.ceil(6-h)} hours`;
   $('r2').textContent=f.seconds?`Last one ran ${f.seconds} seconds${f.seconds>30?', too long':f.seconds<20?', a bit short':', on target'}`:'Length not saved yet';
   const j=L.filter(p=>p.views>=300&&p.stayed).slice(0,5);$('r3').textContent=j.length?`${Math.round(j.reduce((n,p)=>n+ +p.stayed,0)/j.length)}% on average over the last ${j.length}`:'Not enough views yet';
 }
@@ -166,7 +166,7 @@ function crew(){
 const all=()=>{scene();posts();ideas();crew()};all();
 const say=t=>$('msg').textContent=t;
 async function fire(id){const t=T[id];if(!t){say(mcp?'That bot is not switched on yet. Ask Claude to turn it on.':'Open this app on claude.ai to run a bot.');return}
-  say('Starting…');try{await mcp.callTool('Claude Code Remote','fire_trigger',{trigger_id:t.id});say(id==='maker'?'Started. It still waits until 24 hours after your last Short.':'Started. New numbers show up in a few minutes.')}catch(e){say('Could not start it: '+(e?.message||e?.code||'unknown error'))}}
+  say('Starting…');try{await mcp.callTool('Claude Code Remote','fire_trigger',{trigger_id:t.id});say(id==='maker'?'Started. It still keeps 6 hours between Shorts, two a day at most.':'Started. New numbers show up in a few minutes.')}catch(e){say('Could not start it: '+(e?.message||e?.code||'unknown error'))}}
 $('run').onclick=()=>fire('maker');
 $('crew').onclick=e=>{const id=e.target.dataset?.run;if(id)fire(id)};
 $('pause').onclick=async()=>{if(!db||!ctl){say('Open this app on claude.ai to pause the bots.');return}const v=!paused;$('pause').disabled=true;

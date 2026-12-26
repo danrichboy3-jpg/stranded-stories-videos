@@ -2,14 +2,17 @@
 
 From YouTube's own advice on this channel plus our stats. These beat every other idea in this repo.
 
-1. **Space out uploads.** One Short at a time, then give it a day or two. Never post if the last public Short is less than 24 hours old. Never two on the same Pacific calendar day (owner, 2026-12-23: "make sure not to post today because we already posted today").
+1. **Two a day, spaced out** (owner, 2026-12-26: "switch to two a day"; replaces one per 24 hours). Posts go public at 10:00 AM and 5:30 PM Pacific. Never more than two on one Pacific day, never less than 6 hours apart. A skipped slot beats a weak Short: never lower the quality checks to fill one, and never make up a missed one with a third.
 2. **20-30 seconds**, measured on the finished file, like/sub pop-up included. Tighten the middle; cut any line that isn't a joke or needed for the next joke.
 3. **Hook in the first 2 seconds.** Start inside the action, on the funniest or strangest picture. First spoken word by 0.3 s. No setup, no logo, no slow zoom.
 
 Target: "Stayed to watch" 60% or more. Baseline (Dec 23, 2026): gym 60.8%, supervillain 60.2%, $10 57.1%, stream 51.7%, $4 drink 43.3%.
 
 ## Posting order (owner, 2026-12-24)
-Alternate: one quick relatable skit, then one part of the running story, then a quick skit again. YouTube's own summary: 23-35 s relatable skits kept up to 96% watched, and the two-part story brought the most subscribers (12 net in total, so an early hint, not proof). Story parts follow rules 2 and 3 too: 20-30 s, a hook anyone gets without the earlier parts, and a cliffhanger. Part 3 (62 s) was a one-time exception the owner chose.
+Alternate, post by post: one quick relatable skit, then one part of the running story, then a quick skit again. YouTube's own summary: 23-35 s relatable skits kept up to 96% watched, and the two-part story brought the most subscribers (12 net in total, so an early hint, not proof). Story parts follow rules 2 and 3 too: 20-30 s, a hook anyone gets without the earlier parts, and a cliffhanger. Part 3 (62 s) was a one-time exception the owner chose.
+
+## Two-a-day trial (from 2026-12-26)
+Coach: after 7 days, compare the Shorts posted in the trial with the ones before it. Going well = most reach 1,000 views and 60% "Stayed to watch" within 48 h. Tell the owner either way: three a day is his decision, and so is going back to one.
 
 ## Learned (Coach adds dated lines here; each needs numbers and a sample size)
 - 2026-12-23: 23-25 s Shorts were watched almost to the end (0:22 of 0:23, 0:20 of 0:25); 1-minute Shorts lost viewers.

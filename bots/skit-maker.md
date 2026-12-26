@@ -7,15 +7,17 @@ App (status + controls): artifact slug in `app.txt`. Use `db_get` then `db_write
 
 ## 0. Gate (stop early = cheap)
 - `control/state`: if `paused` is true, set `bots/maker` idle with result "Paused by you" and stop.
-- The task runs every day at about 8 AM Pacific (owner, 2026-12-24: one a day). Newest `posts/*` document: if `publishedAt` is under 18 h ago or still in the future, stop ("Letting the last one breathe").
-- Publish time for today's skit: 10:00 AM Pacific, or 24 h after the last `publishedAt` if that is later, or as soon as it is ready if both have passed. Never less than 24 h after the last one and never two on one Pacific day. If the time is still ahead, schedule it in Studio (section 6) and end the run; do not sit and wait.
+- `bots/maker` says "working" with `updatedAt` under 3 h old: another run is on it. Stop without touching Studio.
+- Two runs a day (owner, 2026-12-26): about 7:39 AM for the 10:00 AM slot, about 2:39 PM for the 5:30 PM slot. Look at the newest `posts/*` documents: stop if two already have a `publishedAt` on this Pacific day, or if this run's slot is already filled.
+- Publish time: this run's slot, or 6 h after the last `publishedAt` if that is later, or as soon as it is ready if both have passed. If that would be after 9 PM Pacific, keep the finished skit as "making" for the next run. If the time is still ahead, schedule it in Studio (section 6) and end the run; do not sit and wait.
+- Right after the gate set `bots/maker` to "working" with `updatedAt`, and refresh it at every stage.
 - Check the PC answers (`get_device_info`) and Roblox Studio is there (`list_roblox_studios`; if the place isn't open use `open_place` with `C:/Users/PC/Documents/D-Rich Skits.rbxl`). If either fails, set `bots/maker` to state "error" with the plain fix ("Turn on the PC and open Roblox Studio"), notify the owner, stop. Do not write a script first.
 - White picture in `screen_capture` or the recording means Studio's window is minimised or covered: bring Studio to the front (computer use, `computer_open_application` "Roblox Studio"; ask the owner if access is refused). Take one `screen_capture` in Edit before building anything.
 - If a playtest is running or another place is in use, don't take over: the owner may be working. Report and stop.
 - Resume first: a `posts/*` with status "making" from an earlier run is finished before anything new.
 
 ## 1. Pick and write
-- Take the `ideas/*` doc with status "next", else the oldest "idea". Ideas added by the owner (`by:"you"`) go first. If none are left, write three new ones into `ideas` and use the best.
+- Take the `ideas/*` doc with status "next", else the oldest "idea" of the other type than the last post (`kind:"story"` = a part of the running story, anything else = a quick skit). Keep at least 6 unused ideas on the list: if there are fewer, add original ones after posting, and the next story part. Ideas added by the owner (`by:"you"`) go first. If none are left, write new ones first and use the best.
 - Original jokes only. Never copy another creator's video, lines or beat. No real people, brands or known characters (no SpongeBob, no logos). No jokes about race or skin tone. Swearing: none. Keep it fine for teens; it is not "made for kids".
 - Everyday situations everyone knows, pushed to something absurd. D-Rich is confident and wrong. One twist near the end; last line loops into the first.
 - 7-9 shots, 9-13 short lines, about 55-70 spoken words. Read it aloud at speed: if it can't fit 27 s, cut lines.
