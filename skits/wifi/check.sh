@@ -1,0 +1,3 @@
+python3 mix.py && python3 sub.py && bash enc.sh wifi.mp4 || exit 1
+python3 ../elixir/scan.py wifi.mp4; ffprobe -v error -show_entries stream=codec_type,width,height,duration,r_frame_rate -of csv wifi.mp4; ffmpeg -hide_banner -i wifi.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2; ls -la wifi.mp4
+rm -f st_*.jpg; n=0; for t in 0 0.3 1.0 1.9 2.9 4.7 5.7 6.8 7.7 8.7 9.9 11.2 12.2 13.6 15.0 16.2 17.0 17.9 18.8 19.4 20.0 21.3 22.1 22.9 23.4 24.4 25.4 26.9; do n=$((n+1)); ffmpeg -v error -y -ss $t -i wifi.mp4 -frames:v 1 -vf "scale=200:-1,drawtext=text=$t:fontsize=24:fontcolor=white:box=1:boxcolor=black" st_$(printf %02d $n).jpg; done; ffmpeg -v error -y -pattern_type glob -i 'st_*.jpg' -vf tile=10x3 fin.jpg
