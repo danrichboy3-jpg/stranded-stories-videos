@@ -1,0 +1,3 @@
+python3 mix.py && python3 sub.py && bash enc.sh military.mp4 || exit 1
+python3 ../elixir/scan.py military.mp4; ffprobe -v error -show_entries stream=codec_type,width,height,duration,r_frame_rate -of csv military.mp4; ffmpeg -hide_banner -i military.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2; ls -la military.mp4
+rm -f st_*.jpg; n=0; for t in 0 0.3 1.8 3.2 5.1 6.5 8.4 9.8 11.7 13.1 15.5 16.9 17.6 18.1 18.9 20.0 20.6 22.3 23.9 24.7 25.4 26.9; do n=$((n+1)); ffmpeg -v error -y -ss $t -i military.mp4 -frames:v 1 -vf "scale=270:-1,drawtext=text=$t:fontsize=24:fontcolor=white:box=1:boxcolor=black" st_$(printf %02d $n).jpg; done; ffmpeg -v error -y -pattern_type glob -i 'st_*.jpg' -vf tile=8x3 fin.jpg
