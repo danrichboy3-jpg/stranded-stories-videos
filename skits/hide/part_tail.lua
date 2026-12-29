@@ -1,0 +1,17 @@
+-- SKIT 18 props: the lamp, the closet, the rule book
+local HX,WX,CI=LX-12,LX-12,KX+70
+G.bulb=ball(.66,{255,238,180},M.Neon) G.bk=part(.3,.4,.4,rgb(190,194,206),M.Metal,PT.Cylinder) G.lsh={} for i=1,14 do G.lsh[i]={part(.63,1.35,.06,rgb(255,205,120)),part(.65,.15,.09,rgb(210,44,40)),part(.4,.12,.09,rgb(210,44,40))} end G.lt=mk("PointLight",G.bulb,{Color=rgb(255,214,140),Range=11,Brightness=0,Shadows=false}) G.ch={part(.05,1.2,.05,rgb(235,205,110),M.Metal),ball(.24,{235,205,110},M.Metal)}
+local function lamp(on,sw) local h=D.Head.CFrame if on==nil then G.bulb.CFrame=FAR G.bk.CFrame=FAR G.lt.Brightness=0 for _,q in G.lsh do q[1].CFrame=FAR q[2].CFrame=FAR q[3].CFrame=FAR end G.ch[1].CFrame=FAR G.ch[2].CFrame=FAR return end
+ lid(1,false) local b=h*CF(0,1.2,0)*A(rad((sw or 0)*.6),0,rad(sw or 0)) G.bulb.CFrame=h*CF(0,.98,0) G.bk.CFrame=h*CF(0,.66,0)*A(0,0,rad(90)) G.bulb.Color=on and rgb(255,240,190) or rgb(150,146,136) G.bulb.Material=on and M.Neon or M.SmoothPlastic G.lt.Brightness=on and 1.6 or 0
+ for i,q in G.lsh do local c=b*A(0,i*6.2832/14,0)*CF(0,.67,-1.08)*XR(22) q[1].CFrame=c q[2].CFrame=c*CF(0,-.62,-.02) q[3].CFrame=c*CF(0,.62,-.02) q[1].Material=on and M.Neon or M.SmoothPlastic q[1].Color=on and rgb(236,166,78) or rgb(150,120,84) end
+ G.ch[1].CFrame=b*CF(1.12,-.45,-.35) G.ch[2].CFrame=b*CF(1.12,-1.1,-.35) return b end
+box(WX,4.4,11.7,4.8,8.8,2.6,{92,58,36},M.Wood) box(WX,4.3,10.36,4.1,8.1,.06,{5,4,8}) box(WX,9.0,11.6,5.3,.5,3.1,{70,42,26},M.Wood) do local p=box(WX,9.9,10.4,3.4,1.2,.15,{240,234,216}) txt(gui(p,"Front",60,.2),"CLOSET",.06,.08,.88,.84,{40,30,30}) end
+G.dr={} for i=1,2 do G.dr[i]={part(2.05,8.1,.16,rgb(126,82,50),M.Wood),part(1.45,3.0,.1,rgb(104,66,40),M.Wood),part(1.45,3.0,.1,rgb(104,66,40),M.Wood),ball(.3,{235,200,90},M.Metal)} end
+local function doors(o1,o2) for i,q in G.dr do local s=i==1 and -1 or 1 local c=CF(WX+s*2.05,4.3,10.2)*A(0,rad(-s*(i==1 and o1 or o2)),0)*CF(-s*1.025,0,0) q[1].CFrame=c q[2].CFrame=c*CF(0,1.9,-.09) q[3].CFrame=c*CF(0,-1.9,-.09) q[4].CFrame=c*CF(-s*.8,0,-.2) end end doors(0,0)
+do for i=-3,3 do box(CI+i*1.1,20,3.0,1.06,14,.3,(i%2==0) and {110,72,46} or {98,62,40},M.Wood) end for _,s in {-1,1} do box(CI+s*3.1,20,0,.3,14,8,{88,56,36},M.Wood) end box(CI,14.7,0,8,.6,8,{70,46,32},M.Wood) box(CI,24.6,1.6,8,.2,.2,{190,194,206},M.Metal) for i=-3,3 do local c=({{170,50,60},{50,90,150},{60,66,80},{210,160,60}})[(i+3)%4+1] box(CI+i*.86,21.9,1.9,.62,4.8,1.5,c,M.Fabric) box(CI+i*.86,24.5,1.6,.08,.5,.08,{200,200,206},M.Metal) end end
+do local p=part(.2,.2,.2,rgb(0,0,0)) p.Transparency=1 p.CFrame=CF(CI-1.2,20.6,-4.2) G.cl=mk("PointLight",p,{Color=rgb(170,190,255),Range=13,Brightness=.7,Shadows=false}) end
+G.we={} for i=1,2 do G.we[i]={part(.72,.86,.1,rgb(255,255,255),M.Neon),ball(.3,{8,6,10})} mk("SpecialMesh",G.we[i][1],{MeshType=Enum.MeshType.Sphere}) end
+local function peep(c,k,lx) for i,q in G.we do if not c or k<=0 then q[1].CFrame=FAR q[2].CFrame=FAR else q[1].Size=V3(.72,.86*k,.1) q[1].CFrame=CF(c+V3((i-1.5)*1.0,0,0)) q[2].Size=V3(.3,.3*k,.16) q[2].CFrame=CF(c+V3((i-1.5)*1.0+(lx or 0)*.18,-.05,-.06)) end end end
+G.rb={part(1.9,2.4,.3,rgb(200,44,40)),part(1.8,2.3,.36,rgb(250,244,226))} do local g=gui(G.rb[1],"Front",80,.3) txt(g,"HIDE &\nSEEK",.08,.08,.84,.44,{255,255,255}) txt(g,"THE RULES",.1,.62,.8,.2,{255,220,90}) end
+local function rules(c) G.rb[1].CFrame=c or FAR G.rb[2].CFrame=c and c*CF(.08,0,.04) or FAR end
+local function aimb(tr,s,p) local o=tr*CF(s*1.89,.99,0) return CFrame.lookAt(Vector3.zero,tr:VectorToObjectSpace((p-o.Position).Unit))*XR(90) end

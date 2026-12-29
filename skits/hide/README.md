@@ -1,0 +1,4 @@
+PARKED 2026-12-29: "He's TERRIBLE at hide and seek (Part 7)". Owner chose the nap skit instead. Not filmed, shots never looked at.
+Voices recorded: Downloads/skit-hide-{drich,rot,chris,pigeon}.mp3. Scene draft: Skit18Time (estimated timing) + Skit18Part + Skit18Shots + Build18 in SkitKit, script Skit18_Hide. part_tail.lua and shots.lua here are the same draft.
+Lines: r WHERE ARE YOU?! / d I'm the LAMP! / r I'm looking RIGHT AT YOU! / d No you're not. My eyes are CLOSED. / c Boss. Just GRAB him. / d Nuh-uh! You gotta COUNT first! / r Ugh. He's right. It's the rules. / r One... two... uhhh... / d THREE! / r Thank you! / d He's never gonna find me. / p This closet is TAKEN. / d Captain Pigeon?! / p Do NOT answer him. (loops into line 1)
+Still to do: cut.py, real timing, check pass, mix.py, caps.py, enc.sh (copy from skits/tube).
