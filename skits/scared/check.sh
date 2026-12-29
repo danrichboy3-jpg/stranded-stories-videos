@@ -1,0 +1,3 @@
+python3 mix.py && python3 sub.py && bash enc.sh scared.mp4 || exit 1
+python3 ../elixir/scan.py scared.mp4; ffprobe -v error -show_entries stream=codec_type,width,height,duration,r_frame_rate -of csv scared.mp4; ffmpeg -hide_banner -i scared.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2; ls -la scared.mp4
+rm -f st_*.jpg; n=0; for t in 0 0.3 0.8 1.5 2.3 3.4 4.4 5.2 6 6.6 7.1 8 8.8 9.8 10.9 11.4 12 12.9 13.8 14.8 15.8 17 18 19.4 20.4 21.4 22.6 23.8 25 26.3; do n=$((n+1)); ffmpeg -v error -y -ss $t -i scared.mp4 -frames:v 1 -vf "scale=200:-1,drawtext=text=$t:fontsize=24:fontcolor=white:box=1:boxcolor=black" st_$(printf %02d $n).jpg; done; ffmpeg -v error -y -pattern_type glob -i 'st_*.jpg' -vf tile=10x3 fin.jpg
