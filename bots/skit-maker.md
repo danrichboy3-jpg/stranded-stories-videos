@@ -17,7 +17,7 @@ App (status + controls): artifact slug in `app.txt`. Use `db_get` then `db_write
 - Resume first: a `posts/*` with status "making" from an earlier run is finished before anything new.
 
 ## 1. Pick and write
-- Take the `ideas/*` doc with status "next", else the oldest "idea" of the other type than the last post (`kind:"story"` = a part of the running story, anything else = a quick skit). Keep at least 6 unused ideas on the list: if there are fewer, add original ones after posting, and the next story part. Ideas added by the owner (`by:"you"`) go first. If none are left, write new ones first and use the best.
+- Take the `ideas/*` doc with status "next", else the oldest "idea" of the other type than the last post (`kind:"story"` = a part of the running story, anything else = a quick skit). Keep at least 6 unused ideas on the list: if there are fewer, add original ones after posting, and the next story part. Ideas added by the owner (`by:"you"`) go first. Skip `kind:"long"` (long videos, made only with the owner in chat); they don't count toward the 6. If none are left, write new ones first and use the best.
 - Original jokes only. Never copy another creator's video, lines or beat. No real people, brands or known characters (no SpongeBob, no logos). No jokes about race or skin tone. Swearing: none. Keep it fine for teens; it is not "made for kids".
 - Everyday situations everyone knows, pushed to something absurd. D-Rich is confident and wrong. One twist near the end; last line loops into the first.
 - 7-9 shots, 9-13 short lines, about 55-70 spoken words. Read it aloud at speed: if it can't fit 27 s, cut lines.
