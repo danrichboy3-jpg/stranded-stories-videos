@@ -1,4 +1,4 @@
-PARKED 2026-12-29: "He's TERRIBLE at hide and seek (Part 7)". Owner chose the nap skit instead. Not filmed, shots never looked at.
-Voices recorded: Downloads/skit-hide-{drich,rot,chris,pigeon}.mp3. Scene draft: Skit18Time (estimated timing) + Skit18Part + Skit18Shots + Build18 in SkitKit, script Skit18_Hide. part_tail.lua and shots.lua here are the same draft.
-Lines: r WHERE ARE YOU?! / d I'm the LAMP! / r I'm looking RIGHT AT YOU! / d No you're not. My eyes are CLOSED. / c Boss. Just GRAB him. / d Nuh-uh! You gotta COUNT first! / r Ugh. He's right. It's the rules. / r One... two... uhhh... / d THREE! / r Thank you! / d He's never gonna find me. / p This closet is TAKEN. / d Captain Pigeon?! / p Do NOT answer him. (loops into line 1)
-Still to do: cut.py, real timing, check pass, mix.py, caps.py, enc.sh (copy from skits/tube).
+"He's TERRIBLE at hide and seek (Part 7)", 27.3 s, 2026-12-30, https://youtube.com/shorts/2_BSBoAcMoo. Studio: Skit18Time + Skit18Part + Skit18Shots + Build18 in SkitKit (the current source lives there), script Skit18_Hide.
+lamp(on,sway) = D-Rich as a lamp; doors(o1,o2) = closet; peep(pos,k,look) = eyes in the dark; rules(cf) = rule book; wall(on) = plain purple backdrop that hides the lab (used for a clean first picture).
+bash check.sh = mix, captions, encode, checks, contact sheet fin.jpg. LN in Skit18Time needs hex strings, cut.py prints lists. Trim 4 frames at the end or a pink frame shows.
+Part 8 starts with D-Rich and Captain Pigeon in the closet, the Rot Father outside. Keep unplugging the Rot Father for the final fight.
