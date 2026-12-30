@@ -1,0 +1,3 @@
+python3 mix.py && python3 sub.py && bash enc.sh nap.mp4 || exit 1
+python3 ../elixir/scan.py nap.mp4; ffprobe -v error -show_entries stream=codec_type,width,height,duration,r_frame_rate -of csv nap.mp4; ffmpeg -hide_banner -i nap.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2; ls -la nap.mp4
+rm -f st_*.jpg; n=0; for t in 0 0.3 0.9 1.6 2.3 3 4.2 4.9 5.9 6.6 7.3 8.1 8.8 9.4 10.2 10.9 11.6 12.4 13.1 13.6 14.4 15.2 15.8 16.7 17.8 18.6 19.6 20.7 22.4 23.8; do n=$((n+1)); ffmpeg -v error -y -ss $t -i nap.mp4 -frames:v 1 -vf "scale=200:-1,drawtext=text=$t:fontsize=24:fontcolor=white:box=1:boxcolor=black" st_$(printf %02d $n).jpg; done; ffmpeg -v error -y -pattern_type glob -i 'st_*.jpg' -vf tile=10x3 fin.jpg
