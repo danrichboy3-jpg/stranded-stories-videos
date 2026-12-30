@@ -1,0 +1,9 @@
+*.mp3
+*.wav
+*.mp4
+*.jpg
+*.tar
+v/
+raw/
+c.ass
+__pycache__/
