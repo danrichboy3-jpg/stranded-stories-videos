@@ -1,0 +1,93 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Luckiest Guy,58,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,1,0,1,5,2,2,200,200,56,1
+Style: T,Luckiest Guy,100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,3,0,1,9,4,5,40,40,40,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.63,0:00:06.50,S,,0,0,0,,{\c&H00E8E0D8}{\i1}This... is the strongest man alive.
+Dialogue: 1,0:00:11.18,0:00:12.54,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Three weeks ago...
+Dialogue: 1,0:00:12.71,0:00:14.80,S,,0,0,0,,{\c&H00E8E0D8}{\i1}he was eating soup with a fork.
+Dialogue: 1,0:00:15.66,0:00:17.78,S,,0,0,0,,{\c&H00FFFFFF}It's almost working.
+Dialogue: 1,0:00:22.35,0:00:25.62,S,,0,0,0,,{\c&H00E8E0D8}{\i1}In this city, your number decides your life.
+Dialogue: 1,0:00:26.18,0:00:28.77,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Big number, you live in the sky.
+Dialogue: 1,0:00:29.34,0:00:30.60,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Small number...
+Dialogue: 1,0:00:30.62,0:00:31.81,S,,0,0,0,,{\c&H00E8E0D8}{\i1}you live under it.
+Dialogue: 1,0:00:33.48,0:00:35.61,S,,0,0,0,,{\c&H00FFC864}You know I can lend you a spoon.
+Dialogue: 1,0:00:35.99,0:00:37.79,S,,0,0,0,,{\c&H00FFFFFF}I don't take charity.
+Dialogue: 1,0:00:38.46,0:00:40.05,S,,0,0,0,,{\c&H00FFC864}That's MY soup.
+Dialogue: 1,0:00:41.22,0:00:42.97,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He never met his parents.
+Dialogue: 1,0:00:42.99,0:00:45.02,S,,0,0,0,,{\c&H00E8E0D8}{\i1}They left him one thing.
+Dialogue: 1,0:00:45.61,0:00:47.08,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Half... of something.
+Dialogue: 1,0:00:48.15,0:00:50.37,S,,0,0,0,,{\c&H00FFFFFF}One day I'm gonna find the other half.
+Dialogue: 1,0:00:50.39,0:00:53.70,S,,0,0,0,,{\c&H00FFFFFF}And whoever's holding it owes me TWENTY birthdays.
+Dialogue: 1,0:00:55.77,0:00:57.88,S,,0,0,0,,{\c&H00D29BFF}Do you ever think we'll live up there?
+Dialogue: 1,0:00:58.65,0:01:00.47,S,,0,0,0,,{\c&H00FFFFFF}Tomorrow's Power Day.
+Dialogue: 1,0:01:00.49,0:01:03.56,S,,0,0,0,,{\c&H00FFFFFF}After tomorrow, they're gonna live under US.
+Dialogue: 1,0:01:07.03,0:01:09.42,S,,0,0,0,,{\c&H009BE6A0}NEXT! Hand on the scanner!
+Dialogue: 1,0:01:10.78,0:01:12.95,S,,0,0,0,,{\c&H009BE6A0}Twelve. Warm hands.
+Dialogue: 1,0:01:12.97,0:01:13.81,S,,0,0,0,,{\c&H009BE6A0}NEXT!
+Dialogue: 1,0:01:14.10,0:01:16.53,S,,0,0,0,,{\c&H00FFC864}Huh. That explains the noodles.
+Dialogue: 1,0:01:19.10,0:01:20.44,S,,0,0,0,,{\c&H009BE6A0}NINE! THOUSAND!
+Dialogue: 1,0:01:20.46,0:01:21.89,S,,0,0,0,,{\c&H009BE6A0}GOLDEN LIGHT!
+Dialogue: 1,0:01:22.66,0:01:25.52,S,,0,0,0,,{\c&H0046C8FF}Please. Hold your applause.
+Dialogue: 1,0:01:25.54,0:01:27.61,S,,0,0,0,,{\c&H0046C8FF}...Actually, don't.
+Dialogue: 1,0:01:36.78,0:01:37.79,S,,0,0,0,,{\c&H009BE6A0}...Zero.
+Dialogue: 1,0:01:38.48,0:01:39.66,S,,0,0,0,,{\c&H009BE6A0}It says...
+Dialogue: 1,0:01:39.68,0:01:40.61,S,,0,0,0,,{\c&H009BE6A0}ZERO!
+Dialogue: 1,0:01:40.98,0:01:42.82,S,,0,0,0,,{\c&H00789BFF}Hahahaha! ZERO!
+Dialogue: 1,0:01:42.84,0:01:44.57,S,,0,0,0,,{\c&H00789BFF}He got a ZERO!
+Dialogue: 1,0:01:45.45,0:01:46.72,S,,0,0,0,,{\c&H00FFFFFF}Turn it sideways.
+Dialogue: 1,0:01:47.45,0:01:49.17,S,,0,0,0,,{\c&H00FFC864}...It's still a zero.
+Dialogue: 1,0:01:49.85,0:01:51.11,S,,0,0,0,,{\c&H00FFFFFF}It's BROKEN!
+Dialogue: 1,0:01:51.13,0:01:52.95,S,,0,0,0,,{\c&H00FFFFFF}I have a god tier ability!
+Dialogue: 1,0:01:52.97,0:01:54.12,S,,0,0,0,,{\c&H00FFFFFF}I can FEEL it!
+Dialogue: 1,0:01:54.14,0:01:55.81,S,,0,0,0,,{\c&H00FFFFFF}It's called COMEBACK!
+Dialogue: 1,0:01:56.48,0:01:58.33,S,,0,0,0,,{\c&H0046C8FF}And what does it DO?
+Dialogue: 1,0:01:58.81,0:01:59.91,S,,0,0,0,,{\c&H00FFFFFF}You hit me...
+Dialogue: 1,0:01:59.93,0:02:01.49,S,,0,0,0,,{\c&H00FFFFFF}and I get stronger.
+Dialogue: 1,0:02:03.03,0:02:05.00,S,,0,0,0,,{\c&H0046C8FF}Hahahaha!
+Dialogue: 1,0:02:05.77,0:02:07.59,S,,0,0,0,,{\c&H0046C8FF}So your power...
+Dialogue: 1,0:02:07.61,0:02:09.44,S,,0,0,0,,{\c&H0046C8FF}is LOSING.
+Dialogue: 1,0:02:10.61,0:02:12.48,S,,0,0,0,,{\c&H00789BFF}Stay DOWN, Zero!
+Dialogue: 1,0:02:14.16,0:02:15.74,S,,0,0,0,,{\c&H00FFFFFF}That tickled.
+Dialogue: 1,0:02:20.71,0:02:22.58,S,,0,0,0,,{\c&H00FFFFFF}That one was a massage.
+Dialogue: 1,0:02:28.96,0:02:30.60,S,,0,0,0,,{\c&H00FFFFFF}Okay... that one was good.
+Dialogue: 1,0:02:31.17,0:02:33.30,S,,0,0,0,,{\c&H00789BFF}Why does he keep getting UP?!
+Dialogue: 1,0:02:35.17,0:02:37.31,S,,0,0,0,,{\c&H00FFC864}D... what if it's just...
+Dialogue: 1,0:02:37.33,0:02:38.20,S,,0,0,0,,{\c&H00FFC864}zero?
+Dialogue: 1,0:02:39.08,0:02:40.64,S,,0,0,0,,{\c&H00FFFFFF}You don't believe me either?
+Dialogue: 1,0:02:41.51,0:02:43.48,S,,0,0,0,,{\c&H00FFC864}I believe you get hit a lot.
+Dialogue: 1,0:02:53.05,0:02:55.86,S,,0,0,0,,{\c&H00FFFFFF}Whoa. You look EXPENSIVE.
+Dialogue: 1,0:02:56.73,0:02:59.05,S,,0,0,0,,{\c&H00D29BFF}D... I can't do this anymore.
+Dialogue: 1,0:03:03.02,0:03:06.17,S,,0,0,0,,{\c&H00FFFFFF}HIM? He's got a horse on his SHIRT!
+Dialogue: 1,0:03:06.54,0:03:08.04,S,,0,0,0,,{\c&H00D29BFF}He has a HOUSE.
+Dialogue: 1,0:03:08.06,0:03:09.69,S,,0,0,0,,{\c&H00D29BFF}You have a BOX.
+Dialogue: 1,0:03:10.36,0:03:12.03,S,,0,0,0,,{\c&H00FFFFFF}It's a big box.
+Dialogue: 1,0:03:13.20,0:03:15.58,S,,0,0,0,,{\c&H00D29BFF}You keep saying you're special.
+Dialogue: 1,0:03:15.60,0:03:18.31,S,,0,0,0,,{\c&H00D29BFF}I waited. I really did.
+Dialogue: 1,0:03:18.67,0:03:20.64,S,,0,0,0,,{\c&H00D29BFF}But you're a zero, D.
+Dialogue: 1,0:03:26.40,0:03:28.01,S,,0,0,0,,{\c&H0046C8FF}Don't cry, Zero.
+Dialogue: 1,0:03:28.03,0:03:29.64,S,,0,0,0,,{\c&H0046C8FF}You'll rust the box.
+Dialogue: 1,0:03:35.71,0:03:36.66,S,,0,0,0,,{\c&H00FFFFFF}Hit me.
+Dialogue: 1,0:03:37.23,0:03:38.62,S,,0,0,0,,{\c&H0046C8FF}Excuse me?
+Dialogue: 1,0:03:39.20,0:03:40.51,S,,0,0,0,,{\c&H00FFFFFF}Your best one.
+Dialogue: 1,0:03:40.53,0:03:42.27,S,,0,0,0,,{\c&H00FFFFFF}If I'm really a zero...
+Dialogue: 1,0:03:42.29,0:03:43.72,S,,0,0,0,,{\c&H00FFFFFF}it'll be over quick.
+Dialogue: 1,0:03:44.19,0:03:46.93,S,,0,0,0,,{\c&H00FFC864}D, DON'T! That's NINE THOUSAND!
+Dialogue: 1,0:03:54.07,0:03:55.11,S,,0,0,0,,{\c&H0046C8FF}Goodbye...
+Dialogue: 1,0:03:55.13,0:03:55.96,S,,0,0,0,,{\c&H0046C8FF}Zero.
+Dialogue: 1,0:04:06.03,0:04:07.61,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Everyone went home.
+Dialogue: 1,0:04:07.63,0:04:08.72,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Nobody even checked.
+Dialogue: 1,0:04:11.89,0:04:14.00,S,,0,0,0,,{\c&H00FFC864}D! D, PLEASE!
+Dialogue: 1,0:04:29.58,0:04:31.00,S,,0,0,0,,{\c&H00FFC864}...What was THAT?
+Dialogue: 1,0:04:32.27,0:04:33.07,S,,0,0,0,,{\c&H00FFFFFF}Tell him...
+Dialogue: 1,0:04:33.09,0:04:34.42,S,,0,0,0,,{\c&H00FFFFFF}to do it again.
+Dialogue: 2,0:00:18.15,0:00:21.71,T,,0,0,0,,{\pos(960,500)\fs250\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:00:18.83,0:00:21.71,T,,0,0,0,,{\pos(960,690)\fs74\c&H00FFFFFF\fad(200,250)}PART 1: THE MAN WITH ZERO POWER
+Dialogue: 2,0:04:35.52,0:04:39.42,T,,0,0,0,,{\pos(960,480)\fs220\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:04:36.27,0:04:39.42,T,,0,0,0,,{\pos(960,660)\fs96\c&H00FFFFFF\fad(200,250)}PART 2 SOON

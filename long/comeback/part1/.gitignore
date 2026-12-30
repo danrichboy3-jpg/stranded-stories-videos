@@ -7,3 +7,9 @@ v/
 raw/
 c.ass
 __pycache__/
+*.mp4
+*.jpg
+st/
+*.log
+fc.txt
+mix.wav
