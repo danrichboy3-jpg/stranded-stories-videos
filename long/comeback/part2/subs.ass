@@ -1,0 +1,105 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Luckiest Guy,58,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,1,0,1,5,2,2,200,200,56,1
+Style: T,Luckiest Guy,100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,3,0,1,9,4,5,40,40,40,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.39,0:00:02.26,S,,0,0,0,,{\c&H00FFFFFF}Punch me in the face.
+Dialogue: 1,0:00:02.79,0:00:03.90,S,,0,0,0,,{\c&H00789BFF}...What?
+Dialogue: 1,0:00:04.63,0:00:06.26,S,,0,0,0,,{\c&H00FFFFFF}I pay in noodles.
+Dialogue: 1,0:00:06.84,0:00:08.47,S,,0,0,0,,{\c&H00789BFF}How many noodles?
+Dialogue: 1,0:00:14.88,0:00:17.10,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Everyone thinks he's dead.
+Dialogue: 1,0:00:17.12,0:00:18.51,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He's actually hiring.
+Dialogue: 1,0:00:19.90,0:00:23.01,S,,0,0,0,,{\c&H00FFC864}You've spent forty bowls on getting beat up.
+Dialogue: 1,0:00:23.19,0:00:25.04,S,,0,0,0,,{\c&H00FFFFFF}It's called an investment.
+Dialogue: 1,0:00:25.77,0:00:26.79,S,,0,0,0,,{\c&H00FFFFFF}One hit in...
+Dialogue: 1,0:00:26.81,0:00:28.10,S,,0,0,0,,{\c&H00FFFFFF}one hit out.
+Dialogue: 1,0:00:32.03,0:00:33.38,S,,0,0,0,,{\c&H00FFC864}You missed.
+Dialogue: 1,0:00:33.71,0:00:35.75,S,,0,0,0,,{\c&H00FFFFFF}...I always miss the bus.
+Dialogue: 1,0:00:36.88,0:00:38.46,S,,0,0,0,,{\c&H00FFC864}What if you don't give it back?
+Dialogue: 1,0:00:38.48,0:00:40.11,S,,0,0,0,,{\c&H00FFC864}What if you save it?
+Dialogue: 1,0:00:40.54,0:00:44.07,S,,0,0,0,,{\c&H00FFFFFF}Chris. I have never saved anything in my life.
+Dialogue: 1,0:00:45.10,0:00:47.24,S,,0,0,0,,{\c&H00E8E0D8}{\i1}So he stopped giving the hits back.
+Dialogue: 1,0:00:47.26,0:00:48.38,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He saved them.
+Dialogue: 1,0:00:48.40,0:00:49.35,S,,0,0,0,,{\c&H00E8E0D8}{\i1}All of them.
+Dialogue: 1,0:00:51.58,0:00:53.80,S,,0,0,0,,{\c&H00FFFFFF}Okay... okay.
+Dialogue: 1,0:00:53.82,0:00:55.41,S,,0,0,0,,{\c&H00FFFFFF}I think I'm full.
+Dialogue: 1,0:01:02.64,0:01:04.51,S,,0,0,0,,{\c&H00FFC864}...My cart was in there.
+Dialogue: 1,0:01:05.04,0:01:06.43,S,,0,0,0,,{\c&H00FFFFFF}...My bad.
+Dialogue: 1,0:01:09.22,0:01:10.88,S,,0,0,0,,{\c&H0046C8FF}The zero is gone.
+Dialogue: 1,0:01:10.90,0:01:12.16,S,,0,0,0,,{\c&H0046C8FF}He was nothing...
+Dialogue: 1,0:01:12.18,0:01:14.85,S,,0,0,0,,{\c&H0046C8FF}and nobody will ever remember him.
+Dialogue: 1,0:01:18.88,0:01:21.23,S,,0,0,0,,{\c&H00FFC864}D. Nobody touched you.
+Dialogue: 1,0:01:21.66,0:01:22.88,S,,0,0,0,,{\c&H00FFFFFF}...He did.
+Dialogue: 1,0:01:24.11,0:01:25.53,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Every zero.
+Dialogue: 1,0:01:25.55,0:01:26.89,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Every laugh.
+Dialogue: 1,0:01:26.91,0:01:29.17,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Every... you're nothing.
+Dialogue: 1,0:01:29.19,0:01:31.33,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He'd been saving up his whole life.
+Dialogue: 1,0:01:32.26,0:01:34.86,S,,0,0,0,,{\c&H00FFC864}How many times have people called you a zero?
+Dialogue: 1,0:01:35.19,0:01:35.92,S,,0,0,0,,{\c&H00FFFFFF}Today?
+Dialogue: 1,0:01:37.50,0:01:39.08,S,,0,0,0,,{\c&H009BE6A0}The Sky Tournament!
+Dialogue: 1,0:01:39.10,0:01:41.97,S,,0,0,0,,{\c&H009BE6A0}Winner gets ONE WISH from the crown!
+Dialogue: 1,0:01:42.80,0:01:44.50,S,,0,0,0,,{\c&H00FFC864}They know your face!
+Dialogue: 1,0:01:44.73,0:01:46.27,S,,0,0,0,,{\c&H00FFFFFF}Then I won't bring it.
+Dialogue: 1,0:01:49.80,0:01:51.66,S,,0,0,0,,{\c&H00FFC864}You cut up your HOUSE?
+Dialogue: 1,0:01:51.89,0:01:53.67,S,,0,0,0,,{\c&H00FFFFFF}I lost the kitchen.
+Dialogue: 1,0:01:55.30,0:01:56.48,S,,0,0,0,,{\c&H009BE6A0}In this corner...
+Dialogue: 1,0:01:56.50,0:01:57.84,S,,0,0,0,,{\c&H009BE6A0}seven THOUSAND!
+Dialogue: 1,0:01:57.86,0:01:59.64,S,,0,0,0,,{\c&H009BE6A0}Mountain Max!
+Dialogue: 1,0:02:00.97,0:02:02.79,S,,0,0,0,,{\c&H009BE6A0}And... Mister...
+Dialogue: 1,0:02:02.81,0:02:04.04,S,,0,0,0,,{\c&H009BE6A0}Nobody?
+Dialogue: 1,0:02:08.47,0:02:09.41,S,,0,0,0,,{\c&H009BE6A0}It's OVER!
+Dialogue: 1,0:02:09.43,0:02:11.34,S,,0,0,0,,{\c&H009BE6A0}He's... he's getting up?
+Dialogue: 1,0:02:12.57,0:02:13.99,S,,0,0,0,,{\c&H00FFFFFF}Can you do the other side?
+Dialogue: 1,0:02:14.01,0:02:15.48,S,,0,0,0,,{\c&H00FFFFFF}I wanna be even.
+Dialogue: 1,0:02:20.01,0:02:21.53,S,,0,0,0,,{\c&H009BE6A0}He's FROZEN!
+Dialogue: 1,0:02:22.56,0:02:24.26,S,,0,0,0,,{\c&H00FFFFFF}K... kinda refreshing.
+Dialogue: 1,0:02:26.19,0:02:27.53,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Round after round,
+Dialogue: 1,0:02:27.55,0:02:29.07,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Nobody went down.
+Dialogue: 1,0:02:29.09,0:02:30.94,S,,0,0,0,,{\c&H00E8E0D8}{\i1}And Nobody got back up.
+Dialogue: 1,0:02:32.37,0:02:33.37,S,,0,0,0,,{\c&H00789BFF}Nobody! Nobody!
+Dialogue: 1,0:02:33.39,0:02:34.61,S,,0,0,0,,{\c&H00789BFF}Nobody!
+Dialogue: 1,0:02:37.40,0:02:39.55,S,,0,0,0,,{\c&H00D29BFF}He always gets back up.
+Dialogue: 1,0:02:39.73,0:02:41.80,S,,0,0,0,,{\c&H0046C8FF}So does a cockroach.
+Dialogue: 1,0:02:42.73,0:02:44.60,S,,0,0,0,,{\c&H00D29BFF}I knew someone like that.
+Dialogue: 1,0:02:44.93,0:02:46.84,S,,0,0,0,,{\c&H0046C8FF}You knew a zero.
+Dialogue: 1,0:02:48.87,0:02:51.14,S,,0,0,0,,{\c&H00D29BFF}Wait. Do I know you?
+Dialogue: 1,0:02:51.57,0:02:53.88,S,,0,0,0,,{\c&H00FFFFFF}No. I'm Nobody.
+Dialogue: 1,0:02:54.81,0:02:56.72,S,,0,0,0,,{\c&H00D29BFF}You sound like somebody.
+Dialogue: 1,0:02:57.15,0:02:58.73,S,,0,0,0,,{\c&H00FFFFFF}He lived in a box.
+Dialogue: 1,0:02:58.75,0:03:00.21,S,,0,0,0,,{\c&H00FFFFFF}You wouldn't know him.
+Dialogue: 1,0:03:06.44,0:03:07.70,S,,0,0,0,,{\c&H009BE6A0}THE FINAL!
+Dialogue: 1,0:03:07.72,0:03:08.90,S,,0,0,0,,{\c&H009BE6A0}Lord Sterling!
+Dialogue: 1,0:03:08.92,0:03:11.63,S,,0,0,0,,{\c&H009BE6A0}Versus... Mister Nobody!
+Dialogue: 1,0:03:12.56,0:03:14.15,S,,0,0,0,,{\c&H0046C8FF}Take off the box.
+Dialogue: 1,0:03:14.37,0:03:15.75,S,,0,0,0,,{\c&H00FFFFFF}Make me.
+Dialogue: 1,0:03:22.48,0:03:24.27,S,,0,0,0,,{\c&H0046C8FF}Stay DOWN!
+Dialogue: 1,0:03:25.40,0:03:26.37,S,,0,0,0,,{\c&H00FFFFFF}That one...
+Dialogue: 1,0:03:26.39,0:03:27.98,S,,0,0,0,,{\c&H00FFFFFF}was a massage.
+Dialogue: 1,0:03:28.46,0:03:30.48,S,,0,0,0,,{\c&H00FFC864}D, don't do the lines!
+Dialogue: 1,0:03:31.61,0:03:32.52,S,,0,0,0,,{\c&H00D29BFF}...D?
+Dialogue: 1,0:03:38.75,0:03:41.06,S,,0,0,0,,{\c&H009BE6A0}It's... it's the zero.
+Dialogue: 1,0:03:42.09,0:03:44.80,S,,0,0,0,,{\c&H0046C8FF}YOU? I dropped you off a BRIDGE!
+Dialogue: 1,0:03:44.97,0:03:46.78,S,,0,0,0,,{\c&H00FFFFFF}It had a nice view.
+Dialogue: 1,0:03:47.51,0:03:48.54,S,,0,0,0,,{\c&H0046C8FF}You're nothing!
+Dialogue: 1,0:03:48.56,0:03:50.07,S,,0,0,0,,{\c&H0046C8FF}You're a ZERO!
+Dialogue: 1,0:03:51.20,0:03:52.63,S,,0,0,0,,{\c&H00FFFFFF}Say it again.
+Dialogue: 1,0:03:53.36,0:03:54.63,S,,0,0,0,,{\c&H0046C8FF}ZERO!
+Dialogue: 1,0:04:08.22,0:04:10.32,S,,0,0,0,,{\c&H00FFFFFF}Where... did you get that?
+Dialogue: 1,0:04:11.45,0:04:13.28,S,,0,0,0,,{\c&H0046C8FF}From your parents.
+Dialogue: 2,0:00:10.64,0:00:14.10,T,,0,0,0,,{\pos(960,400)\fs250\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:00:11.32,0:00:14.10,T,,0,0,0,,{\pos(960,590)\fs80\c&H00FFFFFF\fad(200,250)}PART 2: EVERY HIT COUNTS
+Dialogue: 2,0:04:13.88,0:04:17.78,T,,0,0,0,,{\pos(960,480)\fs220\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:04:14.63,0:04:17.78,T,,0,0,0,,{\pos(960,660)\fs96\c&H00FFFFFF\fad(200,250)}PART 3 SOON
+Dialogue: 2,0:00:44.89,0:00:45.81,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}1 HIT SAVED
+Dialogue: 2,0:00:45.81,0:00:46.73,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}14 HITS SAVED
+Dialogue: 2,0:00:46.73,0:00:47.65,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}52 HITS SAVED
+Dialogue: 2,0:00:47.65,0:00:48.57,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}130 HITS SAVED
+Dialogue: 2,0:00:48.57,0:00:49.49,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}300 HITS SAVED
+Dialogue: 2,0:00:49.49,0:00:50.41,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}641 HITS SAVED
+Dialogue: 2,0:00:50.41,0:00:51.10,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}999 HITS SAVED

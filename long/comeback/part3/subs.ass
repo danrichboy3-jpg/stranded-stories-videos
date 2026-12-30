@@ -1,0 +1,99 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Luckiest Guy,58,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,1,0,1,5,2,2,200,200,56,1
+Style: T,Luckiest Guy,100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,3,0,1,9,4,5,40,40,40,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.58,0:00:02.72,S,,0,0,0,,{\c&H0046C8FF}You really don't know who you are...
+Dialogue: 1,0:00:02.74,0:00:03.89,S,,0,0,0,,{\c&H0046C8FF}do you?
+Dialogue: 1,0:00:04.72,0:00:05.84,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Twenty years ago,
+Dialogue: 1,0:00:05.86,0:00:08.52,S,,0,0,0,,{\c&H00E8E0D8}{\i1}this city had a king who could take any hit.
+Dialogue: 1,0:00:08.54,0:00:10.94,S,,0,0,0,,{\c&H00E8E0D8}{\i1}And a queen who hit back twice as hard.
+Dialogue: 1,0:00:11.87,0:00:14.23,S,,0,0,0,,{\c&H00E8E0D8}{\i1}But Sterling's father wanted the throne.
+Dialogue: 1,0:00:14.25,0:00:15.83,S,,0,0,0,,{\c&H00E8E0D8}{\i1}So he built a machine.
+Dialogue: 1,0:00:15.85,0:00:18.39,S,,0,0,0,,{\c&H00E8E0D8}{\i1}One that could read any power in the world...
+Dialogue: 1,0:00:18.41,0:00:19.70,S,,0,0,0,,{\c&H00E8E0D8}{\i1}except theirs.
+Dialogue: 1,0:00:20.43,0:00:21.71,S,,0,0,0,,{\c&H00E8E0D8}{\i1}To that machine,
+Dialogue: 1,0:00:21.73,0:00:24.25,S,,0,0,0,,{\c&H00E8E0D8}{\i1}the royal family was worth zero.
+Dialogue: 1,0:00:24.27,0:00:25.43,S,,0,0,0,,{\c&H00E8E0D8}{\i1}And in this city...
+Dialogue: 1,0:00:25.45,0:00:27.38,S,,0,0,0,,{\c&H00E8E0D8}{\i1}a zero gets thrown away.
+Dialogue: 1,0:00:29.31,0:00:31.98,S,,0,0,0,,{\c&H00FFFFFF}So... I'm not a zero?
+Dialogue: 1,0:00:32.81,0:00:34.23,S,,0,0,0,,{\c&H0046C8FF}You're a prince.
+Dialogue: 1,0:00:34.25,0:00:36.27,S,,0,0,0,,{\c&H0046C8FF}The prince of garbage.
+Dialogue: 1,0:00:36.70,0:00:38.37,S,,0,0,0,,{\c&H00FFC864}He's a PRINCE?!
+Dialogue: 1,0:00:38.80,0:00:40.85,S,,0,0,0,,{\c&H00FFFFFF}I ate soup with a FORK!
+Dialogue: 1,0:00:48.62,0:00:50.76,S,,0,0,0,,{\c&H0046C8FF}If I can't rule this city...
+Dialogue: 1,0:00:50.78,0:00:52.64,S,,0,0,0,,{\c&H0046C8FF}nobody gets a city.
+Dialogue: 1,0:00:57.01,0:00:58.67,S,,0,0,0,,{\c&H0046C8FF}This city is MINE!
+Dialogue: 1,0:00:58.69,0:01:00.23,S,,0,0,0,,{\c&H0046C8FF}Every light in it!
+Dialogue: 1,0:01:01.16,0:01:03.35,S,,0,0,0,,{\c&H009BE6A0}Nine hundred THOUSAND!
+Dialogue: 1,0:01:10.28,0:01:12.14,S,,0,0,0,,{\c&H00FFFFFF}Everybody get behind me!
+Dialogue: 1,0:01:15.47,0:01:17.13,S,,0,0,0,,{\c&H00789BFF}Why would you save US?
+Dialogue: 1,0:01:17.15,0:01:18.86,S,,0,0,0,,{\c&H00789BFF}We laughed at you!
+Dialogue: 1,0:01:19.49,0:01:21.23,S,,0,0,0,,{\c&H00FFFFFF}Yeah. Keep laughing.
+Dialogue: 1,0:01:21.25,0:01:22.72,S,,0,0,0,,{\c&H00FFFFFF}I'm saving up.
+Dialogue: 1,0:01:28.45,0:01:29.18,S,,0,0,0,,{\c&H00FFFFFF}That one...
+Dialogue: 1,0:01:29.20,0:01:30.39,S,,0,0,0,,{\c&H00FFFFFF}tickled.
+Dialogue: 1,0:01:31.06,0:01:33.36,S,,0,0,0,,{\c&H0046C8FF}Every person here knows what you are.
+Dialogue: 1,0:01:33.38,0:01:34.60,S,,0,0,0,,{\c&H0046C8FF}NOTHING!
+Dialogue: 1,0:01:42.43,0:01:44.01,S,,0,0,0,,{\c&H00E8E0D8}{\i1}And for the first time...
+Dialogue: 1,0:01:44.03,0:01:45.09,S,,0,0,0,,{\c&H00E8E0D8}{\i1}he didn't get up.
+Dialogue: 1,0:01:47.02,0:01:48.23,S,,0,0,0,,{\c&H00D29BFF}Get up, D!
+Dialogue: 1,0:01:48.25,0:01:50.12,S,,0,0,0,,{\c&H00D29BFF}You always get up!
+Dialogue: 1,0:01:54.65,0:01:55.74,S,,0,0,0,,{\c&H00FFC864}Twelve.
+Dialogue: 1,0:01:56.06,0:01:57.38,S,,0,0,0,,{\c&H0046C8FF}Twelve?
+Dialogue: 1,0:01:58.11,0:01:59.45,S,,0,0,0,,{\c&H00FFC864}My number's twelve.
+Dialogue: 1,0:01:59.47,0:02:00.92,S,,0,0,0,,{\c&H00FFC864}I've got warm hands...
+Dialogue: 1,0:02:00.94,0:02:02.22,S,,0,0,0,,{\c&H00FFC864}and a ladle.
+Dialogue: 1,0:02:03.15,0:02:05.53,S,,0,0,0,,{\c&H00FFC864}D... you asked if I believed you.
+Dialogue: 1,0:02:05.55,0:02:07.17,S,,0,0,0,,{\c&H00FFC864}And I made a joke.
+Dialogue: 1,0:02:07.90,0:02:08.92,S,,0,0,0,,{\c&H00FFC864}I believe you.
+Dialogue: 1,0:02:08.94,0:02:10.72,S,,0,0,0,,{\c&H00FFC864}I BELIEVE YOU!
+Dialogue: 1,0:02:13.95,0:02:15.47,S,,0,0,0,,{\c&H00D29BFF}I believe you!
+Dialogue: 1,0:02:15.72,0:02:17.19,S,,0,0,0,,{\c&H009BE6A0}I believe you!
+Dialogue: 1,0:02:17.44,0:02:19.28,S,,0,0,0,,{\c&H00789BFF}I believe you, man!
+Dialogue: 1,0:02:22.68,0:02:24.14,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He had every hit.
+Dialogue: 1,0:02:24.16,0:02:25.28,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Every laugh.
+Dialogue: 1,0:02:25.30,0:02:26.64,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Every zero.
+Dialogue: 1,0:02:26.66,0:02:28.82,S,,0,0,0,,{\c&H00E8E0D8}{\i1}But nobody had ever given him that.
+Dialogue: 1,0:02:30.65,0:02:32.32,S,,0,0,0,,{\c&H00FFFFFF}...Took you long enough.
+Dialogue: 1,0:02:43.25,0:02:45.46,S,,0,0,0,,{\c&H0046C8FF}That... that was everything I had.
+Dialogue: 1,0:02:46.09,0:02:47.44,S,,0,0,0,,{\c&H00FFFFFF}My turn.
+Dialogue: 1,0:02:47.96,0:02:49.95,S,,0,0,0,,{\c&H0046C8FF}What ARE you?!
+Dialogue: 1,0:02:50.48,0:02:52.09,S,,0,0,0,,{\c&H00FFFFFF}I'm the comeback.
+Dialogue: 1,0:03:01.82,0:03:03.65,S,,0,0,0,,{\c&H009BE6A0}It says... eight?
+Dialogue: 1,0:03:07.08,0:03:08.55,S,,0,0,0,,{\c&H009BE6A0}...That's not an eight.
+Dialogue: 1,0:03:09.58,0:03:11.70,S,,0,0,0,,{\c&H00FFFFFF}Told you to turn it sideways.
+Dialogue: 1,0:03:14.66,0:03:18.52,S,,0,0,0,,{\c&H00E8E0D8}{\i1}This... is the strongest man alive.
+Dialogue: 1,0:03:19.75,0:03:21.82,S,,0,0,0,,{\c&H00FFFFFF}Why's everybody on the floor?
+Dialogue: 1,0:03:22.39,0:03:24.14,S,,0,0,0,,{\c&H00FFC864}You're the king, D.
+Dialogue: 1,0:03:25.17,0:03:26.87,S,,0,0,0,,{\c&H00789BFF}Sorry about the mud.
+Dialogue: 1,0:03:27.30,0:03:28.77,S,,0,0,0,,{\c&H00FFFFFF}And the tomato?
+Dialogue: 1,0:03:28.95,0:03:29.93,S,,0,0,0,,{\c&H00789BFF}That was him.
+Dialogue: 1,0:03:31.36,0:03:32.30,S,,0,0,0,,{\c&H00D29BFF}Is there...
+Dialogue: 1,0:03:32.32,0:03:34.27,S,,0,0,0,,{\c&H00D29BFF}still room in the box?
+Dialogue: 1,0:03:35.40,0:03:36.82,S,,0,0,0,,{\c&H00FFFFFF}I forgive you, Nia.
+Dialogue: 1,0:03:36.84,0:03:37.82,S,,0,0,0,,{\c&H00FFFFFF}I do.
+Dialogue: 1,0:03:38.39,0:03:40.21,S,,0,0,0,,{\c&H00FFFFFF}But I needed you to believe me...
+Dialogue: 1,0:03:40.23,0:03:41.82,S,,0,0,0,,{\c&H00FFFFFF}when I was a zero.
+Dialogue: 1,0:03:42.85,0:03:43.67,S,,0,0,0,,{\c&H00D29BFF}I know.
+Dialogue: 1,0:03:45.20,0:03:46.22,S,,0,0,0,,{\c&H00FFFFFF}I name you...
+Dialogue: 1,0:03:46.24,0:03:48.10,S,,0,0,0,,{\c&H00FFFFFF}Royal Noodle Chef.
+Dialogue: 1,0:03:48.33,0:03:49.86,S,,0,0,0,,{\c&H00FFC864}Is there a salary?
+Dialogue: 1,0:03:50.34,0:03:51.88,S,,0,0,0,,{\c&H00FFFFFF}You get a spoon.
+Dialogue: 1,0:03:53.41,0:03:55.85,S,,0,0,0,,{\c&H00E8E0D8}{\i1}And he opened every house in the sky.
+Dialogue: 1,0:03:55.87,0:03:57.86,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Nobody lived at the bottom again.
+Dialogue: 1,0:03:59.28,0:04:00.91,S,,0,0,0,,{\c&H00E8E0D8}{\i1}Well. Almost nobody.
+Dialogue: 1,0:04:02.14,0:04:04.13,S,,0,0,0,,{\c&H0046C8FF}...It IS a big box.
+Dialogue: 1,0:04:08.54,0:04:10.09,S,,0,0,0,,{\c&H00FFC864}You can afford a spoon now.
+Dialogue: 1,0:04:10.86,0:04:12.80,S,,0,0,0,,{\c&H00FFFFFF}It's almost working.
+Dialogue: 2,0:00:41.32,0:00:44.78,T,,0,0,0,,{\pos(960,400)\fs250\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:00:42.00,0:00:44.78,T,,0,0,0,,{\pos(960,590)\fs80\c&H00FFFFFF\fad(200,250)}PART 3: EVERYBODY WAS WRONG
+Dialogue: 2,0:04:13.80,0:04:18.30,T,,0,0,0,,{\pos(960,470)\fs220\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}THE END
+Dialogue: 2,0:04:14.75,0:04:18.30,T,,0,0,0,,{\pos(960,670)\fs84\c&H00FFFFFF\fad(200,250)}LIKE + SUB IF YOU BELIEVED HIM
+Dialogue: 2,0:00:04.24,0:00:06.74,T,,0,0,0,,{\pos(960,150)\fs100\c&H0046C8FF\fad(200,250)}20 YEARS AGO

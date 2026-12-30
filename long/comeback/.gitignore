@@ -1,0 +1,4 @@
+*.log
+k.jpg
+*.mp4
+__pycache__/
