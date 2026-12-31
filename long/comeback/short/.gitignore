@@ -1,0 +1,8 @@
+v/
+raw/
+fc.txt
+mix.py
+__pycache__/
+*.mp4
+*.wav
+*.jpg

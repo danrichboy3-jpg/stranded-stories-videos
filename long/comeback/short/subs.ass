@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Luckiest Guy,104,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,1,0,1,9,4,2,70,70,400,1
+Style: T,Luckiest Guy,100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,3,0,1,9,4,5,40,40,40,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.11,0:00:01.98,S,,0,0,0,,{\c&H00FFFFFF}Punch me in the face.
+Dialogue: 1,0:00:02.51,0:00:03.62,S,,0,0,0,,{\c&H00789BFF}...What?
+Dialogue: 1,0:00:05.39,0:00:06.57,S,,0,0,0,,{\c&H009BE6A0}It says...
+Dialogue: 1,0:00:06.59,0:00:07.31,S,,0,0,0,,{\c&H009BE6A0}ZERO!
+Dialogue: 1,0:00:07.36,0:00:08.61,S,,0,0,0,,{\c&H00789BFF}Hahahaha!
+Dialogue: 1,0:00:08.72,0:00:09.82,S,,0,0,0,,{\c&H00FFFFFF}You hit me...
+Dialogue: 1,0:00:09.84,0:00:11.39,S,,0,0,0,,{\c&H00FFFFFF}and I get stronger.
+Dialogue: 1,0:00:11.47,0:00:13.29,S,,0,0,0,,{\c&H0046C8FF}So your power...
+Dialogue: 1,0:00:13.31,0:00:14.78,S,,0,0,0,,{\c&H0046C8FF}is LOSING.
+Dialogue: 1,0:00:18.84,0:00:19.88,S,,0,0,0,,{\c&H0046C8FF}Goodbye...
+Dialogue: 1,0:00:19.90,0:00:20.73,S,,0,0,0,,{\c&H0046C8FF}Zero.
+Dialogue: 2,0:00:14.94,0:00:15.86,T,,0,0,0,,{\pos(540,330)\fs190\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}1 HIT
+Dialogue: 2,0:00:15.86,0:00:16.78,T,,0,0,0,,{\pos(540,330)\fs190\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}14 HITS
+Dialogue: 2,0:00:16.78,0:00:17.67,T,,0,0,0,,{\pos(540,330)\fs190\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}130 HITS
+Dialogue: 2,0:00:21.28,0:00:22.13,T,,0,0,0,,{\pos(540,900)\fs120\c&H00FFFFFF\fad(60,0)}"HIT ME."
+Dialogue: 2,0:00:22.18,0:00:24.83,T,,0,0,0,,{\pos(540,860)\fs205\c&H0046C8FF\fad(20,0)\fscx135\fscy135\t(0,200,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:00:22.68,0:00:24.83,T,,0,0,0,,{\pos(540,1040)\fs96\c&H00FFFFFF\fad(120,0)}THE ROBLOX MOVIE
+Dialogue: 2,0:00:22.98,0:00:24.83,T,,0,0,0,,{\pos(540,1160)\fs96\c&H00FFFFFF\fad(120,0)}COMING SOON
