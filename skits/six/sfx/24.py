@@ -1,0 +1,7 @@
+boom(0,.6);rustle(.05,.4,.25);boing(.2,.08);W_(2);W_(3);twinkle(S(3,.05),.05);put(x,S(3,1.1),whoosh(.25),.4);rustle(S(3,1.5),.3,.3)
+W_(4);put(x,S(4,.05),tone(196,.5,6),.08);W_(5);rustle(S(5,.05),.4,.25);W_(6);put(x,S(6,.4),thud(.12,160),.35);W_(7);rustle(S(7,.05),.4,.25)
+for i,p in enumerate((784,988,784)):put(x,S(8,.02+i*.12),tone(p,.4,7),.06)
+W_(9);boom(S(10),1.4);boing(S(10,.05),.18);put(x,S(10,.02),sweep(200,900,.4)*np.exp(-T(.4)*2),.12)
+for i in(0,.1):put(x,S(11,.0+i),tone(1900,.07,22),.07)
+put(x,S(11,1.75),nz(.12,900,5000,30),.2);W_(12);put(x,S(12,.05),tone(2637,.4,9),.07);put(x,S(12,.12),tone(3136,.4,9),.06);twinkle(S(12,1.0),.04);rustle(S(12,3.0),.3,.1)
+MUS=lambda:(sec(sneaky,.05,S(2)-.05,1.15),sec(story,S(2),S(4)-.05,1.1),sec(sneaky,S(4),S(6)-.05,1.1),sec(story,S(6),S(9)-.05,1.1),sec(tense,S(10),S(11)-.05,1.2),sec(tense,S(11),S(12)-.05,.9),sec(sneaky,S(12),D,1.15))

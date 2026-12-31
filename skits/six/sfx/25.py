@@ -1,0 +1,11 @@
+def munch(t0,n,g=.16):
+    for k in range(n):put(x,t0+k*.21,nz(.07,700,4200,45),g);put(x,t0+k*.21+.05,nz(.04,1800,7000,70),g*.6)
+boom(0,.6);put(x,0,tone(1319,.25,10),.08);put(x,.1,tone(1760,.35,9),.08);munch(.3,7,.1);W_(2);munch(S(2,1.6),4,.2);W_(3);W_(4);munch(S(4,.5),2,.18);munch(S(4,1.5),3,.16)
+W_(5)
+for k in np.arange(.05,1.05,.13):put(x,S(5,k),pop(700+200*np.sin(k*30)),.2)
+boom(S(6),.8);W_(7);boom(S(7),1);W_(8);put(x,S(8,.5),sweep(180,420,1.2)*np.sin(np.pi*T(1.2)/1.2),.06);W_(9);twinkle(S(9,.02),.06);W_(10)
+put(x,S(10,1.55),sweep(700,160,.3),.12);put(x,S(10,1.82),pop(420),.45)
+put(x,S(11,.02),tone(1319,.25,10),.1);put(x,S(11,.12),tone(1760,.35,9),.1)
+for k in(0,.09,.18,.27):put(x,S(12,k),tone(1175 if int(k/.09)%2 else 1480,.09,12),.09)
+boing(S(12,.14),.16);munch(S(12,.9),4,.12);boom(S(12,2.0),1.3);munch(S(12,3.8),4,.1)
+MUS=lambda:(sec(sneaky,.05,S(3)-.05,1.1),sec(tense,S(3),S(4)-.05,.8),sec(sneaky,S(4),S(6)-.05,1.1),sec(tense,S(7),S(9)-.05,1.1),sec(story,S(9),S(10)-.03,1.2),sec(sneaky,S(10),S(11)-.05,1.0),sec(sneaky,S(12,.2),S(12,1.95),1.1),sec(tense,S(12,2),S(12,3.6),1.1),sec(sneaky,S(12,3.6),D,1.1))
