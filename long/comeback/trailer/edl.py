@@ -1,6 +1,6 @@
-# trailer edit list: name, part, clip start in clips.json, from, to (film time of that part). part 0 = black card of that length
+# trailer edit list, version 2: no spoilers, leaves "is his power real?" open: name, part, clip start in clips.json, from, to (film time of that part). part 0 = black card of that length
 E=[('knights',1,2.2,2.3,6.6),('fork',1,12.6,12.62,17.62),('city',1,22,22.15,25.45),('zero',1,96.5,96.6,100.6),('broken',1,113.5,114.1,115.8),('hitme',1,118.5,118.65,121.6),('losing',1,125.5,125.65,129.3),
-('azero',1,198.4,198.5,200.7),('blast',1,233.9,234,238.1),('fall',1,239.65,239.7,241.8),('dark',0,0,0,2.7),
-('punch',2,.1,.2,4.05),('bam',2,8.8,8.95,10.5),('montage',2,44.7,44.75,49.45),('saving',2,88.4,89.14,91.5),
-('chant',2,152,152.1,154.4),('side',2,132.2,132.3,138.0),('ninehund',3,60.5,60.9,63.1),('behind',3,69.85,70,71.95),('barrage',3,83.1,83.3,84.6),('final',2,192.2,192.35,195.55),('beams',2,196.15,196.2,197.5),('gone',2,58,58.1,59.6),('yell',2,233.1,233.15,236.6),('whatare',3,167.7,167.8,169.85),
-('title',0,0,0,4.6),('button',1,186.4,186.45,192.2),('end',0,0,0,3.2)]
+('dark',0,0,0,1.9),
+('punch',2,.1,.2,4.05),('bam',2,8.8,8.95,10.5),('montage',2,44.7,44.75,47.65),('chant',2,152,152.1,153.5),('beams',2,196.15,196.2,197.5),('blast',1,233.9,234,236.45),
+('title',0,0,0,4.9),('button',1,186.4,186.45,192.2),('end',0,0,0,3.2)]
+NOVOICE={'montage','chant'}  # the narration would explain the plan

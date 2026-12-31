@@ -9,7 +9,8 @@ for i,(n,p,c,a,b) in enumerate(E):
     if not p:o+=f"color=black:s=1920x1080:r=30,trim=end_frame={k},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[a{i}];";continue
     f,s,l=C[f'{p}:{c:g}'];s=s+a-c;e=min(s+k/30,C[f'{p}:{c:g}'][1]+l)-.05;x=''
     if n=='fall':x=f',fade=out:st={k/30-.5:.2f}:d=0.45'
-    if n in('chant','ninehund','gone','barrage'):x=',fade=in:st=0:d=0.12:color=white'
+    if n=='chant':x=',fade=in:st=0:d=0.12:color=white'
+    if n=='blast':x=f',fade=out:st={k/30-.12:.2f}:d=0.1:color=white'
     if n=='button':x=f',fade=in:st=0:d=0.25'
     o+=f"[{F.index(f)}:v]trim=start={s:.3f}:end={e:.3f},setpts=PTS-STARTPTS,fps=30:start_time=0,tpad=stop_mode=clone:stop_duration=0.5,trim=end_frame={k},setpts=PTS-STARTPTS,scale=1920:1080:flags=lanczos,setsar=1,eq=gamma=1.03,unsharp=5:5:0.3,format=yuv420p{x}[a{i}];"
 o+=''.join(f'[a{i}]' for i in range(len(E)))+f"concat=n={len(E)}:v=1,ass=subs.ass:fontsdir=fonts,format=yuv420p[v];[7:a]loudnorm=I=-14:TP=-1.5:LRA=14,alimiter=limit=0.75:level=false,aresample=48000[o]";print(o)
