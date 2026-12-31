@@ -2,7 +2,7 @@
 
 From YouTube's own advice on this channel plus our stats. These beat every other idea in this repo.
 
-1. **Two a day, spaced out** (owner, 2026-12-26: "switch to two a day"; replaces one per 24 hours). Posts go public at 10:00 AM and 5:30 PM Pacific. Never more than two on one Pacific day, never less than 6 hours apart. A skipped slot beats a weak Short: never lower the quality checks to fill one, and never make up a missed one with a third.
+1. **Post at will, two a day** (owner, 2026-12-30: post now whenever he says so, at any hour; replaces fixed times). When he says "post now", it goes up as soon as it is ready. The daily runs only fill in: 10:00 AM and 5:30 PM Pacific are the fallback times, used on days he has not already posted or scheduled two. Still at most two Shorts on one Pacific day and at least 6 hours apart; if he asks for more than that, tell him what it does to the two-a-day test and do what he decides. Regular (widescreen) videos do not count. A skipped slot beats a weak Short: never lower the quality checks to fill one, and never make up a missed one with a third.
 2. **20-30 seconds**, measured on the finished file, like/sub pop-up included. Tighten the middle; cut any line that isn't a joke or needed for the next joke.
 3. **Hook in the first 2 seconds.** Start inside the action, on the funniest or strangest picture. First spoken word by 0.3 s. No setup, no logo, no slow zoom.
 
