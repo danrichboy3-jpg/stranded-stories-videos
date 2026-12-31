@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Luckiest Guy,58,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,1,0,1,5,2,2,200,200,56,1
+Style: T,Luckiest Guy,100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,3,0,1,9,4,5,40,40,40,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.33,0:00:04.20,S,,0,0,0,,{\c&H00E8E0D8}{\i1}This... is the strongest man alive.
+Dialogue: 1,0:00:04.39,0:00:06.48,S,,0,0,0,,{\c&H00E8E0D8}{\i1}he was eating soup with a fork.
+Dialogue: 1,0:00:07.34,0:00:09.28,S,,0,0,0,,{\c&H00FFFFFF}It's almost working.
+Dialogue: 1,0:00:09.50,0:00:12.58,S,,0,0,0,,{\c&H00E8E0D8}{\i1}In this city, your number decides your life.
+Dialogue: 1,0:00:12.78,0:00:13.79,S,,0,0,0,,{\c&H009BE6A0}...Zero.
+Dialogue: 1,0:00:14.48,0:00:15.66,S,,0,0,0,,{\c&H009BE6A0}It says...
+Dialogue: 1,0:00:15.68,0:00:16.58,S,,0,0,0,,{\c&H009BE6A0}ZERO!
+Dialogue: 1,0:00:16.64,0:00:18.28,S,,0,0,0,,{\c&H00FFFFFF}It's called COMEBACK!
+Dialogue: 1,0:00:18.46,0:00:19.56,S,,0,0,0,,{\c&H00FFFFFF}You hit me...
+Dialogue: 1,0:00:19.58,0:00:21.14,S,,0,0,0,,{\c&H00FFFFFF}and I get stronger.
+Dialogue: 1,0:00:21.35,0:00:23.17,S,,0,0,0,,{\c&H0046C8FF}So your power...
+Dialogue: 1,0:00:23.19,0:00:24.86,S,,0,0,0,,{\c&H0046C8FF}is LOSING.
+Dialogue: 1,0:00:25.07,0:00:27.04,S,,0,0,0,,{\c&H00D29BFF}But you're a zero, D.
+Dialogue: 1,0:00:27.17,0:00:28.21,S,,0,0,0,,{\c&H0046C8FF}Goodbye...
+Dialogue: 1,0:00:28.23,0:00:29.06,S,,0,0,0,,{\c&H0046C8FF}Zero.
+Dialogue: 1,0:00:36.19,0:00:38.06,S,,0,0,0,,{\c&H00FFFFFF}Punch me in the face.
+Dialogue: 1,0:00:38.59,0:00:39.70,S,,0,0,0,,{\c&H00789BFF}...What?
+Dialogue: 1,0:00:41.75,0:00:43.89,S,,0,0,0,,{\c&H00E8E0D8}{\i1}So he stopped giving the hits back.
+Dialogue: 1,0:00:43.91,0:00:45.03,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He saved them.
+Dialogue: 1,0:00:45.05,0:00:46.00,S,,0,0,0,,{\c&H00E8E0D8}{\i1}All of them.
+Dialogue: 1,0:00:46.15,0:00:48.29,S,,0,0,0,,{\c&H00E8E0D8}{\i1}He'd been saving up his whole life.
+Dialogue: 1,0:00:48.74,0:00:49.74,S,,0,0,0,,{\c&H00789BFF}Nobody! Nobody!
+Dialogue: 1,0:00:49.76,0:00:50.75,S,,0,0,0,,{\c&H00789BFF}Nobody!
+Dialogue: 1,0:00:51.04,0:00:52.46,S,,0,0,0,,{\c&H00FFFFFF}Can you do the other side?
+Dialogue: 1,0:00:52.48,0:00:53.95,S,,0,0,0,,{\c&H00FFFFFF}I wanna be even.
+Dialogue: 1,0:00:56.73,0:00:58.65,S,,0,0,0,,{\c&H009BE6A0}Nine hundred THOUSAND!
+Dialogue: 1,0:00:58.95,0:01:00.60,S,,0,0,0,,{\c&H00FFFFFF}Everybody get behind me!
+Dialogue: 1,0:01:02.14,0:01:03.73,S,,0,0,0,,{\c&H0046C8FF}Take off the box.
+Dialogue: 1,0:01:03.95,0:01:05.11,S,,0,0,0,,{\c&H00FFFFFF}Make me.
+Dialogue: 1,0:01:08.14,0:01:09.41,S,,0,0,0,,{\c&H0046C8FF}ZERO!
+Dialogue: 1,0:01:11.53,0:01:13.40,S,,0,0,0,,{\c&H0046C8FF}What ARE you?!
+Dialogue: 1,0:01:18.09,0:01:19.59,S,,0,0,0,,{\c&H00D29BFF}He has a HOUSE.
+Dialogue: 1,0:01:19.61,0:01:21.24,S,,0,0,0,,{\c&H00D29BFF}You have a BOX.
+Dialogue: 1,0:01:21.91,0:01:23.58,S,,0,0,0,,{\c&H00FFFFFF}It's a big box.
+Dialogue: 2,0:00:33.45,0:00:34.90,T,,0,0,0,,{\pos(960,540)\fs96\c&H00FFFFFF\fad(120,0)}THEY SAID HE WAS FINISHED.
+Dialogue: 2,0:00:34.90,0:00:35.98,T,,0,0,0,,{\pos(960,540)\fs120\c&H0046C8FF\fad(0,60)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}HE WAS HIRING.
+Dialogue: 2,0:00:41.54,0:00:42.46,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}1 HIT SAVED
+Dialogue: 2,0:00:42.46,0:00:43.38,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}14 HITS SAVED
+Dialogue: 2,0:00:43.38,0:00:44.30,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}130 HITS SAVED
+Dialogue: 2,0:00:44.30,0:00:45.22,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}641 HITS SAVED
+Dialogue: 2,0:00:45.22,0:00:46.10,T,,0,0,0,,{\pos(960,170)\fs110\c&H0046C8FF\fad(0,0)\fscx150\fscy150\t(0,120,\fscx100\fscy100)}999 HITS SAVED
+Dialogue: 1,0:01:13.71,0:01:15.15,S,,0,0,0,,{\an5\pos(960,540)\fs76}I'm the comeback.
+Dialogue: 2,0:01:15.20,0:01:17.98,T,,0,0,0,,{\pos(960,480)\fs300\c&H0046C8FF\fad(20,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:01:15.90,0:01:17.98,T,,0,0,0,,{\pos(960,710)\fs84\c&H00FFFFFF\fad(200,250)}EVERY HIT MAKES HIM STRONGER
+Dialogue: 2,0:01:23.78,0:01:26.88,T,,0,0,0,,{\pos(960,450)\fs230\c&H0046C8FF\fad(40,250)\fscx135\fscy135\t(0,260,\fscx100\fscy100)}COMEBACK
+Dialogue: 2,0:01:24.33,0:01:26.88,T,,0,0,0,,{\pos(960,650)\fs100\c&H00FFFFFF\fad(200,250)}3 PARTS. COMING SOON.
