@@ -1,5 +1,5 @@
 import json,subprocess,numpy as np,soundfile as sf
-s=open('../town/mix.py').read();head=s[:s.index('S=lambda i,o=0')].replace('D=66.2','D=25.12').replace(".82 if n[0]=='n' else .87",".88")
+s=open('../town/mix.py').read();head=s[:s.index('S=lambda i,o=0')].replace('D=66.2','D=27.09').replace(".82 if n[0]=='n' else .87",".88")
 exec(head);S=lambda i,o=0:a[i-1]+o
 mus=s[s.index('# original music'):s.index('def cocky(')]+s[s.index('def tense('):s.index("sec(story,0,S(3)")]
 def noise(d,lo,hi):return f(r.standard_normal(int(d*SR)),lo,hi)
@@ -35,34 +35,46 @@ def chirp(t0,g=.06,p=2900):
     for i,k in enumerate((0,.09,.2)):d=.07;put(x,t0+k,sweep(p+i*180,p*1.35+i*180,d)*np.sin(np.pi*T(d)/d),g)
 def snore(t0,g=.1,d=.9):put(x,t0,noise(d,90,700)*(.55+.45*np.sin(2*np.pi*27*T(d)))*np.sin(np.pi*T(d)/d)**1.5,g)
 def carby(t0,d=.8,g=.08):put(x,t0,(sweep(520,210,d)+noise(d,400,2500)*.5)*np.sin(np.pi*T(d)/d),g)
-# 1 asleep, bird, old Chris
-boom(0,.7);put(x,0,pop(420),.35);chirp(.35);snore(.75,.12);chirp(1.45)
-put(x,S(2)-.03,whoosh(.15),.35);put(x,S(2,.02),pop(520),.3);chirp(S(2,1.7),.05)
-# 3 grandkids
-put(x,S(3)-.03,whoosh(.15),.35);beepup((523,659,784),S(3,.02),.07)
-for k in(.25,.6,.95,1.3):put(x,S(3,k),pop(560+k*140),.14)
-put(x,S(4)-.03,whoosh(.15),.3);chirp(S(4,1.95),.05)
-# 5-6 the future
-put(x,S(5)-.03,whoosh(.18),.4);carby(S(5,.05),.7);carby(S(5,.6),.6,.06)
-boom(S(6),.9);put(x,S(6,.02),tone(196,.6,5),.12);put(x,S(6,.04),tone(185,.6,5),.12);carby(S(6,.0),.9,.09);chirp(S(6,1.45),.06,2600)
-# 7-8 tickets, popcorn
-put(x,S(7)-.03,whoosh(.15),.35);put(x,S(7,.05),noise(.25,2200,9000)*np.exp(-T(.25)*9),.14)
-put(x,S(8)-.03,whoosh(.15),.3)
-for k in(.1,.24,.36):put(x,S(8,k),nz(.05,900,5000,60),.3)
-put(x,S(8,2.0),tone(1568,.5,6),.06)
-put(x,S(9)-.03,whoosh(.15),.35)
-# 10 falls asleep
-for i,p in enumerate((784,659,523,392)):put(x,S(10,2.45+i*.15),tone(p,.6,5),.06)
-snore(S(10,2.75),.08,.5)
-# 11 no
-boom(S(11),1.2);put(x,S(11),sweep(300,70,1.2)*np.exp(-T(1.2)*2),.2)
-# 12 five minutes later
-put(x,S(12),bell(262,1.6),.10);chirp(S(12,.3));chirp(S(12,.75),.05,2400);snore(S(12,.5),.11);chirp(S(12,1.9),.05,3200);snore(S(12,1.75),.09)
-q,_=sf.read('../pop/pop.wav');q=q if q.ndim==1 else q.mean(1);put(x,S(12,1.35),q,.5)
-put(x,S(12,2.52),noise(.5,500,4000)*(T(.5)/.5)**2,.2)
+def breathe(t0,d,g=.12):put(x,t0,noise(d,120,1100)*np.sin(np.pi*T(d)/d)**2,g)
+def boing(t0,g=.1):d=.45;t=T(d);put(x,t0,np.sin(2*np.pi*(170*t+9*np.sin(2*np.pi*13*t)))*np.exp(-t*7),g)
+def twinkle(t0,g=.05):
+    for i,p in enumerate((1568,2093,2637,3136)):put(x,t0+i*.07,tone(p,.4,8),g)
+def rumble(t0,d,g=.25):put(x,t0,noise(d,40,320)*np.minimum(1,T(d)*12)*np.minimum(1,(d-T(d))*6),g)
+W_=lambda i,g=.32:put(x,S(i)-.03,whoosh(.15),g)
+# 1 door swells
+boom(0,.8);creak(.05,.09);breathe(.1,.9,.16);creak(.9,.07);breathe(1.1,.8,.13)
+# 2 strain, shiny floor
+W_(2);creak(S(2,.2));creak(S(2,.75));W_(2);put(x,S(2,1.05),whoosh(.15),.3);twinkle(S(2,1.2));twinkle(S(2,1.85),.04)
+# 3 breathing
+W_(3);breathe(S(3,.05),.8,.2);breathe(S(3,1.0),.85,.2);creak(S(3,.5),.08)
+# 4 it burps out a shoe
+W_(4)
+for k in(.15,.5,.85):put(x,S(4,k),thud(.12,120),.18)
+d=.5;t=T(d);put(x,S(4,1.98),np.sign(np.sin(2*np.pi*(78*t-22*t*t)))*(.6+.4*np.sin(2*np.pi*23*t))*np.sin(np.pi*t/d)**.5*.6,.16);put(x,S(4,2.0),whoosh(.25),.4);boing(S(4,2.02))
+W_(5);creak(S(5,.6))
+# 6-7 the expert
+W_(6);put(x,S(6,.05),pop(600),.35);put(x,S(6,.1),tone(1200,.25,12),.05)
+W_(7);put(x,S(7,.05),thud(.15,140),.4);put(x,S(7,.62),nz(.04,1200,6000,80),.35)
+# 8 the hand
+W_(8);creak(S(8,.02),.09);put(x,S(8,.12),pop(480),.3);boom(S(8,.76),1.1);put(x,S(8,.76),tone(196,.7,4),.12);put(x,S(8,.76),tone(185,.7,4),.12)
+# 9 the messy one
+W_(9);rustle(S(9,.0),.35,.3);boing(S(9,.08),.12);hum(S(9,.3),2.8,.012,150)
+for k in(1.85,2.15,2.45,2.75):put(x,S(9,k),noise(.12,2500,9000)*np.sin(np.pi*T(.12)/.12),.1)
+W_(10);boom(S(10),1.0)
+W_(11);hum(S(11,.05),1.6,.01,150);put(x,S(11,.02),tone(784,.5,6),.05);put(x,S(11,.12),tone(988,.5,6),.05);rumble(S(11,1.2),.5,.2)
+# 12 avalanche
+boom(S(12),1.5);rumble(S(12),1.65,.5);rustle(S(12,.05),1.5,.3)
+r2=np.random.default_rng(5)
+for k in np.arange(.1,1.6,.075):put(x,S(12,k+r2.uniform(0,.05)),thud(.1,r2.uniform(110,240)),r2.uniform(.12,.35))
+# 13 mom is coming
+W_(13);put(x,S(13,.05),thud(.2,90),.5)
+for k in(.55,1.05,1.55,2.0):put(x,S(13,k),thud(.16,70),.55)
+# 14 door slams shut, loop
+put(x,S(14)-.04,whoosh(.18),.45);boom(S(14),1.3);creak(S(14,.3),.09);breathe(S(14,.5),.8,.15);creak(S(14,1.15),.08)
+q,_=sf.read('../pop/pop.wav');q=q if q.ndim==1 else q.mean(1);put(x,S(14,.25),q,.5);put(x,S(14,1.25),noise(.42,500,4000)*(T(.42)/.42)**2,.2)
 exec(mus)
-sec(sneaky,.05,S(3)-.03,1.15);sec(story,S(3),S(4)-.05,1.1);sec(sneaky,S(4),S(5)-.05,1.1);sec(tense,S(5),S(6,1.6),1.0);sec(sneaky,S(7),S(9)-.05,1.1)
-sec(sneaky,S(9),S(10,2.4),1.0);sec(tense,S(11),S(12)-.05,1.2);sec(story,S(12,.05),D,1.1)
+sec(sneaky,.05,S(3)-.05,1.15);sec(tense,S(3),S(4)-.05,.9);sec(sneaky,S(4),S(4,1.95),1.1);sec(story,S(5),S(6)-.03,1.1);sec(sneaky,S(6),S(8,.72),1.1);sec(tense,S(8,.76),S(9)-.05,1.1)
+sec(sneaky,S(9),S(10)-.05,1.0);sec(tense,S(10),S(11)-.05,1.0);sec(story,S(11),S(12)-.05,1.1);sec(tense,S(12),S(14)-.05,1.2);sec(sneaky,S(14,.05),D,1.1)
 e=np.convolve(abs(v),np.ones(4800)/4800,'same');M*=1-.6*np.minimum(1,e*9);x*=1-.5*np.minimum(1,e*9)
 o=np.tanh((v*1.2+x*.68+M*.7)*1.1);o[-480:]*=np.linspace(1,0,480);sf.write('mix.wav',np.stack([o,o],1)*.9,SR)
 for n,q in L.items():
