@@ -11,6 +11,10 @@ Target: "Stayed to watch" 60% or more. Baseline (Dec 23, 2026): gym 60.8%, super
 ## Posting order (owner, 2026-12-24)
 Alternate, post by post: one quick relatable skit, then one part of the running story, then a quick skit again. YouTube's own summary: 23-35 s relatable skits kept up to 96% watched, and the two-part story brought the most subscribers (12 net in total, so an early hint, not proof). Story parts follow rules 2 and 3 too: 20-30 s, a hook anyone gets without the earlier parts, and a cliffhanger. Part 3 (62 s) was a one-time exception the owner chose.
 
+## Body-opening week (owner said yes in chat, 2027-01-02 to 2027-01-09)
+This beats the posting order above until Jan 9. The Rot Father story is paused: no story parts (Part 9 stays saved as an idea). Every new Short is a quick skit: an everyday situation, first shot = one impossible thing about D-Rich's own body with Chris screaming at him in the same frame, plain background. If the first frame would not stop a stranger with the sound off, redo it before posting. Still two a day. Film order: used tissue (owner's idea), hiccups, last fry. Finished ready stock still goes out first.
+Why: the three Shorts past 10,000 views (one bite 13.8K, voice message 11.6K, nap 10.8K) all open this way; story parts got about 1,300-1,700. Coach: on Jan 9 compare this week with the week before, tell the owner, and ask him whether the story comes back.
+
 ## Two-a-day trial (from 2026-12-26)
 Coach: after 7 days, compare the Shorts posted in the trial with the ones before it. Going well = most reach 1,000 views and 60% "Stayed to watch" within 48 h. Tell the owner either way: three a day is his decision, and so is going back to one.
 
