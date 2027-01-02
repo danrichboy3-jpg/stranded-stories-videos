@@ -1,0 +1,9 @@
+raw.mp4
+*.wav
+*.mp3
+*.mp4
+*.jpg
+v/
+u/
+__pycache__
+start.txt
